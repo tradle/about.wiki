@@ -24,7 +24,7 @@ Solutions
 
 Ethereum partially solves the problem by making such transactions prunable and with a solid SPV client design (SPV allows provide decent level of verification with a limited amount of data kept on the node). Ethereum is exploring other, [more esoteric](https://www.youtube.com/watch?v=fwEsXBDFk6c) solutions. Note my comments on this youtube video. Those who want to learn more, I would refer to Vitalik's posts on scalability, [part 1](https://blog.ethereum.org/2014/09/17/scalability-part-1-building-top/), [part 2](https://blog.ethereum.org/2014/10/21/scalability-part-2-hypercubes/) and [part 3](https://blog.ethereum.org/2014/11/13/scalability-part-3-metacoin-history-multichain/).
 
-Bitcoin blockchain is evolving, if slowly. Next release 0.10  will have several scalability improvements (https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/)
+Bitcoin blockchain is evolving, if slowly. Next release 0.10  will have [several scalability improvements](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/)
 
 Tradle offers a hybrid solution = blockchain + DHT. Blockchain also can not hold a lot of data and can not do a lot of computations. The idea is to store transaction data outside the blockchain on a DHT, and keep a pointer (hash) to the data on a blockchain. The key improvement is that the transaction data is replicated only to a subset of nodes, let's say 10-50 replicas instead of thousands of blockchain nodes. The only part that is replicated to all nodes is a small transaction with a 40 byte pointer. 
 
