@@ -6,7 +6,7 @@ Blockchain
 
 To explain the above statements:
 
-- In the past organizational centralization, e.g. a bank, was required and with it an absolute trust that the transactions will be preserved unchanged, and will be properly sequenced and timestamped. Blockchain's organizational decentralization greatly reduces the trust needed and achieves it on a global scale. 
+- In the past the organizational centralization was required and with it an absolute trust that the transactions will be preserved unchanged, and will be properly sequenced and timestamped. We trust banks, government agencies and e-commerce sites among many others to provide such guarantees. Blockchain's organizational decentralization greatly reduces the trust needed and achieves these guarantees on a global scale. 
 
 - In the past decentralized systems were hard to make compatible. But blockchain is logically centralized, which makes it a great way to achieve sharing and compatibility between applications. 
 
