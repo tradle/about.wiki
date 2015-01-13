@@ -12,11 +12,8 @@ When in the past we built a supply chain management system we had to deal a lot 
 Therefore the identity system must be very flexible and allow evolution of identities
 
 ##Design
-here is a preliminary identity design we are working on right now
-– we provide no uniqueness of names, unlike the domain registrars, social networks, namecoin, onename.io, etc. There is no uniqueness of names in real life either. Instead the identity is just a hash of a [json] object that contains a public key. Identity object can not be modified directly, but a new version of it can be created, pointing to a previous version. The owner of the identity object can optionally connect it with the real life credentials, e.g. the social account, internet domain, email, etc. by proving the proof of ownership of that account the way onename.io does it, the way Google Analytics does it, etc. This allows a spectrum of identities from fully anonymous to fully disclosed and verified. This also allows a person to have multiple identities, for work, for social, for gaming, for interest-specific forums. To simulate OAUTH2, a new site-specific identity can be created and signed with person’s other identity.
-
-– a collection of identity objects on the blockchain are equivalent to a key management server.
-
-- one pub keys is not enough. We actually need one for signing, another for encryption, etc.
-
-- we also need to use sub-keys, like in PGP, so that the master key can be revoked, if compromised or expired
+_here is a preliminary identity design we are working on right now_
+1. we provide no uniqueness of names, unlike the domain registrars, social networks, namecoin, onename.io, etc. There is no uniqueness of names in real life either. Instead the identity is just a hash of a [json] object that contains a public key. Identity object can not be modified directly, but a new version of it can be created, pointing to a previous version. The owner of the identity object can optionally connect it with the real life credentials, e.g. the social account, internet domain, email, etc. by proving the proof of ownership of that account the way onename.io does it, the way Google Analytics does it, etc. This allows a spectrum of identities from fully anonymous to fully disclosed and verified. This also allows a person to have multiple identities, for work, for social, for gaming, for interest-specific forums. To simulate OAUTH2, a new site-specific identity can be created and signed with person’s other identity.
+2. a collection of identity objects on the blockchain are equivalent to a key management server.
+3. one pub keys is not enough. We actually need one for signing, another for encryption, etc.
+4. we also need to use sub-keys, like in PGP, so that the master key can be revoked, if compromised or expired
