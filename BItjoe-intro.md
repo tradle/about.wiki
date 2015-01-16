@@ -1,3 +1,8 @@
+## Code
+Bitjoe is implemented in two languages:
+- [Java](https://github.com/tradle/bitjoe): meant to work on the server side
+- [JavaScript](https://github.com/tradle/bitjoe-js): to work in a Chrome App. To work in Node.js on the server or in node-webkit use its [RESTful front end](https://github.com/tradle/bitjoe-server-js)
+
 ## Brief bitjoe algo description:
 
 Goal: 
