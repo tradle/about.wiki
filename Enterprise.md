@@ -1,28 +1,28 @@
 Introduction
 ============
-Blockchain is a new data structure that Enterprise will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Map Reduce storage, Cloud storage, etc.
+Blockchain is a new data structure that Enterprise will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
 
 ## Public and Private blockchains 
 Enterprises will not be comfortable with putting all data on a public chain. And frankly today it will not scale. 
 
 ### Scalability 
-Private chain can take that load and can be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet development. Private blockchain can be tuned to be less PoW intensive and to cut blocks faster. Besides, the variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside, as you say, all network participants can have clear identities, unlike on the public bitcoin’s blockchain.
+Private chains can take that load and can be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet. Private blockchains can be tuned to be less PoW intensive and to cut blocks faster. Besides, variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside the Enterprise all network nodes can have identities, unlike on the anonymous nodes on the bitcoin blockchain.
 
 ## Shared chains
-Chains can be public, private and can also have participants from several known partners. Such chain lends itself well to Proof Of Stake consensus algorithm, which means lower cost and faster transactions times. Possible uses in supply chains, multiple banks, industry associations, etc.
+Chains can be public, private and can also have participants from several known partners. Such chains lend themselves well to Proof Of Stake consensus algorithms, which results in lower cost and faster transactions times. Possible uses in supply chains, multiple banks, industry associations, etc.
 
 ### Security
-Blockchain is designed to operate in the open, not hiding behind the firewall like normal Enterprise systems. We need to harden our internal IT as if it worked outside the firewall. We need to construct a lot of hoops for hackers to jump through, as permitter defense is not holding up anymore (just google 2014 Sony, JP Morgan, etc. breaches). And we need to make our systems anti-fragile, meaning they don't fall like dominos if some of them are attacked. The blockchain data structure is a new mechanism designed for harsh environments.
+Blockchain is designed to operate in the open, not hiding behind the firewall like normal Enterprise systems. We need to harden our internal IT with techniques used outside the firewall. We need to construct a lot of hoops for hackers to jump through, as perimeter defense is not holding up anymore (just google 2014 Sony, JP Morgan, etc. breaches). And we need to make our systems anti-fragile, meaning they don't fall like dominos if some of them are attacked. The blockchain data structure is a new mechanism designed for harsh environments.
 
-But how will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, since he controls all the mining. Note that this is a question we normally ask today when discussing existing IT systems. But as always with the blockchain tech, we are raising the bar by starting all designs with the security questions. So how? This question is still on the design board. 
+But how will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, since he controls all the mining. Note that this is not a question we normally ask today when discussing existing IT systems. But as always with blockchain tech, we are raising the bar by starting all designs with the security questions.
 
-One known technique is to send periodic hash checkpoints to the public blockchain to assure a proof of publication and thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtably arise.
+One known technique is to send periodic hash checkpoints to the public blockchain, thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtedly arise.
 
 ### Log or a Database?
-The benefits for the organization in using the private chain extend beyond scalability. Chain is a new secure data structure, a form of a log, not so much a database. It can not be considered a DB as it does not provide good searching and filtering, at least not yet. But it can already be used as a master copy of all data and have databases replicate from it. In this design the chain is a master and database is a slave. This design pattern extends to the web and mobile client, which can use a local database synced with the chain.
+The blockchain is a new secure data structure, somewhere between a log and a database. It can not be considered a DB as it does not provide good searching and filtering, at least not yet. But it can already be used as a master copy of all data and have databases replicate from it. In this design the blockchain is a master and the database is a slave. This design pattern extends to the web and mobile client, which can use a local database synced with the chain.
 
 ### Backup
-Private chain would also be an extremely secure backup storage, and we now that hackers often find our secrets in backups. A slave database can then be bootstrapped from the chain. And chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for us in the mobile app. 
+Private chains would also be an extremely secure backup storage, as backups are often targets of hacker attacks. A slave database can be bootstrapped from a chain. And a chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for use in the mobile app. 
 
 ### Identity management
 Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
