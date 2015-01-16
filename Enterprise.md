@@ -73,7 +73,7 @@ The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig
 * verify requests based on a chain of prior activities instead of a naked access token (drawing inspiration from bitcoin’s cumulative DMMS, as described in a sidechains whitepaper). Each network participant will incorporate either a full node or an SPV client instead of trusting the access token.
 
 ### Ecosystem
-As blockchain ecosystem grows, all kinds of data transformation tools will appear (e.g. we are working on such). 
+Blockchain ecosystem grows extremely fast. There is already 20K+ projects on github right now. The IT will be able to pick and choose a variety of tools vetted by the community, augmenting the short listing based on Gartner's magics quadrants and other analyst assessments. For example, we will be able to do all kinds of data transformation into and out of the chain (e.g. we are working on such tools, first of them called bitloader). 
 
 ### New org structure
 New organizational structures will emerge that will make inside/outside much less clear. These clear boundaries started to erode with the extranets in the 90s, then with the multi-tenant cloud platforms, and lately with the smartphones and the IoT. As we move forward we will see value chains where participants have multiple roles and affiliations. We will be designing token based systems that produce gains for any participants, internal or external.
