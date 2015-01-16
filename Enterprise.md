@@ -78,5 +78,8 @@ Blockchain ecosystem grows extremely fast. There is already 20K+ projects on git
 ### New org structure
 New organizational structures will emerge that will make inside/outside much less clear. These clear boundaries started to erode with the extranets in the 90s, then with the multi-tenant cloud platforms, and lately with the smartphones and the IoT. As we move forward we will see value chains where participants have multiple roles and affiliations. We will be designing token based systems that produce gains for any participants, internal or external.
 
+### Applications
+Finally, blockchain can be used not only for IT infrastructure, but to build apps. It lends itself really well into commerce apps providing secure, reliable workflow channel and rule-based settlement. Chain can also be used as a sharing medium for communications, knowledge exchange, process coordination, etc.
+
 ### In vogue
 I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so. We had previously massive deployments of products based on this argument. Note our XML past, our Application Servers past, etc.
