@@ -1,7 +1,7 @@
 ## Code
 Bitjoe is implemented in two languages:
 - [Java](https://github.com/tradle/bitjoe): meant to work on the server side
-- [JavaScript](https://github.com/tradle/bitjoe-js): to work in a Chrome App. To work in Node.js on the server or in node-webkit use its [RESTful front end](https://github.com/tradle/bitjoe-server-js)
+- [JavaScript](https://github.com/tradle/bitjoe-js): to work in a Chrome App and Node.js, both on the server and in node-webkit. It provides an optional [RESTful API](https://github.com/tradle/bitjoe-server-js) and a [client JS api](https://github.com/tradle/bitjoe-client-js) which issues RESTful requests for you.
 
 ## Brief bitjoe algo description:
 
