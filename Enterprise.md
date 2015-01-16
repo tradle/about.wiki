@@ -54,9 +54,9 @@ Blockchain already offers a lot of ready-made tools for audit and security analy
 ### Security tech renaissance
 The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig, payment channels, HD wallets, hot-cold storage, and other innovations in key management. These new tools and techniques will be extremely helpful to defend the Enterprise:
 
-* pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures even DB records could be encrypted.
+* pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures, even DB records could be encrypted.
 
-* hardened authentication techniques, e.g. bitauth, air-gapped via QR codes, etc.
+* hardened authentication techniques, e.g. [bitauth](http://blog.bitpay.com/2014/07/01/bitauth-for-decentralized-authentication.html), air-gapped via QR codes, etc.
 
 * deterministic software production, some methods are used by bitcoin core devs, others can be found in gitchain project
 
