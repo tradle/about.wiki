@@ -12,16 +12,6 @@ We want to build a decentralized commerce network, which we call Tradenet, and f
 
 It is time to create an architecture that does not lend itself to so much concentration of data in one set of hands. Our hope is that this architecture should allow small teams and individuals outperform large corporations.
 
-Specifically we are designing a metaprotocol on top of the bitcoin blockchain that allows transaction to carry additional data outside of a blockchain, yet preserves the same consensus guarantees and provide even more guarantees for data privacy. Existing metaprotocols like Mastercoin (rebranded as Omni) and Counterparty are storing all data on the blockchain which causes a lot of grief to core bitcoin developers and mining pool operators.
-
-We need a new metaprotocol that is storing the data on another p2p network with high reliability. We came up with several designs (and so far prototyped one of them), but each has its issues. For the underlying DHT and files we used TomP2P, explored OpenKad and have now rewritten with bittorrent-dht which is battle-tested as part of the Popcorn Time app.
-
-We do not want to turn the blockchain into a full blow database, but rather we want it to serve as a global transaction log, with which we will synchronize our databases with. We are aware of different decentralized storage mechanisms, like Permacoin, Filecoin, Maidsafe, Tahoe-LAFS - good ideas there - but none of them quite fits the bill, as first 2 have their own blockchains, Maidsafe does not use the blockchain and Tahoe is not fully decentralized (open an issue if you disagree). We want a design that is specific to storing transactions, not large media files, one that derives its security properties from the blockchain, does not introduce a new blockchain and has high encryption guarantees - not only the transaction body is encrypted, but also the location, with the shared secret of transaction participants. We also need dynamic access rights allocation, so if I sent you an order, you could later share it with your accountant.
-
-We discussed the subject of "DHT + blockchain" with bitcoin core devs Matt, Jorge, Pieter and Mike. They all agree this is not simple to achieve and they expressed a concern "do not bring DHT security problems into the blockchain", and "do not bloat the blockchain".
-
-So our goal is to have the bitcoin blockchain help us secure the DHT, without any adverse effects on the blockchain. In return we will allow people to use the blockchain for very complex transactions with the minimum and politically correct bloat (using 40 bytes in OP_RETURN).
-
 Blockchain is a new type of data structure
 ==========================================
 
@@ -40,6 +30,16 @@ To explain the above statements:
 Big problem - scalability
 ==================
 Although the blockchain can be used today for storing any database transactions, it does not scale well. A normal bitcoin transaction has several inputs from which the bitcoins are transferred and several outputs. It does not have a space for any other data, a normal db transaction would need. So the approach used today, called meta-protocols (e.g. Mastercoin, Counterparty), encodes extra data into a bitcoin transaction in different hacky ways. One of the most popular hacks is to create 1 of N multisig transaction and encode data in the N-1 outputs. Such transactions are not prunable (as they are considered unspent) and thus they bloat the blockchain even more. Every blockchain node keeps the replica of all past transactions and the size only continues to grow. The problem is so severe that [some pools started to censor meta-protocols](https://github.com/mastercoin-MSC/spec/issues/248). 
+
+We are designing a metaprotocol on top of the bitcoin blockchain that allows transaction to carry additional data outside of a blockchain, yet preserves the same consensus guarantees and provide even more guarantees for data privacy. Existing metaprotocols like Mastercoin (rebranded as Omni) and Counterparty are storing all data on the blockchain which causes a lot of grief to core bitcoin developers and mining pool operators.
+
+We need a new metaprotocol that is storing the data on another p2p network with high reliability. We came up with several designs (and so far prototyped one of them), but each has its issues. For the underlying DHT and files we used TomP2P, explored OpenKad and have now rewritten with bittorrent-dht which is battle-tested as part of the Popcorn Time app.
+
+We do not want to turn the blockchain into a full blow database, but rather we want it to serve as a global transaction log, with which we will synchronize our databases with. We are aware of different decentralized storage mechanisms, like Permacoin, Filecoin, Maidsafe, Tahoe-LAFS - good ideas there - but none of them quite fits the bill, as first 2 have their own blockchains, Maidsafe does not use the blockchain and Tahoe is not fully decentralized (open an issue if you disagree). We want a design that is specific to storing transactions, not large media files, one that derives its security properties from the blockchain, does not introduce a new blockchain and has high encryption guarantees - not only the transaction body is encrypted, but also the location, with the shared secret of transaction participants. We also need dynamic access rights allocation, so if I sent you an order, you could later share it with your accountant.
+
+We discussed the subject of "DHT + blockchain" with bitcoin core devs Matt, Jorge, Pieter and Mike. They all agree this is not simple to achieve and they expressed a concern "do not bring DHT security problems into the blockchain", and "do not bloat the blockchain".
+
+So our goal is to have the bitcoin blockchain help us secure the DHT, without any adverse effects on the blockchain. In return we will allow people to use the blockchain for very complex transactions with the minimum and politically correct bloat (using 40 bytes in OP_RETURN).
 
 Example
 =======
