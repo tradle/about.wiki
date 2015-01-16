@@ -1,5 +1,6 @@
 ## Introduction
-When in the past we built a supply chain management system we had to deal a lot of issues with identities. 
+When we built supply chain management systems in the past we had to deal with a lot of identity issues for authentication, access control, for locating a proper company to cut orders/invoices/shipments to, for mapping between people and organizations:
+
 - we needed to record actions of the individuals that represented some organizations. Sometimes one individual was a contact for a couple of organizations.
 - people got married and changed names
 - same person would move to work for another company
