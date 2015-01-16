@@ -28,7 +28,7 @@ Private chains would also be an extremely secure backup storage, as backups are 
 Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
 
 ### Message queues
-Chain provides the persistence (durability) of messages, has asynchronous nature, and provides the event mechanism. So a private chain could serve like IBM's MQ Series, an append-only persistent wire.
+Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire.
 
 ### Enterprise Service Bus
 Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. ESB incorporates the features required to implement a service-oriented architecture (SOA). It can be used as a mechanism that manages access to applications and services (especially legacy versions) to present a single, simple, and consistent interface to end-users via Web- or forms-based client-side front ends.
