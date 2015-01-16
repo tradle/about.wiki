@@ -1,17 +1,28 @@
 Introduction
 ============
-Blockchain is a new data structure that Enterprise will adopt sooner or later as it has the unique properties not found today in Databases, File Systems, Message Queues, etc.
+Blockchain is a new data structure that Enterprise will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Map Reduce storage, Cloud storage, etc.
 
-Private blockchains 
+Public and Private blockchains 
 ===================
-How will private chains will be secured? For example, the CEO may decide to adjust history and there is not much stopping him, since he controls all the mining. One approach is the periodic checkpoints sent to the blockchain. Anything else?
+Enterprises will not be comfortable with putting all data on a public chain. And frankly today it will not scale. Private chain can take that load and can be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet development. 
 
-I am discussing private chains with prospects, so my interest is not superficial and theoretical. I see the benefits for the organization in using the private chain as another form of internal database, with better security properties. It can also be used where a service bus product would be today, to facilitate integration, conformance, monitoring, audit. Private chain can also, via a two way peg, be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet development. Anything else on the benefits side that I missed?
-Buy what is lost with private chains is non-repudiation of transactions, as PoW can now be manipulated, by the company itself, hackers and the governments. Checkpointing with the main chains is a good start, but is not enough. I am interested in discussing possible solutions to the problem.
+How will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, since he controls all the mining. Note that this is a question we normally ask today when discussing existing IT systems. But as always with the blockchain tech, we are raising the bar by starting all designs with the security questions. So how? This question is still on the design board. 
 
-1) I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a project, after all we are all excited about bitcoin and sometimes irrationally so.
+One known technique is to send periodic hash checkpoints to the public blockchain to assure a proof of publication and thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtably arise.
 
-2) Yea, blockchain could be a suboptimal MQ Series, a slower append only persistent wire that has a lot of ready-made tools for audit and security analysis (ecosystem argument). As blockchain ecosystem grows all kinds of data transformation tools will appear (e.g. we are working on such). Inside blockchain could be tuned to be less PoW intensive and to cut blocks faster. Besides, the variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside, as you say, all network participants can have clear identities, unlike on the public bitcoin’s blockchain.
+The benefits for the organization in using the private chain extend beyond scalability. Chain is a new secure data structure, a form of a log, not so much a database. But it can be used as a master copy of all data and have the databases replicate from it. In this design chain is a master and database is a slave. 
+
+Private chain would also be an extremely secure backup storage, and we now that hackers often find our secrets in backups. A slave database can then be bootstrapped from the chain. And chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for us in the mobile app. 
+
+Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. 
+
+Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. Chain provides the persistence (durability) of messages, has asynchronous nature, and provides the event mechanism.
+
+Chain can carry a Dictionary to facilitate integration, conformance, monitoring, audit. 
+
+I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so.
+
+Private chain could be a version of MQ Series an append-only persistent wire. Blockchain already offers a lot of ready-made tools for audit and security analysis (ecosystem argument). As blockchain ecosystem grows, all kinds of data transformation tools will appear (e.g. we are working on such). Inside blockchain could be tuned to be less PoW intensive and to cut blocks faster. Besides, the variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside, as you say, all network participants can have clear identities, unlike on the public bitcoin’s blockchain.
 
 3) the argument ‘let’s harden internal IT as if it worked outside the firewall’ makes a ton of sense to me. We need to construct a lot of hoops for hackers to jump through, as permitter defense is not holding up anymore. And we need to make our systems anti-fragile. The blockchain data structure is a good tool, other P2P tools can be used too. Also, the blockchain has initiated a renaissance of crypto tech, like multisig, payment channels., HD wallets, hot-cold storage, and other innovations in key management.
 Let’s milk this cow a bit:
