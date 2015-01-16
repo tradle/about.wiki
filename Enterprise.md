@@ -14,24 +14,24 @@ Chains can be public, private and can also have participants from several known 
 ### Security
 Blockchain is designed to operate in the open, not hiding behind the firewall like normal Enterprise systems. We need to harden our internal IT with techniques used outside the firewall. We need to construct a lot of hoops for hackers to jump through, as perimeter defense is not holding up anymore (just google 2014 Sony, JP Morgan, etc. breaches). And we need to make our systems anti-fragile, meaning they don't fall like dominos if some of them are attacked. The blockchain data structure is a new mechanism designed for harsh environments.
 
-But how will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, since he controls all the mining. Note that this is not a question we normally ask today when discussing existing IT systems. But as always with blockchain tech, we are raising the bar by starting all designs with the security questions.
+But how will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, as he controls all the mining. Note that this is not a question we normally ask today when discussing existing IT systems. But as always with blockchain tech, we are raising the bar by starting all designs with the security questions.
 
 One known technique is to send periodic hash checkpoints to the public blockchain, thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtedly arise.
 
 ### Log or a Database?
-The blockchain is a new secure data structure, somewhere between a log and a database. It is a lot more than a log, as it uses sophisticated data structure, described as a Dynamic Membership Multiparty Signature (DMMS), utilizing Merkle trees, transaction chains, signatures, hashing, etc. It is less than a DB as it does not provide good searching and filtering, and does not allow all CRUD operations (allows create, read but not update, delete). But it can already be used as a master copy of all data and have databases replicate from it. In this design the blockchain is a master and the database is a slave. This design pattern can extend well to Web and mobile apps, which could use local databases synced with the chain.
+The blockchain is a new secure data structure, somewhere between a log and a database. It is a lot more than a log, as it uses a sophisticated data structure with Dynamic Membership Multiparty Signature (DMMS), Merkle trees, transaction chains, signatures, hashing, etc. It is less than a DB as it does not provide good searching and filtering, and does not allow all CRUD operations (allows create, read but not update, delete). But it can already be used as a master copy of all data and have databases replicate from it. In this design the blockchain is a master and the database is a slave. This design pattern can extend well to Web and mobile apps, which could use local databases synced with the chain.
 
 ### Backup
-Private chains would also be an extremely secure backup storage, as backups are often targets of hacker attacks. A slave database can be bootstrapped from a chain. And a chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for use in the mobile app. 
+Private chains could also serve as extremely secure backup storage, as backups are often targets of hacker attacks. A slave database can be bootstrapped from a chain. And a chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for use in the mobile app. 
 
 ### Identity management
-Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
+Private chains can be used as an identity and rights management service, instead of LDAP, Active Directory and similar products. Its secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
 
 ### Message queues
 Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire.
 
 ### Enterprise Service Bus
-Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. ESB incorporates the features required to implement a service-oriented architecture (SOA). It can be used as a mechanism that manages access to applications and services (especially legacy versions) to present a single, simple, and consistent interface to end-users via Web- or forms-based client-side front ends.
+Private chains can also be used where an Enterprise Service Bus (ESB) product would be used today. ESB incorporates the features required to implement a service-oriented architecture (SOA). ESB is used as a mechanism that manages access to applications and services (especially legacy versions) to present a single, simple, and consistent interface to all systems.
 
 ### Enterprise Metadata Repository
 Chain as a Repository can be a foundation for Enterprise Data Governance, to facilitate integration, conformance, monitoring, audit.
@@ -40,13 +40,13 @@ Chain as a Repository can be a foundation for Enterprise Data Governance, to fac
 Chain can be a registry of services definitions, to enable services discovery, business processes coordination, and services composition in builders and toolchains.
 
 ### Business Rule Management
-Bitcoin blockchain executes scripts in a secure way. It's upcoming release greatly extends the types of scripts that can be created. Ethereum blockchain offers even more powerful scripts, with intermediate storage and loops. These scripts enforce the rules that validate transactions and can become a powerful and secure rule engine for the Enterprise.
+Bitcoin blockchain executes scripts in a secure way. Its upcoming release greatly extends the types of scripts that can be created. Ethereum's blockchain offers even more powerful scripts, with intermediate storage and loops. These scripts enforce the rules that validate transactions and can become a powerful and secure rule engine for the Enterprise.
 
 ### Enterprise IoT
 Chain can be a registry of ownership of equipment, devices, places, network nodes, software, licenses/rights, tokens, etc. As we move towards the Internet Of Things (IoT), each device will need to have an identity, rights, relationships and history of actions. 
 
 ### Enterprise Resource Management
-If resource allocations is on-chain, a more dynamic mechanism for their efficient use can be developed. As an added bonus, hackers would not be able to use the same resource too many times without risking detection. Resource could be a use of some service, allocation of virtual machines, use of shipping, use of manufacturing, us of warehousing space, etc.
+If resource allocations are on-chain, a more dynamic mechanism for their efficient use can be developed. As an added bonus, hackers would not be able to use the same resource too many times without risking detection. A "resource" could be the use of some service, allocation of virtual machines, use of shipping, use of manufacturing, use of warehousing space, etc.
 
 ### Audit
 Blockchain already offers a lot of ready-made tools for audit and security analysis. Its append only immutable structure is perfect for audit. It is also highly structured, unlike many types of logs, and carries identities on every transaction.
