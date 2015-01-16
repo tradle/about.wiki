@@ -8,6 +8,9 @@ Enterprises will not be comfortable with putting all data on a public chain. And
 ### Scalability 
 Private chain can take that load and can be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet development. Private blockchain can be tuned to be less PoW intensive and to cut blocks faster. Besides, the variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside, as you say, all network participants can have clear identities, unlike on the public bitcoin’s blockchain.
 
+## Shared chains
+Chains can be public, private and can also have participants from several known partners. Such chain lends itself well to Proof Of Stake consensus algorithm, which means lower cost and faster transactions times. Possible uses in supply chains, multiple banks, industry associations, etc.
+
 ### Security
 The argument ‘let’s harden internal IT as if it worked outside the firewall’ makes a ton of sense to me. We need to construct a lot of hoops for hackers to jump through, as permitter defense is not holding up anymore. And we need to make our systems anti-fragile. The blockchain data structure is a good tool, other P2P tools can be used too. Also, the blockchain has initiated a renaissance of crypto tech, like multisig, payment channels., HD wallets, hot-cold storage, and other innovations in key management.
 
