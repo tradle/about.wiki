@@ -8,9 +8,9 @@ Tradle is a community that shares a belief that freedom and commerce are necessa
 
 How
 ===
-We want to build a decentralized commerce network, which we call Tradenet, and for that we need some basic building blocks. First step if to enable the blockchain to provide consensus for any database transactions. Centralized SaaS model of the Web apps, from Google Docs to Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But SaaS model is flawed as all the data are up for grabs by hackers and the governments. Unfortunately we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate complete surveilance of all our communications.
+We want to build a decentralized commerce network, which we call Tradenet, and for that we need some basic building blocks. First step if to enable the blockchain to provide consensus for any database transactions. Centralized SaaS model of the Web apps, from Google Docs to Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But SaaS model is flawed as all the data are up for grabs by the bad hackers and the governments. Unfortunately as a society we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate total surveillance of all our communications. Aside from the loss of freedom, which this is not the right place to discuss, this will cost cloud and SaaS providers $180B in the next five years, according to the Forrester Research.
 
-It is time to create an architecture that does not lend itself to so much concentration of data in one set of hands. Our hope is that this architecture should allow small teams and individuals outperform large corporations.
+It is time to create an architecture that does not lend itself to so much concentration of data in one set of hands. Our dream is for this architecture not only to restore our constitutional rights, but to allow small teams and individuals outperform large corporations. 
 
 Blockchain is a new type of data structure
 ==========================================
