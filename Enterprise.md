@@ -31,13 +31,13 @@ Private chain can be used as identity and rights management service, instead of 
 Chain provides the persistence (durability) of messages, has asynchronous nature, and provides the event mechanism. So a private chain could serve like IBM's MQ Series, an append-only persistent wire.
 
 ### Enterprise Service Bus
-Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. 
+Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. ESB incorporates the features required to implement a service-oriented architecture (SOA). It can be used as a mechanism that manages access to applications and services (especially legacy versions) to present a single, simple, and consistent interface to end-users via Web- or forms-based client-side front ends.
 
 ### Enterprise Metadata Repository
-Chain can carry a Data Dictionary as a foundation for Enterprise Data Governance, to facilitate integration, conformance, monitoring, audit.
+Chain as a Repository can be a foundation for Enterprise Data Governance, to facilitate integration, conformance, monitoring, audit.
 
 ### Enterprise Services Repository
-Chain can be a registry of services definitions, a metadata store to enable enterprise services discovery, business processes coordination, and services composition in builders and toolchains.
+Chain can be a registry of services definitions, to enable services discovery, business processes coordination, and services composition in builders and toolchains.
 
 ### Business Rule Management
 Bitcoin blockchain executes scripts in a secure way. It's upcoming release greatly extends the types of scripts that can be created. Ethereum blockchain offers even more powerful scripts, with intermediate storage and loops. These scripts enforce the rules that validate transactions and can become a powerful and secure rule engine for the Enterprise.
