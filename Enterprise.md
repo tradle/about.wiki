@@ -54,17 +54,17 @@ Blockchain already offers a lot of ready-made tools for audit and security analy
 ### Security tech renaissance
 The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig, payment channels, HD wallets, hot-cold storage, and other innovations in key management. These new tools and techniques will be extremely helpful to defend the Enterprise:
 
-* pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures, even DB records could be encrypted.
+* pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like hot and cold wallets). When homomorphic encryption matures, even DB records could be encrypted.
 
-* hardened authentication techniques, e.g. [bitauth](http://blog.bitpay.com/2014/07/01/bitauth-for-decentralized-authentication.html), air-gapped via QR codes, etc.
+* hardened authentication techniques, e.g. [bitauth](http://blog.bitpay.com/2014/07/01/bitauth-for-decentralized-authentication.html), QR code over an air-gap, etc.
 
 * deterministic software production, some methods are used by bitcoin core devs, others can be found in the [gitchain](gitchain.com) project
 
-* make some transactions anonymous so that hacker could not sniff their way around (e.g. Tor, ZeroCash).
+* make some transactions anonymous so that hackers can't sniff their way around (e.g. Tor, ZeroCash).
 
 * zero knowledge proofs for credentials and computation correctness
 
-* use other P2P tech that proved to operate in presence of massive attacks, like DHT and bittorrent
+* use other P2P tech that proved to operate in the presence of massive attacks, like DHT and bittorrent
 
 * harden those P2P technologies with the use of the blockchain (some ideas in [S/Kademlia](http://www.tm.uka.de/doc/SKademlia_2007.pdf))
 
@@ -73,7 +73,7 @@ The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig
 * verify requests based on a chain of prior activities instead of a naked access token (drawing inspiration from bitcoin’s cumulative DMMS, as described in a sidechains whitepaper). Each network participant will incorporate either a full node or an SPV client instead of trusting the access token.
 
 ### Ecosystem
-Blockchain ecosystem grows extremely fast. There is already 20K+ projects on github right now. The IT will be able to pick and choose a variety of tools vetted by the community, augmenting the short listing based on Gartner's magics quadrants and other analyst assessments. For example, we will be able to do all kinds of data transformation into and out of the chain (e.g. we are working on such tools, first of them called bitloader). 
+The blockchain ecosystem is growing extremely fast. There are already 20K+ projects on github right now. IT will be able to pick and choose a variety of tools vetted by the community, augmenting the vendor short list based on Gartner's magics quadrants and other analyst assessments. For example, we will be able to do all kinds of data transformation into and out of the chain (e.g. a tool we're currently developing called bitloader). 
 
 ### New org structure
 New organizational structures will emerge that will make inside/outside much less clear. These clear boundaries started to erode with the extranets in the 90s, then with the multi-tenant cloud platforms, and lately with the smartphones and the IoT. As we move forward we will see value chains where participants have multiple roles and affiliations. We will be designing token based systems that produce gains for any participants, internal or external.
