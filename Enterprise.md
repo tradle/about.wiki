@@ -16,36 +16,36 @@ How will private chains be secured in the absence of the massive and decentraliz
 One known technique is to send periodic hash checkpoints to the public blockchain to assure a proof of publication and thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtably arise.
 
 ### Log or a Database?
-The benefits for the organization in using the private chain extend beyond scalability. Chain is a new secure data structure, a form of a log, not so much a database. But it can be used as a master copy of all data and have the databases replicate from it. In this design chain is a master and database is a slave. 
+The benefits for the organization in using the private chain extend beyond scalability. Chain is a new secure data structure, a form of a log, not so much a database. It can not be considered a DB as it does not provide good searching and filtering, at least not yet. But it can already be used as a master copy of all data and have databases replicate from it. In this design the chain is a master and database is a slave. This design pattern extends to the web and mobile client, which can use a local database synced with the chain.
 
 ### Backup
 Private chain would also be an extremely secure backup storage, and we now that hackers often find our secrets in backups. A slave database can then be bootstrapped from the chain. And chain is a smart backup, as the  database does not need to load all the data from the chain, but only departmental, branch office, group or just a specific employee data for us in the mobile app. 
 
 ### Identity management
-Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. It can also replace key and certificate management servers.
+Private chain can be used as identity and rights management service, instead of LDAP, Active Directory and similar products. It's secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
+
+### Message queues
+Chain provides the persistence (durability) of messages, has asynchronous nature, and provides the event mechanism. So a private chain could serve like IBM's MQ Series, an append-only persistent wire.
 
 ### Enterprise Service Bus
 Private chain can also be used where an Enterprise Service Bus (ESB) product would be used today. 
 
-### Data Dictionary Models
-Chain can carry a Dictionary to facilitate integration, conformance, monitoring, audit. 
+### Enterprise Metadata Repository
+Chain can carry a Data Dictionary as a foundation for Enterprise Data Governance, to facilitate integration, conformance, monitoring, audit.
 
-### In vogue
-I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so. We had previously massive deployments of products based on this argument. Note our XML past, our Application Servers past, etc.
+### Enterprise Services Repository
+Chain can be a registry of services definitions, a metadata store to enable enterprise services discovery, business processes coordination, and services composition in builders and toolchains.
 
-### Message queues
-Chain provides the persistence (durability) of messages, has asynchronous nature, and provides the event mechanism. So a private chain could be a version of MQ Series an an append-only persistent wire. 
+### Enterprise IOT
+Chain can be a registry of equipment, devices, places, network nodes, tokens, etc. As we move towards the Internet Of Things (IoT), each device will need to have an identity, rights, and history of actions. 
+
+### Enterprise Resource Management
+If resource allocations is on-chain, a more dynamic mechanism for their efficient use can be developed. As an added bonus, hackers would not be able to use the same resource too many times without risking detection. Resource could be a use of some service, allocation of virtual machines, use of shipping, use of manufacturing, us of warehousing space, etc.
 
 ### Audit
-Blockchain already offers a lot of ready-made tools for audit and security analysis
-
-### Ecosystem
-As blockchain ecosystem grows, all kinds of data transformation tools will appear (e.g. we are working on such). 
+Blockchain already offers a lot of ready-made tools for audit and security analysis. Its append only immutable structure is perfect for audit. It is also highly structured, unlike many types of logs, and carries identities on every transaction.
 
 ### Other ideas
-– security credentials on-chain, any new clearances on-chain, supported with cryptographic signatures
-– identities for equipment, places, people, network nodes, etc. on-chain
-– resource allocations on-chain, so that hackers would not be able to use the same resource too many times without detection
 – pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures even DB records could be encrypted.
 – hardened authentication techniques, e.g. bitauth, air-gapped via QR codes, etc.
 – deterministic software production, some methods are used by bitcoin core devs, others can be found in gitchain project
@@ -56,5 +56,11 @@ As blockchain ecosystem grows, all kinds of data transformation tools will appea
 – security scripts for the above features run on-chain, so would be harder to bypass
 – verify requests based on a chain of prior activities instead of a naked access token (drawing inspiration from bitcoin’s cumulative DMMS, as described in a sidechains whitepaper). Each network participant will incorporate either a full node or an SPV client instead of trusting the access token.
 
+### Ecosystem
+As blockchain ecosystem grows, all kinds of data transformation tools will appear (e.g. we are working on such). 
+
 ### New org structure
 New organizational structures will emerge that will make inside/outside much less clear. These clear boundaries started to erode with the extranets in the 90s, then with the multi-tenant cloud platforms, and lately with the smartphones and the IoT. As we move forward we will see value chains where participants have multiple roles and affiliations. We will be designing token based systems that produce gains for any participants, internal or external.
+
+### In vogue
+I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so. We had previously massive deployments of products based on this argument. Note our XML past, our Application Servers past, etc.
