@@ -42,7 +42,7 @@ Chain can be a registry of services definitions, to enable services discovery, b
 ### Business Rule Management
 Bitcoin blockchain executes scripts in a secure way. It's upcoming release greatly extends the types of scripts that can be created. Ethereum blockchain offers even more powerful scripts, with intermediate storage and loops. These scripts enforce the rules that validate transactions and can become a powerful and secure rule engine for the Enterprise.
 
-### Enterprise IOT
+### Enterprise IoT
 Chain can be a registry of equipment, devices, places, network nodes, tokens, etc. As we move towards the Internet Of Things (IoT), each device will need to have an identity, rights, relationships and history of actions. 
 
 ### Enterprise Resource Management
