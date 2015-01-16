@@ -58,7 +58,7 @@ The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig
 
 * hardened authentication techniques, e.g. [bitauth](http://blog.bitpay.com/2014/07/01/bitauth-for-decentralized-authentication.html), air-gapped via QR codes, etc.
 
-* deterministic software production, some methods are used by bitcoin core devs, others can be found in gitchain project
+* deterministic software production, some methods are used by bitcoin core devs, others can be found in the [gitchain](gitchain.com) project
 
 * make some transactions anonymous so that hacker could not sniff their way around (e.g. Tor, ZeroCash).
 
