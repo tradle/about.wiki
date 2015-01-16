@@ -51,15 +51,23 @@ Blockchain already offers a lot of ready-made tools for audit and security analy
 ### Security tech renaissance
 The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig, payment channels, HD wallets, hot-cold storage, and other innovations in key management. These new tools and techniques will be extremely helpful to defend the Enterprise:
 
-– pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures even DB records could be encrypted.
-– hardened authentication techniques, e.g. bitauth, air-gapped via QR codes, etc.
-– deterministic software production, some methods are used by bitcoin core devs, others can be found in gitchain project
-– make some transactions anonymous so that hacker could not sniff their way around (e.g. Tor, ZeroCash).
-– zero knowledge proofs for credentials and computation correctness
-– use other P2P tech that proved to operate in presence of massive attacks, like DHT and bittorrent
-– harden those P2P technologies with the use of the blockchain (some ideas in S/Kademlia)
-– security scripts for the above features run on-chain, so would be harder to bypass
-– verify requests based on a chain of prior activities instead of a naked access token (drawing inspiration from bitcoin’s cumulative DMMS, as described in a sidechains whitepaper). Each network participant will incorporate either a full node or an SPV client instead of trusting the access token.
+* pervasive compartmentalization: store data on-chain encrypted with per-transaction keys. Store only what is necessary for the immediate access in a decrypted form (on encrypted drives) in a database (sort of like cold and hot wallets). When homomorphic encryption matures even DB records could be encrypted.
+
+* hardened authentication techniques, e.g. bitauth, air-gapped via QR codes, etc.
+
+* deterministic software production, some methods are used by bitcoin core devs, others can be found in gitchain project
+
+* make some transactions anonymous so that hacker could not sniff their way around (e.g. Tor, ZeroCash).
+
+* zero knowledge proofs for credentials and computation correctness
+
+* use other P2P tech that proved to operate in presence of massive attacks, like DHT and bittorrent
+
+* harden those P2P technologies with the use of the blockchain (some ideas in S/Kademlia)
+
+* security scripts for the above features run on-chain, so would be harder to bypass
+
+* verify requests based on a chain of prior activities instead of a naked access token (drawing inspiration from bitcoin’s cumulative DMMS, as described in a sidechains whitepaper). Each network participant will incorporate either a full node or an SPV client instead of trusting the access token.
 
 ### Ecosystem
 As blockchain ecosystem grows, all kinds of data transformation tools will appear (e.g. we are working on such). 
