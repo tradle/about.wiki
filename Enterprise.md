@@ -66,7 +66,7 @@ The bitcoin blockchain has initiated a renaissance of crypto tech, like multisig
 
 * use other P2P tech that proved to operate in presence of massive attacks, like DHT and bittorrent
 
-* harden those P2P technologies with the use of the blockchain (some ideas in S/Kademlia)
+* harden those P2P technologies with the use of the blockchain (some ideas in [S/Kademlia](http://www.tm.uka.de/doc/SKademlia_2007.pdf))
 
 * security scripts for the above features run on-chain, so would be harder to bypass
 
