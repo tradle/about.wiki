@@ -83,3 +83,6 @@ Finally, blockchain can be used not only for IT infrastructure, but to build app
 
 ### In vogue
 I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so. We had previously massive deployments of products based on this argument. Note our XML past, our Application Servers past, etc.
+
+## Tying public and private chains
+See a new and evolving thought piece on the [use of chains in B2B](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
