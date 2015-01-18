@@ -62,8 +62,10 @@ So the contract (and any of it's validation rules) can now only be executed on t
 Bitcoin blockchain is evolving, if slowly. Next release 0.10  will have [several scalability improvements](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/)
 The 
 
-## Alternative encodings
-- OP_RETURN adds very little bloat to the blockchain and makes such bitcoin transaction outputs provably spent, so it does not bloat the most precious blockchain resource, called the UTXO (unspent transaction outputs). But is has a disadvantage of being highly censorable. 
+## Choices of embedding mechanisms
+Bitcoin was not designed to carry other transactions but moving one type of value, the bitcoins. So, to extend it to move other assets and to move any kind of DB transactions we need a bit of trickery.
+
+- The kosher way. As of version 0.9 Bitcoin offers a method to carry 40 bytes of metadata. It is referred to as OP_RETURN. OP_RETURN adds very little bloat to the blockchain and makes such bitcoin transaction outputs provably spent, so it does not bloat the most precious blockchain resource, called the UTXO (unspent transaction outputs). But is has a disadvantage of being highly censorable. 
 
 - A more controversial, 1 of N multisig, used by Mastercoin and Counterparty, is also prunable, if at some point this 1 of N payment is spent (Mastercoin supposedly provides a sweeper utility for that, not sure about Counterparty though). 
 
