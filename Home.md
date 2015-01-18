@@ -59,9 +59,6 @@ So the contract (and any of it's validation rules) can now only be executed on t
 - problem of creating an SPV client. If blockchain contains tx that is not valid from the point of view of the edge node, then SPV is not possible.
 - Luckily, not all validation rules need the whole network to agree. If I am sending you an order and your validation rules do not pass, your node can mark this order as invalid by creating a new version of the object on the blockchain. If this 'invalid' flag is one for all types of transactions, then reaching consensus and the SPV become possible again.
 
-Bitcoin blockchain is evolving, if slowly. Next release 0.10  will have [several scalability improvements](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/)
-The 
-
 ## Choices of embedding mechanisms
 Bitcoin was not designed to carry other transactions but moving one type of value, the bitcoins. So, to extend it to move other assets and to move any kind of DB transactions we need a bit of trickery.
 
@@ -70,3 +67,12 @@ Bitcoin was not designed to carry other transactions but moving one type of valu
 - A more controversial, 1 of N multisig, used by Mastercoin and Counterparty, is also prunable, if at some point this 1 of N payment is spent (Mastercoin supposedly provides a sweeper utility for that, not sure about Counterparty though). 
 
 - Another method, P2SH with 1 of N multisig is considered even less resource intensive for the bitcoin blockchain as P2SH outputs are not included in the UTXO. This method requires a redeeming script to be stored off-chain, possibly in the DHT. This method is new and requires more research.
+
+## Future
+- Bitcoin is evolving, if slowly. Next release 0.10 will have [several scalability improvements](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/), like block sharding, headers-first node bootstrapping, P2SH almost unlimited scripting and more. 
+
+- Blockstream raised $21M for sidechains and other projects that offer much faster bitcoin evolution.
+
+- Ethereum release is around the corner and will force Bitcoin to evolve even faster.
+
+This is all good news for those of us who believe that we are entering a new Internet era, as important as when the Web was born.
