@@ -50,16 +50,14 @@ This addresses security and helps with the scaling.
 - Security: the message will be readable by both the sender and receiver, but no one else. 
 - Scaling: the bulk of message storage will be outside of blockchain nodes and the level of replications could be fine tuned, to say 100x, not all of the blockchain nodes, which could be in the thousands.
 
-The problem though is that the contract code can not now read the [encrypted] booking message, thus it can not check the booking dates against the listing's schedule, can not check if tenant is approved by the host, can not check that the price is matching the listing or any special offers, etc., etc.
+## Transaction Validation off-chain
+In the example the contract code can not now read the [encrypted] booking message, thus it can not validate it, e.g. check the booking dates against the listing's schedule, check if tenant is approved by the host, check that the price is matching the listing / special offers, etc., etc.
 
-So the contract can now only be executed on the edge nodes, that have access to the wallet which has keys to decrypt the transaction's data. This dapp requires new infrastructure, e.g. Counterparty + Ethereum Ethereum EVM or a Mist browser running the EVM to execute contracts. 
+So the contract (and any of it's validation rules) can now only be executed on the edge nodes, nodes that have access to the wallet which has keys to decrypt the transaction's data. This dapp requires new contract execution infrastructure. If you do validation on the edge, you need to solve hard problems:
 
-How would you design such a dapp without the above infrastructure changes?﻿
-You don't. But if you do validation on the edge, you need to solve hard problems:
-
-- validation consensus problem
-- problem of creating an SPV client (if blockchain contains tx that is not valid from the point of view of the edge node, then SPV is not possible).
-- Luckily, not all validation rules need the whole network to agree. If I am sending you an order and your validation rules mark it as invalid, you could just mark it as invalid by creating a new version of the object on the blockchain. If this 'invalid' flag is one for all types of transactions, SPV is still possible.
+- validation consensus problem. Each edge node may have a different version of a contract engine or may be even an implementation in a different language. Consensus may not be reached and network will split.
+- problem of creating an SPV client. If blockchain contains tx that is not valid from the point of view of the edge node, then SPV is not possible.
+- Luckily, not all validation rules need the whole network to agree. If I am sending you an order and your validation rules do not pass, your node can mark this order as invalid by creating a new version of the object on the blockchain. If this 'invalid' flag is one for all types of transactions, then reaching consensus and the SPV become possible again.
 
 Bitcoin blockchain is evolving, if slowly. Next release 0.10  will have [several scalability improvements](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/)
 The 
