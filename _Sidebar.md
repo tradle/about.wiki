@@ -2,6 +2,7 @@
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Future, operating business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 * [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
+  * [B2B as unmarketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
 * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
