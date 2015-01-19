@@ -30,6 +30,10 @@ _Answers assume a blockchain extended by Tradle_
 6. Ownership of data. Blockchain robs the apps of their current power source and, if this model dominates, it will lead to a disruption of the biggest internet properties.
 7. Distributed systems are more resilient. Distributed systems are built with an assumption of dynamic membership and constant failures. Bitcoin full nodes and bittorrent are the examples.
 
-What challenges does blockchain present?
+What challenges does the blockchain present?
 ===================================
 Well, it rips the database from out of the app's belly, and puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions. So challenges are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued
+
+Research topics
+===============
+Blockchains validate transactions by executing scripts those transactions carry or, as in Ethereum scripts recorded upfront. Invalid transactions do not get into the chain. This challenges scalability of the system, 
