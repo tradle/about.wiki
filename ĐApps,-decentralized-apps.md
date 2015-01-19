@@ -32,8 +32,8 @@ _Answers assume a blockchain extended by Tradle_
 
 What challenges does the blockchain present?
 ===================================
-Well, it rips the database from out of the app's belly, and puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions. So challenges are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued
+Well, it rips the database from out of the app's belly, and puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions (re-org). So challenges for syncing with the blockchain are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued ...
 
 Research topics
 ===============
-Blockchains validate transactions by executing scripts those transactions carry or, as in Ethereum scripts recorded upfront. Invalid transactions do not get into the chain. This challenges scalability of the system, 
+Blockchains validate transactions by executing scripts those transactions carry or scripts uploaded upfront (i.e. Ethereum). Invalid transactions do not get into the chain. Unfortunately if transaction needs to be private and the data on it is encrypted, the script can not be written to validate it and transaction will be recorded in the block, while validation will have to be done on the edge of the network. This creates a possibility of a network split (fork). It also makes creating SPV clients almost impossible, and thus one needs to run and maintain a full node for clients offload their validation to. This makes server-less apps impossible. If we could create a generic method of confirming validation of transactions, this problem might be solved. That means if I sent you an order and you accepted it, after running validation on it, you could theoretically create the next transaction to 'mark' the validation of a prior transaction.
