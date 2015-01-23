@@ -1,3 +1,6 @@
+## TL;DR;
+Chain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a PGP keyserver. Apps provide identity validation rules, from the alias to a full KYC-compliance.
+
 ## Introduction
 When we built supply chain management systems in the past we had to deal with a lot of identity issues for authentication, access control, for locating a proper company to cut orders/invoices/shipments to, for mapping between people and organizations:
 
