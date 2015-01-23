@@ -1,4 +1,4 @@
-## TL;DR;
+## Abstract TL;DR
 Chain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a PGP keyserver. Apps provide identity validation rules, from the alias to a full KYC-compliance.
 
 ## Introduction
