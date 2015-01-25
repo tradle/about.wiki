@@ -8,7 +8,7 @@ Chain is extended to store versions of objects; identity is just a type of objec
 * A. Indeed pub key can be used in a minimalistic identity implementation. But consider that you will be forced to re-use your private-public key pair for all your transactions to have a stable identity. If you switch to another pair, how will I know it is still you?
 
 ## Identity Attributes
-Apps might like toassociate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
+Apps might like to associate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
 
 ## Identity links, e.g. transactions, reviews
 Continuity of identity (stable identity) allows orders, invoices, reviews and any other transactions created by the apps refer to the identity, much like links on the web.
