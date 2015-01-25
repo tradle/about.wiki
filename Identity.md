@@ -49,3 +49,8 @@ The difficulty is to develop SPV clients for these validations. SPV in Ethereum 
 Connecting identities
 =====================
 You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile or in reverse. E.g. you post some random number on your facebook profile, and then you post same number on your identity, this way proving that you control both. 
+
+FAQ
+===
+Q. Why not use the Namecoin? 
+A. We love what namecoin guys are doing, but it does not seem we need namecoin since we have a way to store objects, with the DHT + bittorrent. Since identities are just objects, we do not need another chain to keep them. We do not really need another level of complexity, which comes from running a full namecoin node (and then maintain it, upgrades, etc.), having to setup a namecoin wallet, buy and manage namecoins, etc.
