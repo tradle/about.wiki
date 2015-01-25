@@ -2,6 +2,14 @@
 Chain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a PGP keyserver. Apps provide identity validation rules, from the alias to a full KYC-compliance.
 
 ## Introduction
+###Continuity of identity
+TDB
+###Attributes of identity, including transactional stats
+TBD
+###Identity links, e.g. transactions, reviews
+TBD
+
+## Past experience
 When we built supply chain management systems in the past we had to deal with a lot of identity issues for authentication, access control, for locating a proper company to cut orders/invoices/shipments to, for mapping between people and organizations:
 
 - we needed to record actions of the individuals that represented some organizations. Sometimes one individual was a contact for a couple of organizations.
@@ -33,4 +41,3 @@ To be developed
 - Other objects signed with the particular Identity need to be validated in the context of keys changing on that Identity. That is if my signing key changed in May, objects signed by me in April are valid as signed by old key, and objects signed in May are signed with a new key.
 
 The difficulty is to develop SPV clients for these validations. SPV in Ethereum is trivial, as validation can be done by a contract for each object modification transaction. Thus the blockchain will only contain valid transactions and SPV client only needs to achieve high confidence that the transaction was recorded on the valid block. But when validation of transactions is done on the edge nodes, SPV client needs to validate the whole object's version chain till the genesis of this object. Man!
-
