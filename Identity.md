@@ -45,3 +45,7 @@ To be developed
 - Other objects signed with the particular Identity need to be validated in the context of keys changing on that Identity. That is if my signing key changed in May, objects signed by me in April are valid as signed by old key, and objects signed in May are signed with a new key.
 
 The difficulty is to develop SPV clients for these validations. SPV in Ethereum is trivial, as validation can be done by a contract for each object modification transaction. Thus the blockchain will only contain valid transactions and SPV client only needs to achieve high confidence that the transaction was recorded on the valid block. But when validation of transactions is done on the edge nodes, SPV client needs to validate the whole object's version chain till the genesis of this object. Man!
+
+Connecting identities
+=====================
+You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile or in reverse. E.g. you post some random number on your facebook profile, and then you post same number on your identity, this way proving that you control both. 
