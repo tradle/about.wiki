@@ -54,3 +54,7 @@ FAQ
 ===
 Q. Why not use the Namecoin? 
 A. We love what namecoin guys are doing, but it does not seem we need namecoin since we have a way to store objects, with the DHT + bittorrent. Since identities are just objects, we do not need another chain to keep them. We do not really need another level of complexity, which comes from running a full namecoin node (and then maintain it, upgrades, etc.), having to setup a namecoin wallet, buy and manage namecoins, etc.
+
+Other work on identity
+=======================
+Timo Hanke created a [patch to bitcoind](https://github.com/bcpki/bitcoin/wiki) that adds certificates functionality.
