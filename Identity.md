@@ -10,6 +10,9 @@ Chain is extended to store versions of objects; identity is just a type of objec
 ## Identity Attributes
 Apps might like to associate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
 
+## Connecting identities
+You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile or in reverse. E.g. you post some random number on your facebook profile, and then you post same number on your identity, this way proving that you control both. 
+
 ## Identity links, e.g. transactions, reviews
 Continuity of identity (stable identity) allows orders, invoices, reviews and any other transactions created by the apps refer to the identity, much like links on the web.
 
@@ -45,10 +48,6 @@ To be developed
 - Other objects signed with the particular Identity need to be validated in the context of keys changing on that Identity. That is if my signing key changed in May, objects signed by me in April are valid as signed by old key, and objects signed in May are signed with a new key.
 
 The difficulty is to develop SPV clients for these validations. SPV in Ethereum is trivial, as validation can be done by a contract for each object modification transaction. Thus the blockchain will only contain valid transactions and SPV client only needs to achieve high confidence that the transaction was recorded on the valid block. But when validation of transactions is done on the edge nodes, SPV client needs to validate the whole object's version chain till the genesis of this object. Man!
-
-Connecting identities
-=====================
-You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile or in reverse. E.g. you post some random number on your facebook profile, and then you post same number on your identity, this way proving that you control both. 
 
 FAQ
 ===
