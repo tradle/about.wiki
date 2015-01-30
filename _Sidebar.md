@@ -10,3 +10,4 @@
     * [Bitkeeper incentives](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
   * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
+* [B2B as unmarketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
