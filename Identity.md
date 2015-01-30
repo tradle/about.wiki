@@ -1,5 +1,5 @@
 ## Abstract TL;DR
-Chain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). Apps provide identity validation rules, from an [alias](http://en.wikipedia.org/wiki/Pseudonymity) to a real name with full KYC-compliance.
+Chain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). Apps provide identity validation rules, that can vary from an [alias](http://en.wikipedia.org/wiki/Pseudonymity) to a real name with full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer).
 
 ## Identity continuity
 * Q. We have a pseudo identity on a blockchain in a form of a bitcoin address. Why do we need anything else?
