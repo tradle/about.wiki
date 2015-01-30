@@ -2,6 +2,8 @@ Introduction
 ============
 Blockchain is a new data structure that Enterprise will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
 
+I recently [gave a talk](https://twitter.com/cryptoecon/status/560623353157804034) on how blockchain can disrupt Enterprise IT at [Cryptoeconomicon](Cryptoeconomicon.com) in Mountain View. See [the presenation slides](https://docs.google.com/a/tradle.io/presentation/d/13yjCBsrBIwkRHiPCVbAzrpMkRbtxYJkrvJUImHFmRd0).
+
 ## Public and Private blockchains 
 Enterprises will not be comfortable with putting all data on a public chain. And frankly today it will not scale. 
 
