@@ -8,6 +8,6 @@
   * Software components
     * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
     * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
-      * [storage incentives algorithm](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
-    * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)
+    * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
+  * [storage incentives](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
