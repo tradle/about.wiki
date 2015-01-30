@@ -27,7 +27,7 @@ The blockchain is a new secure data structure, somewhere between a log and a dat
 Private chains could also serve as extremely secure backup storage, as backups are often targets of hacker attacks. A slave database can be bootstrapped from a chain. Chain can be used for partial restore, using wallet as a filter for transactions that we want to load, e.g. only departmental, branch office, group or just a specific employee data for use in the mobile app (can also be used like a cloud to enable sync between mobile devices). 
 
 ### Identity management
-Private chains can be used as an identity and rights management service, instead of LDAP, Active Directory and similar products. Its secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable.
+Private chains can be used as an identity and rights management service, instead of LDAP, Active Directory and similar products. Its secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable. Note our ongoing work on [Identity on chain](https://github.com/tradle/about/wiki/Identity).
 
 ### Message queues
 Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire.
