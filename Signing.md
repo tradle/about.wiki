@@ -1,7 +1,9 @@
-** Abstract, TL;DR:
+Introduction
+==================
 Decentralized systems need decentralized trust. Digital signatures may state the agreement with content, witnessing, verification of correctness, etc. Signature uses a signing key (or one of the signing keys) from the Identity object.
 
-** Attestation - signing a specific statement
+Attestation - signing a specific statement
+==========================================
 When we are signing something we are making a statement. Statements are specific to a context. For now, let's enumerate some of the scenarios. Later we will split them between the needs of the application, the laws of the land, objective and subjective:
 
 1. Verification of identity 
@@ -20,5 +22,6 @@ When we are signing something we are making a statement. Statements are specific
 4. Witnessing
 5. I agree with ...
 
-** Hierarchy of trust
+Hierarchy of trust
+==================
 In the organizational setting it is often require for a member to act on behalf of the the organization. On the other hand it is important to have personal accountability. Therefore the organization will entitle its members to act independently by signing their keys. Now an employee can sign with their own keys, and these keys can be revoked upon employee leaving the company or upgraded upon the promotion.
