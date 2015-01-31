@@ -1,6 +1,6 @@
 Imagine
 =======
-Imagine a future where abundance, not scarcity is a norm. In this world we tradle the energy we pour into our work, for coins to pay for living and our whims.
+Imagine a future where abundance, not scarcity is a norm. In this world we tradle the energy we pour into our work for coins that pay our living and whims.
 
 Who
 ===
