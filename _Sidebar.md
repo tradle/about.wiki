@@ -11,3 +11,4 @@
     * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
   * [storage incentives](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
+  * [Signing](https://github.com/tradle/about/wiki/Signing)
