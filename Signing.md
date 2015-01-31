@@ -6,7 +6,7 @@ Attestation
 ===========
 When we are signing something we are making a statement. Statements are context-specific. For now, let's enumerate some of the scenarios. Later on we will split them between the needs of the application, the laws of the land, objective and subjective statements, etc.
 
-1. Verification of identity 
+1. Verification of identity (web of trust)
   - I confirm the identity of another person or organization. This verification can have levels of verification:
     - automatic, verifying the identity, based on the ownership of social accounts, number of followers, ownership of the domains, email confirmation, phone number confirmation (code is delivered via SMS or a programmed voice call), automatic background checks.
     - manual, verifying the identity with phone calls, emails, photos, etc.
