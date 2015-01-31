@@ -38,7 +38,11 @@ _here is a preliminary identity design we are working on right now_
 
 1. we provide no uniqueness of names, unlike the domain registrars, social networks, namecoin, onename.io, etc. There is no uniqueness of names in real life either. Instead the identity is just a hash of a [json] object that contains a public key. Identity object can not be modified directly, but a new version of it can be created, pointing to a previous version. The owner of the identity object can optionally connect it with the real life credentials, e.g. the social account, internet domain, email, etc. by proving the proof of ownership of that account the way onename.io does it, the way Google Analytics does it, etc. This allows a spectrum of identities from fully anonymous to fully disclosed and verified. This also allows a person to have multiple identities, for work, for social, for gaming, for interest-specific forums. To simulate OAUTH2, a new site-specific identity can be created and signed with person’s other identity.
 2. a collection of identity objects on the blockchain are equivalent to a key management server.
-3. one pub keys is not enough. We actually need one for signing, another for encryption, etc. It is a normal practice in PGP.
+3. one pub keys is not enough. We need a hierarchy of keys, like in PGP. We will use HD wallets for that. Master key is used only to issue next level keys:
+  1. signing key
+  2. encryption key
+  3. attestation, or web-of-trust key
+  4. revocation key 
 4. we also need to use sub-keys, like in PGP, so that the sub-key can be revoked, if compromised or expired, while keeping the master key safely offline. This is quite easy to achieve with the [HD wallet's hierarchical keys](https://en.bitcoin.it/wiki/Deterministic_wallet).
 
 Think of the identity hash as a bitcoin address, it is indeed public. So to assert anything with this identity you need to sign the object you are creating or changing with the identity’s private key. Specifically it is a private key that corresponds to a public key that you published in your identity’s object (json). The signature is not placed on the bitcoin transaction, as OP_RETURN has only 40 bytes. The signature is added to a [json] object that is modified with this identity.
