@@ -1,6 +1,6 @@
 Introduction
 ==================
-Decentralized systems need decentralized trust. Digital signatures may state the agreement with content, witnessing, verification of correctness, etc. Signature uses a signing key (or one of the signing keys) from the Identity object.
+Decentralized apps need a way for Identities to affirm their actions. Digital signatures are used to state the agreement with the content, witnessing the action, verification of correctness, etc. Technically signature is produced from an on-chain object and the Identity's signing key. Signature becomes another property of that object.
 
 Attestation
 ===========
