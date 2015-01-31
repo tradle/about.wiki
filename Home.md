@@ -12,7 +12,7 @@ We want to build a decentralized commerce network, which we call Tradenet (hence
 
 It is time to create an architecture that [does not lend itself to so much concentration of data in one set of hands](https://medium.com/backchannel/internet-under-fire-gets-new-manifests-207a922b459e). Our dream is for this architecture not only to restore our constitutional rights, but to allow individuals and small teams outperform large corporations. 
 
-Blockchain is a new type of data structure
+Blockchain - new type of data structure
 ==========================================
 
 1. Bitcoin's blockchain is the first ever [organizationally decentralized and logically centralized](http://continuations.com/post/105272022635/bitcoin-clarifying-the-foundational-innovation-of) transaction log.
