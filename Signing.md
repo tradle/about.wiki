@@ -2,8 +2,8 @@ Introduction
 ==================
 Decentralized systems need decentralized trust. Digital signatures may state the agreement with content, witnessing, verification of correctness, etc. Signature uses a signing key (or one of the signing keys) from the Identity object.
 
-Attestation - signing a specific statement
-==========================================
+Attestation
+===========
 When we are signing something we are making a statement. Statements are specific to a context. For now, let's enumerate some of the scenarios. Later we will split them between the needs of the application, the laws of the land, objective and subjective:
 
 1. Verification of identity 
