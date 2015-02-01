@@ -1,8 +1,11 @@
-KYC - that is process for business to verify the identity of the client. 
-On a slide below we are trying to show the model of the process of confirming the client's identity without actually sharing the information that proves it.
+KYC - is process that business use to verify the identity of their client. 
+
+On the slide below we were trying to think of a model of how the client will confirm his identity without repeatedly providing it to the different institutions.
 
 For example:
-The Bank gathered all the information for a newly created company. When the company decides to buy the insurance for their products it produces it should build their profile again with already the Insurance company and so on.
 
-Instead the Bank puts all the information about the client on a blockchain and gives the client verification 
+The Bank is gathering all the information for a newly created company (takes hours :-)), puts all the verified documents on a blockchain, links them to the identity of the company and company's founders/employees whose identities also on a blockchain. Customer has the verifying codes for all the provided docs. 
+
+When the company decides to buy the insurance for their products or write the patents for their innovations, company should build their profile again with already the Insurance/Patent company. Instead of doing it traditional way (see Bank paragraph) the company provides verification codes of the identity and the required documents to the next inquirer (Insurance company, Patent organization) that can get all the needed information from a blockchain and auto create profile of the company without the usual ordeal.
+
 ![](http://tradle.io/KYC.jpg)
