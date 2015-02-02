@@ -10,16 +10,16 @@ According to S/Kademlia paper, a whole set of attacks is eliminated if there is 
 1. encrypting all traffic
 1. controlling what can be put in DHT. Ideally any value has to have a corresponding blockchain transaction, but not reveal the transaction hash to preserve privacy/anonymity. 
   1. Each object stored in the DHT contains the hash of the blockchain transaction for the previous version of this object. This is necessary for SPV (but may not be sufficient).
-  1. Each object can point to the transaction on the blockchain that created it. To store object A:
+  1. Each object can point to the transaction on the blockchain that created it. To break the circular dependency object must include the whole tx body and calculate tx hash later on. To store object A:
     1. Calculate infoHash I of A
-    1. Create tx T with OP_RETURN = I
-    1. Add T to A to get A'
+    1. Create blockchain transaction T with the OP_RETURN set to I
+    1. Create new object A' by appending T to A
     1. Calculate infoHash I' of A'
     1. Create T' with OP_RETURN = I'
-    1. Publish T', and store A' in the DHT
+    1. Publish T' on the blockchain, and store I'->A' in the DHT
 
-  1. Given A', to locate the bitcoin tx that points to it:
-    1. Parse A' to get A and T
+  1. Given I' and A', to locate T' on the blockchain:
+    1. Split A' into A and T
     1. Replace the OP_RETURN in T to I' to get T'
     1. Calculate the transaction hash of T' and look it up in the blockchain
  
