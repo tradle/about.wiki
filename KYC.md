@@ -24,7 +24,7 @@ When the company decides to buy the insurance for their products or write the pa
 On the image below we were trying to scribble :-) the idea of the model of how the client will prove his identity ones it was created somewhere and thus be rid of going every time through the same ordeal of creating personal/company profiles in the different institutions.
 
 **Bank** clerk clicks on 'SIGN' button on a displayed resource that represents some document. 
-JSON object gets generated for this resource and is sent to [Signing](https://github.com/tradle/about/wiki/Signing) application that is a separate application from the one where clerk views the document. Clerk reviews the JSON (raw or with some other readable tool) and signs it. Signing documents could be performed for different actions such as: received, approved, verified, etc. Client has all the signatures for all the documents.
+JSON object gets generated for this resource and is sent to [Signing](https://github.com/tradle/about/wiki/Signing) application that is a separate application from the one where clerk views the document. Clerk reviews the JSON (raw or with some other readable tool) and signs it with his/her level of clearance. If needed the document bubbles up to the next level and next. 
 
 
 ![](http://tradle.io/KYC.jpg)
