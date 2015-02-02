@@ -11,10 +11,11 @@ The **Bank** is gathering all the information for a newly created company (takes
 1. signs documents and puts them on a blockchain.
 1. links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts this on a blockchain.
 
-The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the clerk and the document itself. Attestation - as of now - has three components:
+The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the clerk and the document itself. Attestation has these components:
 *  WHO - the company/clerk who is signing
 *  ACTION - such as received, verified, approved etc.
-*  DOCUMENT - PROFILE link
+*  link to the DOCUMENT
+*  link to the PROFILE
 
 **Client has the attestations for all provided documents.**
 
