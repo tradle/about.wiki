@@ -19,12 +19,9 @@ All traffic is encrypted with the help of shared secret.
 ##Controlling what can be put in DHT
 Ideally any value has to have a corresponding blockchain transaction, but not reveal the transaction hash to preserve privacy/anonymity. We use two techniques.
 
-###Link to a previous blockchain transaction
- 
-Each object stored in the DHT contains the hash of the blockchain transaction for the previous version of this object. This is necessary for SPV (but may not be sufficient).
+**Link to a previous blockchain transaction**. Each object stored in the DHT contains the hash of the blockchain transaction for the previous version of this object. This is necessary for SPV (but may not be sufficient).
 
-###Link to a blockchain transaction that created this object
-Each object can point to the transaction on the blockchain that created it. To break the circular dependency object must include the whole tx body and calculate tx hash later on. 
+**Link to a blockchain transaction that created this object**. Each object can point to the transaction on the blockchain that created it. To break the circular dependency object must include the whole tx body and calculate tx hash later on. 
   1. To store object A:
     1. Calculate infoHash I of A
     1. Create blockchain transaction T with the OP_RETURN set to I
