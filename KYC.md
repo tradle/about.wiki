@@ -6,7 +6,8 @@ _**Example**_
 
 The **Bank** is gathering all the information for a newly created company (takes hours :-)) and based on it: 
 
-1. creates identity profiles for company and it's founders/employees signs and puts them on a blockchain, 
+1. creates identity profiles for company and it's founders/employees
+1. signs company and people's profiles and puts them on a blockchain
 1. signs documents and puts them on a blockchain.
 1. links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts this on a blockchain.
 
