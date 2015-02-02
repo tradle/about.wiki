@@ -24,7 +24,7 @@ When we are signing something we are making a statement. Statements are context-
 
 Hierarchy of trust
 ==================
-In the organizational setting it is often require for a member to act on behalf of the the organization. On the other hand it is important to have personal accountability. Therefore the organization will entitle its members to act independently by signing their keys. Now an employee can sign with their own keys, and these keys can be revoked upon employee leaving the company or upgraded upon the promotion.
+In the organizational setting it is often require for a member to act on behalf of the organization. On the other hand it is important to have personal accountability. Therefore the organization will entitle its members to act independently by signing their keys. Now an employee can sign with their own keys, and these keys can be revoked upon employee leaving the company or upgraded upon the promotion.
 
 Security considerations
 =======================
