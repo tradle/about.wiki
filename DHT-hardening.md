@@ -21,7 +21,7 @@ Ideally any value has to have a corresponding blockchain transaction, but not re
 
 **Link to a previous blockchain transaction**. Each object stored in the DHT contains the hash of the blockchain transaction for the previous version of this object. This is necessary for SPV (but may not be sufficient).
 
-**Link to a blockchain transaction that created this object**. Each object can point to the transaction on the blockchain that created it. To break the circular dependency object must include the whole tx body and calculate tx hash later on, with a small trick. We store tx body with empty OP_RETURN (as we do not know it yet). When we need to calculating tx hash we set a correct OP_RETURN. Below is a more formal algo:
+**Link to a blockchain transaction that created this object**. Each object points to the blockchain tx that created it. To break the circular dependency the object must include the whole tx body and calculate tx hash later on, with a small trick like this. We store tx body with empty OP_RETURN (as we do not know it yet). When we need to calculating tx hash we set a correct OP_RETURN. Below is a more formal algo:
 
   1. To store object A:
     1. Calculate infoHash I of A
