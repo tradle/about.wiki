@@ -1,26 +1,22 @@
 ##Abstract
 To us the blockchain is a logically centralized organizationally decentralized global DB. But it is limited in the type of transactions it can carry. We use the DHT to store the extended blockchain transactions thus avoiding blockchain bloat, which is created in other embedded consensus systems, like Counterparty and Mastercoin. We employ the bittorrent DHT since it has the most users (5-10M active users at any given moment). Unfortunately this so-called mainline DHT (a variant of Kademlia DHT) has known attack vectors that were not addressed. We use the blockchain to harden the DHT against the [the attacks described in S/Kademlia paper](http://www.tm.uka.de/doc/SKademlia_2007.pdf).
 
-controlling nodeid allocation for DHT nodes
-===========================================
+## Controlling nodeid allocation for DHT nodes
 According to S/Kademlia paper, a whole set of attacks is eliminated if there is a central server that controls nodeid creation. Instead we are using the blockchain to derive the nodeid in a way that the node creator can not control: The node creator creates a blockchain tx announcing the intention to create a DHT node. When this tx is put in a block, the nodeid can be calculated: H(tx_hash, block_hash). Since block hashes cannot be predicted, the nodeid cannot be chosen by the node creator.
 
-auditing DHT node creation
-===========================================
+## Auditing DHT node creation
 If every node has a corresponding blockchain transaction, this transparency is a deterrent for bad actors.
 
-Node reputation
-===========================================
+## Node reputation
 Each node is evaluating other nodes and may report bad actors to the blockchain. This needs to be done in a way that will not allow smearing the reputation.
 
-authenticating nodes
-===========================================
+##Authenticating nodes
+Each node is identified with a public key and is signing each message with its private key.
 
-encrypting all traffic
-===========================================
+##Encrypting all traffic
+All traffic is encrypted with the help of shared secret.
 
-controlling what can be put in DHT
-===========================================
+##Controlling what can be put in DHT
 Ideally any value has to have a corresponding blockchain transaction, but not reveal the transaction hash to preserve privacy/anonymity. We use two techniques.
 
 ###Link to a previous blockchain transaction
@@ -42,6 +38,5 @@ Each object can point to the transaction on the blockchain that created it. To b
     1. Replace the OP_RETURN in T to I' to get T'
     1. Calculate the transaction hash of T' and look it up in the blockchain
  
-incentives for DHT nodes 
-=================================
+##Incentives for DHT nodes 
 To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
