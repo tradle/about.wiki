@@ -19,7 +19,7 @@ The last statement of signing is what we call attestations. Attestations could b
 
 When the company decides to buy the insurance for their products or write the patents for their innovations, company should build their profile again with already the **Insurance/Patent** company. Instead of doing it traditional way (see the **Bank** paragraph) the company provides the identity hash and attestations for the the required documents (_verification codes that were previously created in the **Bank**_) to the next inquirer (Insurance company, Patent organization). The Insurance/Patent issuing company  can get all the needed information from a blockchain and create profile of the company without the usual ordeal.
 
-##The design (the how to)
+##The how to
 
 On the image below we were trying to scribble :-) the idea of the model of how the client will prove his identity ones it was created somewhere and thus be rid of going every time through the same ordeal of creating personal/company profiles in the different institutions.
 
