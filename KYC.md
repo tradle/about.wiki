@@ -19,7 +19,7 @@ The last step is an attestation. Attestations could be of different kinds. It de
 
 **Client has the attestations for all provided documents.**
 
-When the company decides to buy the insurance for their products or write the patents for their innovations, company should build their profile again with already the **Insurance/Patent** company. Instead of doing it traditional way (see the **Bank** paragraph) the company provides the identity hash and attestations for the the required documents (_verification codes that were previously created in the **Bank**_) to the next inquirer (Insurance company, Patent organization). The Insurance/Patent issuing company  can get all the needed information from a blockchain and create profile of the company without the usual ordeal.
+Then the company decides to buy the insurance for their products. Company should build their profile again with already the **Insurance** company. Instead of doing it traditional way (see the **Bank** paragraph) the company provides the identity hash and attestations for the the required documents (_which were previously created in the **Bank**_) to the next inquirer (Insurance company). The Insurance issuing company gets all the needed information from a blockchain and creates profile of the company without the usual ordeal.
 
 ##The how to  ![](http://tradle.io/howTo.png)
 
