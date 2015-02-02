@@ -6,14 +6,14 @@ _**Example**_
 
 The **Bank** is gathering all the information for a newly created company (takes hours :-)) and based on it: 
 
-1.  creates identity profiles for company and it's founders/employees signs and puts them on a blockchain, 
-1.  links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities,
-1. signs (along with the link) documents and puts them on a blockchain.
+1. creates identity profiles for company and it's founders/employees signs and puts them on a blockchain, 
+1. signs documents and puts them on a blockchain.
+1. links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts this on a blockchain.
 
-The result of signing is what we call attestations. Attestations could be of different kind. It depends on the level of clearance of the clerk and the document itself. Attestation - now - has three components:
+The last statement of signing is what we call attestations. Attestations could be of different kinds. It depends on the level of clearance of the clerk and the document itself. Attestation - as of now - has three components:
 *  WHO - the company/clerk who is signing
 *  ACTION - such as received, verified, approved etc.
-*  DOCUMENT
+*  DOCUMENT- profile link
 
 **Client has the attestations for all provided documents.**
 
