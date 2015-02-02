@@ -4,7 +4,7 @@ To us the blockchain is a logically centralized organizationally decentralized g
 ##Hardening techniques
 1. controlling nodeid allocation for DHT nodes.
 According to S/Kademlia paper, a whole set of attacks is eliminated if there is a central server that controls nodeid creation. Instead we are using the blockchain to derive the nodeid in a way that the node creator can not control: The node creator creates a blockchain tx announcing the intention to create a DHT node. When this tx is put in a block, the nodeid can be calculated: H(tx_hash, block_hash). Since block hashes cannot be predicted, the nodeid cannot be chosen by the node creator.
-1. auditing DHT node creation. If every node has a corresponding blockchain transaction, this transparency is a deterrent for bad actors. Each json object contains hash of the blockchain transaction for the previous version of this object.
+1. auditing DHT node creation. If every node has a corresponding blockchain transaction, this transparency is a deterrent for bad actors.
 1. Node reputation. Each node is evaluating other nodes and may report bad actors to the blockchain. This needs to be done in a way that will not allow smearing the reputation.
 1. authenticating nodes
 1. encrypting all traffic
