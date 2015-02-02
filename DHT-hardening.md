@@ -7,4 +7,4 @@ According to
 1. authenticating nodes
 1. encrypting all traffic
 1. controlling what can be put in DHT. Ideally any value has to have a corresponding blockchain transaction, but not reveal the transaction hash to preserve.
-1. creating incentives for DHT nodes for long term data storage.
+1. creating incentives for DHT nodes for [the long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives).
