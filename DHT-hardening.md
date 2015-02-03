@@ -6,7 +6,7 @@ Mark @ Tradle has come up with most of the algorithms here. Bryan Vu constantly 
 
 ## Controlling nodeid allocation for DHT nodes
 According to S/Kademlia paper, a whole set of attacks is eliminated if there is a central server that controls nodeid creation. Instead we are using the blockchain to derive the nodeid in a way that the node creator can not control: The node creator creates a blockchain tx announcing the intention to create a DHT node. When this tx is accepted into a blockchain block, the nodeid can be calculated: H(tx_hash, block_hash). Since block hashes cannot be predicted, the nodeid cannot be chosen by the node creator. 
-__Note that tx may take some time to confirm, so node will need to use a temporary node id with limited capabilities, like only the ability to search, but not create transactions. All nodes need to recognize and heavily sensor unconfirmed nodes.__
+_Note that tx may take some time to confirm, so node will need to use a temporary node id with limited capabilities, like only the ability to search, but not create transactions. All nodes need to recognize and heavily sensor unconfirmed nodes._
 
 ## Auditing DHT node creation
 If every node has a corresponding blockchain transaction, this transparency is a deterrent for bad actors.
@@ -27,7 +27,8 @@ We use two pointers, a pointer to current tx and a previous tx:
 
 **Link to a previous tx**. Each object stored in the DHT contains the hash of the tx for the previous version of this object. This is necessary for SPV (but may not be sufficient).
 
-**Link to a blockchain transaction that created this object**. We can't point to a tx that created this object directly, since this tx is pointing to our object, and it would be a circular dependency. But we can point to the current blockchain block height. Link verifier will need to scan the blockchain starting with this block for the tx that points to this object. Note that the verifier will need to step back several blocks to account for blockchain reorgs.
+**Link to a blockchain transaction that created this object**. We can't point to a tx that created this object directly, since this tx is pointing to our object, and it would be a circular dependency. But we can point to the current blockchain block height. Link verifier will need to scan the blockchain starting with this block for the tx that points to this object. 
+_Note that the verifier will need to step back several blocks to account for blockchain reorgs._
 
 ##Incentives for DHT nodes 
 To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
