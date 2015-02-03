@@ -9,6 +9,7 @@
     * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
     * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
     * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
+  * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
   * [incentives to keep the data](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
