@@ -17,24 +17,13 @@ Each node is identified with a public key and is signing each message with its p
 All traffic is encrypted with the help of shared secret.
 
 ##Controlling what can be put in DHT
-Ideally any value has to have a corresponding blockchain transaction, but not reveal the transaction hash to preserve privacy/anonymity. We use two techniques.
+Every object points to a blockchain transaction (tx) that created it. This pointer is inside the encrypted object, so privacy/anonymity is preserved. Verifier of the object can check that the tx exists and thus this DHT object is not fake.
 
-**Link to a previous blockchain transaction**. Each object stored in the DHT contains the hash of the blockchain transaction for the previous version of this object. This is necessary for SPV (but may not be sufficient).
+We use two pointers, a pointer to current tx and a previous tx:
 
-**Link to a blockchain transaction that created this object**. Each object points to the blockchain tx that created it. To break the circular dependency the object must include the whole tx body and calculate tx hash later on, with a small trick like this. We store tx body with empty OP_RETURN (as we do not know it yet). When we need to calculating tx hash we set a correct OP_RETURN. Below is a more formal algo:
+**Link to a previous tx**. Each object stored in the DHT contains the hash of the tx for the previous version of this object. This is necessary for SPV (but may not be sufficient).
 
-  1. To store object A:
-    1. Calculate infoHash I of A
-    1. Create blockchain transaction T with the OP_RETURN set to I
-    1. Create new object A' by appending T to A
-    1. Calculate infoHash I' of A'
-    1. Create T' with OP_RETURN = I'
-    1. Publish T' on the blockchain, and store I'->A' in the DHT
+**Link to a blockchain transaction that created this object**. We can't point to a tx that created this object directly, since this tx is pointing to our object, and it would be a circular dependency. But we can point to the current blockchain block height. Link verifier will need to scan the blockchain starting with this block for the tx that points to this object. Note that the verifier will need to step back several blocks to account for blockchain reorgs.
 
-  1. Given I' and A', to locate T' on the blockchain:
-    1. Split A' into A and T
-    1. Replace the OP_RETURN in T to I' to get T'
-    1. Calculate the transaction hash of T' and look it up in the blockchain
- 
 ##Incentives for DHT nodes 
 To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
