@@ -15,7 +15,14 @@
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
   * [tx-walker](https://github.com/tradle/tx-walker)
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
+  * [Bitkeeper HTTP front end](https://github.com/tradle/about/wiki/bitkeeper-server-js)
+  * [Bitkeeper in Java](https://github.com/tradle/about/wiki/bitkeeper)
+  * [Bitkeeper in JS](https://github.com/tradle/about/wiki/bitkeeper-js)
+  * [Bitkeeper JS API](https://github.com/tradle/about/wiki/bitkeeper-client)
+
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
+  * [Bitloader for NeDB](https://github.com/tradle/bitloader-nedb-js)
+
 
 ###Front end
 * [Chrome app](https://github.com/tradle/chromeapp)
