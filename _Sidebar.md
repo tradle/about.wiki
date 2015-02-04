@@ -1,4 +1,4 @@
-### Thought pieces
+### Design
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Future, operating business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
@@ -12,6 +12,6 @@
   * [Signing](https://github.com/tradle/about/wiki/Signing)
 
 ###Software components
-    * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
-    * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
-    * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
+* [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
+* [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
+* [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
