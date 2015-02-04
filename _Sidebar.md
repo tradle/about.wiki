@@ -1,7 +1,6 @@
 ### Ideas, design, thought pieces
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
-* [Future, operating business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 * [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
   * [B2B as unmarketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
@@ -10,6 +9,7 @@
   * [incentives to keep the data](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
+* [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 
 ###Software components
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
