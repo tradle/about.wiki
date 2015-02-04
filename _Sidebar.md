@@ -13,6 +13,11 @@
 
 ###Software components
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
-  * [tx-walker](https://github.com/tradle/about/wiki/tx-walker)
+  * [tx-walker](https://github.com/tradle/tx-walker)
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
+
+###Front end
+* [Chrome app](https://github.com/tradle/chromeapp)
+* [Signing app](https://github.com/tradle/signing-app)
+
