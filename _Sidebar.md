@@ -1,3 +1,4 @@
+### Thought pieces
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Future, operating business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
@@ -5,11 +6,12 @@
   * [B2B as unmarketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
-  * Software components
-    * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
-    * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
-    * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
   * [incentives to keep the data](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
+
+###Software components
+    * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
+    * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
+    * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
