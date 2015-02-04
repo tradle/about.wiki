@@ -1,4 +1,4 @@
-### Design
+### Ideas, design, thought pieces
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Future, operating business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
@@ -15,10 +15,10 @@
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
   * [tx-walker](https://github.com/tradle/tx-walker)
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
-  * [Bitkeeper HTTP front end](https://github.com/tradle/about/wiki/bitkeeper-server-js)
-  * [Bitkeeper in Java](https://github.com/tradle/about/wiki/bitkeeper)
-  * [Bitkeeper in JS](https://github.com/tradle/about/wiki/bitkeeper-js)
-  * [Bitkeeper JS API](https://github.com/tradle/about/wiki/bitkeeper-client)
+  * [Bitkeeper HTTP front end](https://github.com/tradle/bitkeeper-server-js)
+  * [Bitkeeper in Java](https://github.com/tradle/bitkeeper)
+  * [Bitkeeper in JS](https://github.com/tradle/bitkeeper-js)
+  * [Bitkeeper JS API](https://github.com/tradle/bitkeeper-client-js)
 
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
   * [Bitloader for NeDB](https://github.com/tradle/bitloader-nedb-js)
