@@ -30,8 +30,8 @@
 ###Front end
 * [Chain-DB Sync (chrome app)](https://github.com/tradle/chromeapp)
 * [Signing app (chrome app)](https://github.com/tradle/chromanoid)
-* Craigslist
-  * [Craigslist onchain app (node-webkit)](https://github.com/tradle/craigslist-on-chain) 
+* Craigslist on-chain
+  * [App on node-webkit](https://github.com/tradle/craigslist-on-chain) 
   * [Craigslist scraper module](https://github.com/tradle/node-craigslist)
   * [Craigslist search module](https://github.com/tradle/craigslist-search) 
 * [Urbini Web Mobile framework](https://github.com/tradle/urbini)
