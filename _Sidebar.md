@@ -13,6 +13,11 @@
 
 ###Software components
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
+  * [Bitjoe HTTP front end](https://github.com/tradle/bitjoe-server-js)
+  * [Bitjoe in Java](https://github.com/tradle/bitjoe)
+  * [Bitjoe in JS](https://github.com/tradle/bitjoe-js)
+  * [Bitjoe JS API](https://github.com/tradle/bitjoe-client-js)
+  * [Wallet](https://github.com/tradle/cb-wallet)
   * [tx-walker](https://github.com/tradle/tx-walker)
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
   * [Bitkeeper HTTP front end](https://github.com/tradle/bitkeeper-server-js)
@@ -23,12 +28,11 @@
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
   * [Bitloader for NeDB](https://github.com/tradle/bitloader-nedb-js)
 
-
 ###Front end
-* [Chrome app](https://github.com/tradle/chromeapp)
-* [Signing app](https://github.com/tradle/chromanoid)
+* [Chain-DB Sync (chrome app)](https://github.com/tradle/chromeapp)
+* [Signing app (chrome app)](https://github.com/tradle/chromanoid)
 * Craigslist
   * [Craigslist onchain app (node-webkit)](https://github.com/tradle/craigslist-on-chain) 
   * [Craigslist scraper module](https://github.com/tradle/node-craigslist)
   * [Craigslist search module](https://github.com/tradle/craigslist-search) 
-
+* [Urbini Web Mobile framework](https://github.com/tradle/urbini)
