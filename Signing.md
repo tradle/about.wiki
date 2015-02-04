@@ -35,3 +35,13 @@ It should have 3 key elements - a text that is being signed, an action that sign
 Signing app
 ===========
 It is important to separate out the storage of signing keys into a separate app, assuming many other apps will need signing functionality. This way the app's source code can be easier to review and trust. This way each app will not need to implement the functionality for signing, much like the argument to have wallets as separate apps. Also, the UI for the signing process needs to be consistent across apps, so that it would be harder to spoof.
+
+Web 2.0 of signing
+==================
+Apparently, Keybase has a notion of [tracking](https://keybase.io/docs/tracking) (thx to Simon de la Rouviere for bringing this up). In his words:
+> "Tracking" in keybase is essentially signing a snapshot you believe to be the truth. So, compared to say onename, the first time I pay someone, I verify that the details are correct and I sign it ("track it"). It works from 1 - n. If only I signed a friend's snapshot, then it doesn't matter how many people also tracked it. He wouldn't lie to me. However, for a stranger, where I don't have means of personal verification, I can verify the information personally (the tweets, the github gists, etc) to determine if there isn't any forgery. If I believe it is right, I track it for future use. However, if I see that 1000 other people have already tracked it, it adds more clout.
+
+> So, you can extend this protocol to other information, and you can make it as granular as you want.
+> Public key crypto for everyone, publicly auditable proofs of identity.
+
+This is like Web 2.0 of signing as many people contribute to trust.
