@@ -13,5 +13,6 @@
 
 ###Software components
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
+  * [tx-walker](https://github.com/tradle/about/wiki/tx-walker)
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
