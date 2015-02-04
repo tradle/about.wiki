@@ -19,6 +19,7 @@
   * [Bitjoe JS API](https://github.com/tradle/bitjoe-client-js)
   * [Wallet](https://github.com/tradle/cb-wallet)
   * [tx-walker](https://github.com/tradle/tx-walker)
+
 * [Bitkeeper](https://github.com/tradle/about/wiki/Bitkeeper-intro)
   * [Bitkeeper HTTP front end](https://github.com/tradle/bitkeeper-server-js)
   * [Bitkeeper in Java](https://github.com/tradle/bitkeeper)
