@@ -6,7 +6,7 @@
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
-  * [incentives to keep the data](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
+  * [DHT nodes incentives](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
 * [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
