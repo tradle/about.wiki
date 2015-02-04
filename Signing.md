@@ -8,7 +8,8 @@ When we are signing something we are making a statement. Statements are context-
 
 1. Verification of identity (web of trust)
   - I confirm the identity of another person or organization. This verification can have levels of verification:
-    - automatic, verifying the identity, based on the ownership of social accounts, number of followers, ownership of the domains, email confirmation, phone number confirmation (code is delivered via SMS or a programmed voice call), automatic background checks.
+    - cryptographic, by using Diffie-Hellman shared secrets and communication through a side channels to confirm ownership of the domains, email confirmation, phone number confirmation (code is delivered via SMS or a programmed voice call) and ownership of social accounts
+    - automatic, verifying the identity, based number of followers, automatic background checks.
     - manual, verifying the identity with phone calls, emails, photos, etc.
     - manual, verifying the identity with on-site visit, etc.
     - manual, verifying the legal status of the company
