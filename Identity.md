@@ -9,6 +9,8 @@ Thanks to Mark and Ellen @ Tradle, Joe Lubin, Rick Dudley, Christian Lundkvist a
 * A. Suppose I send you an order and I want to encrypt it, I need to find your public key, where will I get it?
 * Q. Ah, but public key is part of the spend sig in bitcoin transaction. You do not need anything else, like fancy identities. 
 * A. Short answer - identity continuity will not be possible. Long answer - indeed this way a public key can be used in a minimalistic identity implementation. But consider that with this design you will be forced to re-use your private-public key pair for all your transactions to have a stable identity. If you switch to another key pair, how will I know it is still you?
+* Q. Why do we need so much complexity as in PGP: separate keys for signing and encryption, subkeys, expiration, revocation. Man, this is too much for me.
+* A. Hey, we too want to keep it simple, you know. But people were burnt really badly in the past and created a system to prevent this from happening. Check out this answer on [why have separate keys and subkey](http://security.stackexchange.com/questions/43590/pgp-why-have-separate-encryption-subkey)
 
 ## Identity Attributes
 Apps might like to associate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
