@@ -4,7 +4,7 @@ Blockchain is extended to store versions of objects; identity is just a type of 
 ## Contributors
 Thanks to Mark and Ellen @ Tradle, Joe Lubin, Rick Dudley, Christian Lundkvist, Simon de la Rouviere and many others, including participants of the Cryptoeconomicon workshop on Identity. Special thanks to Ray Valdes from Gartner Group.
 
-## Identity continuity
+## Identity as continuity of actions
 * Q. We have a pseudo identity on a blockchain in a form of a bitcoin address. Why do we need anything else?
 * A. Suppose I send you an order and I want to encrypt it, I need to find your public key, where will I get it?
 * Q. Ah, but public key is part of the spend sig in bitcoin transaction. You do not need anything else, like fancy identities. 
