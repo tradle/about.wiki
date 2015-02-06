@@ -67,7 +67,7 @@ SPV in Ethereum is easier to achieve, as validation can be done by a contract fo
 FAQ
 ===
 - Q. Why not use the Namecoin? 
-- A. We love what namecoin guys are doing, but it does not seem we need namecoin since we have a way to store objects, with the DHT + bittorrent. Since identities are just objects, we do not need another chain to keep them. We do not really need another level of complexity, which comes from running a full namecoin node (and then maintain it, upgrades, etc.), having to setup a namecoin wallet, buy and manage namecoins, etc.
+- A. We love what namecoin guys are doing, but it does not seem we need namecoin since we have a way to store objects using 1) bitcoin blockchain + DHT + bittorrent 2) Ethereum. Since the identities are just objects, we do not need another chain to keep them. We do not really need another level of complexity, which comes from running a full namecoin node (and then maintain it, upgrades, etc.), having to setup a namecoin wallet, buy and manage namecoins, etc.
 
 Other work on identity
 =======================
