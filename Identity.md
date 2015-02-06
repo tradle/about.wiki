@@ -27,8 +27,8 @@ Once I have verified someone's identity, based on their links to social accounts
 ## Identity links, e.g. transactions, reviews
 Continuity of identity (stable identity) allows orders, invoices, reviews and any other transactions created by the apps refer to the identity, much like links on the web.
 
-## Past experience
-When we built supply chain management systems in the past we had to deal with a lot of identity issues for authentication, access control, for locating a proper company to cut orders/invoices/shipments to, for mapping between people and organizations:
+## Rationale for Identities in B2B
+When we built supply chain management systems in the past we had to deal with a lot of identity issues for authentication, access control, for locating a proper company to send orders/invoices/shipments to (and for mapping to existing identity standard in EDI world), for mapping between people and organizations:
 
 - we needed to record actions of the individuals that represented some organizations. Sometimes one individual was a contact for a couple of organizations.
 - people got married and changed names
