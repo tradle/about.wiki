@@ -21,6 +21,9 @@ You might want to connect your blockchain identity to the identity in some socia
 - post a status update with this text and a signature on your social account
 - this proves that you control both the on-chain identity and a specified social identity.
 
+## My verified identities - my whitelist
+Once I have verified someone's identity, based on their links to social accounts, or by calling people or meeting them in person, you save that decision by signing their Identity object. The cool part is that if you publish this on-chain, a collective wisdom emerges, that is you can check who else verified this identity. Apparently Keybase is doing that already, they [call it tracking](https://keybase.io/docs/tracking).
+
 ## Identity links, e.g. transactions, reviews
 Continuity of identity (stable identity) allows orders, invoices, reviews and any other transactions created by the apps refer to the identity, much like links on the web.
 
@@ -48,14 +51,14 @@ _here is a preliminary identity design we are working on right now_
   2. encryption key
   3. attestation, or web-of-trust key
   4. revocation certificate for the master key
-4. we also need to use sub-keys, like in PGP, so that the sub-key can be revoked, if compromised or expired, while keeping the master key safely offline. This is quite easy to achieve with the [HD wallet's hierarchical keys](https://en.bitcoin.it/wiki/Deterministic_wallet).
+4. we also need to use sub-keys, like in PGP, so that the sub-key can be revoked if compromised or expired, while keeping the master key safely offline. This is quite easy to achieve with the [HD wallet's hierarchical keys](https://en.bitcoin.it/wiki/Deterministic_wallet).
 
 Think of the identity hash as a bitcoin address, it is indeed public. So to assert anything with this identity you need to sign the object you are creating or changing with the identity’s private key. Specifically it is a private key that corresponds to a public key that you published in your identity’s object (json). The signature is not placed on the bitcoin transaction, as OP_RETURN has only 40 bytes. The signature is added to a [json] object that is modified with this identity.
 
 There is a whole other issue of identity theft that needs to be addressed. Just a short note here as this is a big subject: If the private key to identity object is stolen, the true owner of the identity needs to have a way to change the key. One approach to that would be to use the private key of the bitcoin transaction that created the first version of the identity object. Another way could be to prove the ownership of other public keys on the identity object, like the one used for encryption (PGP key management suggests a separate key for each purpose, signing, encryption, etc.). Other non-automatic ways could include a trusted third-party, social proof, etc.
 
-To be developed
-===============
+Identity objects and their evolution
+===============================
 - As Identity is just an object that have many versions, each client needs a way to verify that the chain of modifications for the Identity object is valid. Validity algorithm is app-specific, but several apps may choose to use the same algo. The most basic such algo useful in consumer apps (but may not be useful in games and business apps) is to enforce the rule that all the versions of an Identity object are signed with the proper keys and even when the keys have changed, the chain was not broken.
 - Other objects signed with the particular Identity need to be validated in the context of keys changing on that Identity. That is if my signing key changed in May, objects signed by me in April are considered valid as signed by old key, but objects signed in May must be signed with a new key.
 
