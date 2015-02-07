@@ -3,7 +3,7 @@
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
   * [B2B as un-marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
-  * [VM & containers](https://github.com/tradle/about/wiki/blockchain-and-VMs)
+  * [VMs & containers](https://github.com/tradle/about/wiki/blockchain-and-VMs)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
