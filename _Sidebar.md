@@ -3,12 +3,13 @@
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
 * [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
   * [B2B as unmarketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
+  * [VM & containers](https://github.com/tradle/about/wiki/)
+* [Identity](https://github.com/tradle/about/wiki/Identity)
+  * [Signing](https://github.com/tradle/about/wiki/Signing)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
   * [DHT nodes incentives](https://github.com/tradle/about/wiki/Bitkeeper-incentives)
-* [Identity](https://github.com/tradle/about/wiki/Identity)
-  * [Signing](https://github.com/tradle/about/wiki/Signing)
 * [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 
 ###Software components
