@@ -4,7 +4,7 @@ The blockchain is changing the software stack. How will it effect Virtual Machin
 Blockchain is a new data structure designed to work in the wild, constantly under attack. It resilience, immutability, key-less security and other unique attributes offer a radical upgrade for IT infrastructure of any Enterprise, including VM vendors. I wrote separate posts on this subject, see [Enterprise](https://github.com/tradle/about/wiki/Enterprise) and [Identity](https://github.com/tradle/about/wiki/Identity). 
 
 ##VM Vendors already optimize for DB performance
-If Blockchain as a data structure is as important as databases for VM vendors (e.g. see [VMware Oracle optimizations](http://www.vmware.com/pdf/Perf_ESX40_Oracle-eval.pdf)), and we think it is, then similar optimizations will be required as well.
+If Blockchain as a data structure is as important as databases for VM vendors (e.g. see [VMware Oracle optimizations](http://www.vmware.com/pdf/Perf_ESX40_Oracle-eval.pdf)), then similar optimizations will be required as well.
 
 ##Blockchain for VM/Container Orchestration
 Blockchain can be used as a a more secure, reliable and auditable Registry for identities, devices, services and other enterprise resources and as a persistent wire (as described in #1). In case of VM orchestration the blockchain can be used as a registry of VM/container images, job queue, for inter-VM communications, as a scheduler, decentralized configuration management, alerts log and other components. In addition, token-based economic incentives can help optimize VM orchestration. Today VM orchestration is already employing consensus algorithms, but they are not Byzantine consensus algorithms, like the blockchain, i.e. they are not designed to work in the presence of bad actors. 
