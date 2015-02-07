@@ -4,7 +4,7 @@ As we engage in commerce and social activities we often choose to do that with a
 Tradle extends the blockchain to store versions of objects. Identity is just a type of object. Collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). 
 
 ## Design goals
-1. **Extensibility**. Most identity validation rules belong to the apps and can allow [aliases](http://en.wikipedia.org/wiki/Pseudonymity) or require a real name with full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer). _Some validation rules can be performed on-chain, in case of Ethereum, which makes writing smaller clients easier_.
+1. **Extensibility**. Most identity validation rules belong to the apps and thus allow degrees of anonymity, from the [aliases](http://en.wikipedia.org/wiki/Pseudonymity) to full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer). _Some validation rules can be performed on-chain, in case of Ethereum, which makes writing smaller clients easier_.
 1. **Invisibility**. Identity is an integral part of many apps. We intend this framework to melt into an app instead of standing as a separate app. That said, decentralized apps move the responsibility for managing keys to the client. We aim to strongly support this by forcing an app to use isolated key storage and controlled key access.
 
 ## Contributors
