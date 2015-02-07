@@ -1,9 +1,11 @@
 As we engage in commerce and social activities we often choose to do that with a consistent name. It used to be that only merchants needed a trusted name, but in peer-to-peer shared economy apps, like Airbnb, and Uber users need to acquire a good reputation too. Proving that you act under a certain name faithfully is much harder in decentralized apps than it is in a common Web or mobile app. This is the problem we are solving here. We are not re-inventing any cryptography here, instead we are using a systematic approach to identity developed by PGP in the last 20 years and are making it easier and stronger by putting all data in shared global database, the blockchain. In addition we use chains of objects and merkle trees to enhance cryptographic guarantees offered by PGP.
 
 ##Abstract
-We extend the blockchain to store versions of objects. Identity is just a type of object. Collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). 
+Tradle extends the blockchain to store versions of objects. Identity is just a type of object. Collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). 
 
-Apps provide identity validation rules, that can vary from an [alias](http://en.wikipedia.org/wiki/Pseudonymity) to a real name with full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer). Some validation rules can be performed on-chain, in case of Ethereum. This spec is built to run on any blockchain. 
+## Design goals
+1. **Extensibility**. Most identity validation rules belong to the apps and can allow [aliases](http://en.wikipedia.org/wiki/Pseudonymity) or require a real name with full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer). This spec is built to run on any blockchain. Some validation rules can be performed on-chain, in case of Ethereum, which makes writing smaller clients easier.
+1. **Invisibility**. Identity is an integral part of many apps. We intend this framework to melt into an app instead of standing as a separate app. That said, decentralized apps move the responsibility for managing keys to the client. We aim to strongly support this by forcing an app to use isolated key storage and controlled key access.
 
 ## Contributors
 Thanks to Mark and Ellen @ Tradle, Joe Lubin, Rick Dudley, Christian Lundkvist, Simon de la Rouviere and many others, including participants of the Cryptoeconomicon workshop on Identity. Special thanks to Ray Valdes from Gartner Group.
