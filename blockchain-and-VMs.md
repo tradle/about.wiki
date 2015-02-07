@@ -13,7 +13,7 @@ Blockchain can be used as a a more secure, reliable and auditable Registry for i
 Today bitcoin and Ethereum contracts are executed on-chain (by miner nodes), but it looks like it will be even more common to execute contracts off-chain. This is due to privacy, anonymity, computational complexity, storage needs and other factors. Note the trend in this direction - Counterparty [cloning](https://www.cryptocoinsnews.com/counterparty-recreates-ethereum-bitcoin/) the [Ethereum EVM](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial), and Eris's Decentral VM. The number of VMs will grow as the number of nodes connecting to the blockchain increases, i.e. each app will run a VM.
 
 ##Deterministic execution of contracts
-Bitcoin and Ethereum contracts/scripts must be executed deterministically to achieve consensus. Ethereum EVM and ZeroVM are designed for deterministic execution. 
+Bitcoin and Ethereum contracts/scripts must be executed deterministically to achieve consensus. Ethereum EVM and [ZeroVM](http://www.zerovm.org/) are designed for [deterministic execution](https://forum.ethereum.org/discussion/1203/why-not-use-a-general-purpose-vm). 
 
 ##Resource metering
 Cost of executing contracts/scripts by the blockchain nodes must be metered with high granularity and scripts exceeding resource reservation must be terminated. Ethereum EVM achieves both goals, other VMs seem to be behind. This feature also protects the host from malicious contracts/scripts. VMs and containers, like Docker need to acquire precise resource measurements and sandboxing to support cooperative distributed networks monetized via new token/coin based micropayment schemes.
