@@ -80,6 +80,7 @@ FAQ
 
 Other work on identity
 =======================
+1. bitcoin wiki describes [SIN, secure identification number](https://en.bitcoin.it/wiki/Identity_protocol_v1)
 1. Timo Hanke created a [patch to bitcoind](https://github.com/bcpki/bitcoin/wiki) that adds certificates functionality.
 1. US Government [initiative on identity](http://www.techrepublic.com/article/2015-might-be-the-year-we-start-to-get-online-identity-right/)
 1. [ID3 and Open Mustard Seed](https://www.cryptocoinsnews.com/top-bitcoin-companies-propose-windhover-principles-new-digital-framework-digital-identity-trust-open-data/)
