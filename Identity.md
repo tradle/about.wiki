@@ -1,4 +1,6 @@
-## Abstract TL;DR
+As we engage in commerce and social activities we often choose to do that with a consistent name. It used to be that only merchants needed a trusted name, but in peer-to-peer shared economy apps, like Airbnb, and Uber users need to acquire a good reputation too. Proving that you act under a certain name faithfully is much harder in decentralized apps than it is in a common Web or mobile app. This is the problem we are solving here.
+
+##Abstract
 Blockchain is extended to store versions of objects; identity is just a type of object; collection of identities on-chain is like a decentralized [PGP keyserver](http://en.wikipedia.org/wiki/Key_server_%28cryptographic%29). Apps provide identity validation rules, that can vary from an [alias](http://en.wikipedia.org/wiki/Pseudonymity) to a real name with full [KYC-compliance](http://en.wikipedia.org/wiki/Know_your_customer). Some validation rules can be performed on-chain, in case of Ethereum. This spec is built to run on any blockchain.
 
 ## Contributors
