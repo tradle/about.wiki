@@ -16,7 +16,8 @@ Jorge (core bitcoin dev and Blockstream co-founder) claims says it motivated the
 https://github.com/Blockstream/contracthashtool
 
 ## Other work on decentralized markets
-https://openbazaar.org/
+Open bazaar [is creating a new market](https://openbazaar.org/).
+
 Great variety of products and product-specific price negotiation and logistics workflow make data semantics a complex topic in marketplaces. Open Bazaar addressed a subset of cases with product listings, escrow-based contracts and participant roles, like buyer, seller, notary and arbiter. If I understand it correctly Ricardian contracts bake the identity and product inventory into the workflow. When products will need more attributes and complex classifications, when one type of escrow is not enough, when notary and arbiter roles are not enough, when identities start changing, this simple scheme will need to evolve.
 
 How Tradle looks at this problem space? Via a declarative [object type system](https://github.com/tradle/about/wiki/Objects-on-chain) that grows from the bottom up to achieve mutual understanding between the participants.
