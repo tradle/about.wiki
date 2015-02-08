@@ -6,6 +6,7 @@
   * [VMs & containers](https://github.com/tradle/about/wiki/blockchain-and-VMs)
 * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
+  * [Objects](https://github.com/tradle/about/wiki/Objects-on-chain)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
