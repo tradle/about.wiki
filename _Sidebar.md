@@ -1,8 +1,8 @@
 ### Ideas, design, thought pieces
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
-* [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
   * [B2B as un-marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
+* [Enterprise](https://github.com/tradle/about/wiki/Enterprise)
   * [VMs & containers](https://github.com/tradle/about/wiki/blockchain-and-VMs)
 * [Objects](https://github.com/tradle/about/wiki/Objects-on-chain)
   * [Identity](https://github.com/tradle/about/wiki/Identity)
