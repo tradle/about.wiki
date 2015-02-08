@@ -1,7 +1,7 @@
 ###Slinky 
 (thoughts on a variant of traditional links)
 
-Today, for two pieces of content to point to each other on the Internet, the creators or custodians of that content have to update the content itself: add a link to it in another owned or managed piece of content. To mitigate the limitations of this situation, there is a ubiquity of bookmarking solutions. These underline the need for content interlinking by content consumers, but hardly satisfy it.
+Today, for two pieces of content to point to each other on the Internet, the creators or custodians of that content have to update the content itself: add a link to it in another owned or managed piece of content. To mitigate the limitations of this situation, there is a ubiquity of bookmarking solutions. These underline the need for empowering content consumers to interlink content, but hardly satisfy it.
 
 Some limitations of today's bookmarking solutions:
 - Browser bookmarks force you to segregate your content, meaning one item can only be in one category. Same goes for Amazon lists, Goodreads shelves, Pinterest boards (check if this is true), etc.
