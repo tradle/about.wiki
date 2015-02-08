@@ -1,14 +1,15 @@
 Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
 
 ##Compliance is a shared data use case
-Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering), [Dodd-Frank](http://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Wall_Street_Reform_and_Consumer_Protection_Act) and other regulations. Customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
+Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering), [Dodd-Frank](http://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Wall_Street_Reform_and_Consumer_Protection_Act) and other regulations. For KYC the customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
 
-Let's see how this might work. Suppose a startup is opening a bank account. The Bank is gathering the information and: 
+Let's see how this might work. Suppose a startup is opening a bank account. A Bank is gathering the information and: 
 
-1. Creates identity profiles for company and it's founders/employees.
-1. Signs company and people's profiles and puts them on the blockchain.
-1. Signs incorporation and state registration documents and puts them on the blockchain.
-1. Links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts them on a blockchain.
+1. Customer creates a public company [identity](https://github.com/tradle/about/wiki/Identity) on the blockchain.
+1. Customer puts incorporation, state registration and other documents, requested by the bank, on the blockchain.
+1. Customer gives the bank permission to view the documents (permission recorded on the blockchain).
+1. Banks verifies company documents and signs them on the blockchain.
+1. Banks signs the company Identity on the blockchain.
 
 The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the bank employee and the document itself. Attestation has these components:
 *  WHO - the company/clerk who is signing
