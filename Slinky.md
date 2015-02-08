@@ -7,7 +7,7 @@ Some limitations of today's bookmarking solutions are:
 - Browser bookmarks force you to segregate your content, meaning one item can only be in one category.
 - Social bookmarks, like del.icio.us enable you to tag content, but then you're limited by the descriptiveness of your tags. Same goes for Amazon Lists, Goodreads shelves, Pinterest boards.
 - The bookmarks are not portable
-- The bookmarks may belong to the bookmarking site, rather than to you, or being public property
+- The bookmarks may belong to the bookmarking site, rather than to you, or to the public
 - The bookmarks may be completely out of context - such as in a Twitter or Facebook feed.
 - The bookmarks may have limited value: a link from a Twitter post or Facebook feed doesn't link any valuable content together, it just incrementing the number of pointers to a piece of content.
 
