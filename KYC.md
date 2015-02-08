@@ -8,14 +8,15 @@ Let's see how this might work. Suppose a startup is opening a bank account. A Ba
 1. Customer creates a public company [identity](https://github.com/tradle/about/wiki/Identity) on the blockchain.
 1. Customer puts incorporation, state registration and other documents, requested by the bank, on the blockchain.
 1. Customer gives the bank permission to view the documents (permission recorded on the blockchain).
-1. Banks verifies company documents and signs them on the blockchain.
-1. Banks signs the company Identity on the blockchain.
+1. Bank verifies company documents and signs them on the blockchain.
+1. Bank signs the company Identity on the blockchain.
 
-The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the bank employee and the document itself. Attestation has these components:
-*  WHO - the company/clerk who is signing
+The last 2 steps are variants of an attestation. Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestation contains:
+
+*  WHO - the company/clerk who is making a statement, and signing it
 *  ACTION - such as received, verified, approved etc.
-*  link to the DOCUMENT
-*  link to the PROFILE
+*  LINK to the object, like Person, Document, etc.
+*  signature
 
 **Client has the attestations for all provided documents.**
 
