@@ -18,9 +18,11 @@ The last 2 steps are variants of an attestation. Attestations are [special links
 *  LINK to the object, like Person, Document, etc.
 *  signature
 
-**Client has the attestations for all provided documents.**
+At this point customer has the attestations for all provided documents and his company identity.
 
-Then the company decides to buy the insurance for their products. Company should build their profile again with already the **Insurance** company. Instead of doing it traditional way (see the **Bank** paragraph) the company provides the identity hash and attestations for the the required documents (_which were previously created in the **Bank**_) to the next inquirer (Insurance company). The Insurance issuing company gets all the needed information from a blockchain and creates profile of the company without the usual ordeal.
+How is this useful to the customer?
+
+When the company decides to buy the insurance for their products. Company should build their profile again, this time with the **Insurance** company. Instead of doing it the traditional way by filling out the forms and providing all the documents again, the customer instead gives permission to access its Identity and bank's attestations to the Insurance company. The Insurance company gets all the needed information from the blockchain without the usual ordeal.
 
 ##The how to  ![](http://tradle.io/howTo.png)
 
