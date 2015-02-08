@@ -1,4 +1,4 @@
-We dream of connections, of understanding, but the blockchain is like bare metal, it is efficient, cold and monotonous. Let's enliven it with evolving objects. 
+Blockchain is like bare metal, it is efficient, cold and monotonous. Let's enliven it with evolving objects. 
 
 ##Introduction
 **Versions**. Blockchain is immutable, so for the objects to evolve they need versions. New objects point to a prior version of themselves, and they to their prior version of themselves, thus all the way till the genesis object. We use object's hash for such pointers.
