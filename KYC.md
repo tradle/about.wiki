@@ -20,11 +20,11 @@ The last 2 steps are variants of an attestation, containing:
 
 At this point the customer has the attestations for all provided documents and his company identity.
 
-How is this useful to the customer?
+Could the results of this mandatory process be useful to the customer? Turns out, may be even more useful than for the bank.
 
-When the company decides to buy the insurance for their products. Company should build their profile again, this time with the **Insurance** company. Instead of doing it the traditional way by filling out the forms and providing all the documents again, the customer instead gives permission to access its Identity and bank's attestations to the Insurance company. The Insurance company gets all the needed information from the blockchain without the usual ordeal.
+Suppose in the above scenario a startup decides to buy insurance coverage for their employees. Company will need to fill out most of the same information again, this time for the **Insurance** company. Instead of doing it the traditional, the customer just need to give permission to access company's Identity and the bank's attestations to the Insurance company. The Insurance company gets all the needed information from the blockchain without putting their new customer through the usual ordeal.
 
-Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestations are indispensable in [decentralized marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace).
+Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestations are indispensable in a [decentralized marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace).
 
 ##The how to  ![](http://tradle.io/howTo.png)
 
