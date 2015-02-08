@@ -1,6 +1,6 @@
 Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
 
-##Compliance is a shared data use case
+##Compliance, shared data
 Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering), [Dodd-Frank](http://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Wall_Street_Reform_and_Consumer_Protection_Act) and other regulations. For KYC the customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
 
 Let's see how this might work. Suppose a startup is opening a bank account. A Bank is gathering the information and: 
