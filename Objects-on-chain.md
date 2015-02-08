@@ -1,16 +1,16 @@
 We dream of connections, of understanding, but the blockchain is like a bare metal, it is efficient, cold and monotonous. Let's enliven it with the evolving objects. 
 
 ##Introduction
-**Versions**. Blockchain is immutable, so for objects to evolve they need versions. New objects point to a prior version of themselves, till the genesis object. We use object's hash to for such pointers.
+**Versions**. Blockchain is immutable, so for the objects to evolve they need versions. New objects point to a prior version of themselves, and they to their prior version of themselves, thus all the way till the genesis object. We use object's hash to for such pointers.
 
-**Types**. Objects are differentiated by their types. Types are special kinds of objects that let us understand what objects mean.
+**Types**. Objects are differentiated by their types. Types are special kinds of objects that let us understand what objects mean. Types allow objects to have many attributes/properties, and for us to understand the meaning of these attributes, e.g. name, location, creator, price, etc.
 
-**Scripts**. Objects change state and this change needs to be governed. We have scripts that govern change. Some scripts are executed on-chain by miners, and others off-chain by the client nodes.
+**Identity**. One special type of object is [Identity](https://github.com/tradle/about/wiki/Identity). We have Identity to denote who changes other objects. 
 
-**Identity**. One special type of objects is [Identity](https://github.com/tradle/about/wiki/Identity). We have Identity to denote who changes objects. 
+**Links**. Objects point to other objects and these links are like the URLs of the Web of the past. Objects live on-chain and thus an Object Identifier contains a chain protocol, like bitcoin: or ethereum: and an id of the object on this chain. Id of the object consists of a hash of its version 0, and a hash of the current version, e.g. bitcoin:hash0:hash25. This way it has a permanent, immutable id and also a changing id. A reference to a changing id is important for contractual relationships to indicate the exact state when the agreement was made.
 
-**Links**. Objects point to other objects and these links are like the URLs of the Web of the past. Objects live on-chain and thus an Object Identifier (OI) is a chain protocol, like bitcoin: or ethereum: and an id of the object on this chain. Id of the object consists of a hash of its version 0, and a hash of the current version, e.g. bitcoin:hash0:hash25
+**Slinkies**. A special kind of a link, is an observation made on some objects. These links can take form of a review, an attestation of a validity of someone's Identity, or an attestation of machinery in a marketplace. These links can connect two objects, like an product and an accessory.
 
 **Storage**. Objects are fat and do not fit on chain, chain itself only keeps the secure reference to the object's body, which is kept in a [scalable trust-reduced immutable storage](https://github.com/tradle/about/wiki/DHT-hardening). 
 
-##
+**Scripts**. Objects change state and this change needs to be governed. We have scripts that govern change. Some scripts are executed on-chain by miners, and others off-chain by the client nodes.
