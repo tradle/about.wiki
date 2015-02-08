@@ -1,17 +1,16 @@
 Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
 
-##The problem and discussed solution
+##Compliance is a shared data use case
+Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering), [Dodd-Frank](http://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Wall_Street_Reform_and_Consumer_Protection_Act) and other regulations. Data collected from the customer are collected to be shared with the regulators. Shared database, such as the blockchain, seems like the best tool for the job.
 
-_**Example**_
+Let's see how this might work. Suppose a startup is opening a bank account. The Bank is gathering the information and: 
 
-The **Bank** is gathering all the information for a newly created company (takes hours :-)) and based on it: 
+1. Creates identity profiles for company and it's founders/employees.
+1. Signs company and people's profiles and puts them on the blockchain.
+1. Signs incorporation and state registration documents and puts them on the blockchain.
+1. Links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts them on a blockchain.
 
-1. creates identity profiles for company and it's founders/employees
-1. signs company and people's profiles and puts them on a blockchain
-1. signs documents and puts them on a blockchain.
-1. links verified documents (company certificate, share distribution, non-disclosure agreements, etc.) to                  identities and puts this on a blockchain.
-
-The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the clerk and the document itself. Attestation has these components:
+The last step is an attestation. Attestations could be of different kinds. It depends on the level of clearance of the bank employee and the document itself. Attestation has these components:
 *  WHO - the company/clerk who is signing
 *  ACTION - such as received, verified, approved etc.
 *  link to the DOCUMENT
