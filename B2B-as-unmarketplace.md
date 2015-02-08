@@ -14,3 +14,6 @@ and a talk for it:
 https://www.youtube.com/watch?v=qwyALGlG33Q
 Jorge (core bitcoin dev and Blockstream co-founder) claims says it motivated their first small code release:
 https://github.com/Blockstream/contracthashtool
+
+## Other work on decentralized markets
+https://openbazaar.org/
