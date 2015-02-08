@@ -11,18 +11,20 @@ Let's see how this might work. Suppose a startup is opening a bank account. A Ba
 1. Bank verifies company documents and signs them on the blockchain.
 1. Bank signs the company Identity on the blockchain.
 
-The last 2 steps are variants of an attestation. Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestation contains:
+The last 2 steps are variants of an attestation, containing:
 
 *  WHO - the company/clerk who is making a statement, and signing it
 *  ACTION - such as received, verified, approved etc.
 *  LINK to the object, like Person, Document, etc.
-*  signature
+*  a digital signature
 
-At this point customer has the attestations for all provided documents and his company identity.
+At this point the customer has the attestations for all provided documents and his company identity.
 
 How is this useful to the customer?
 
 When the company decides to buy the insurance for their products. Company should build their profile again, this time with the **Insurance** company. Instead of doing it the traditional way by filling out the forms and providing all the documents again, the customer instead gives permission to access its Identity and bank's attestations to the Insurance company. The Insurance company gets all the needed information from the blockchain without the usual ordeal.
+
+Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestations are indispensable in [decentralized marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace).
 
 ##The how to  ![](http://tradle.io/howTo.png)
 
