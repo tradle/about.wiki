@@ -1,4 +1,4 @@
-Know your customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
+Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
 
 ##The problem and discussed solution
 
