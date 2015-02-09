@@ -19,8 +19,8 @@ Each node is identified with a public key and is signing each message with its p
 ##Encrypting all traffic
 All traffic is encrypted with the help of shared secret.
 
-##Controlling what can be put in DHT
-Every object points to a blockchain transaction (tx) that created it. This pointer is inside the encrypted object, so privacy/anonymity is preserved. Verifier of the object can check that the tx exists and thus this DHT object is not fake.
+##Validation
+To prevent attacks that put fake objects into the DHT we can add a reference to the associated blockchain transaction. This pointer is inside an encrypted object, so privacy/anonymity is preserved. Verifier of the object can check that the tx exists and thus this DHT object is not fake.
 
 We use two pointers, a pointer to current tx and a previous tx:
 
@@ -33,5 +33,6 @@ _Note that the verifier will need to step back several blocks to account for blo
 To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
 
 ## Blockchain + DHT references
-* https://en.bitcoin.it/wiki/Identity_protocol_v1
-* https://en.bitcoin.it/wiki/Distributed_markets
+* Bitcoin wiki has [Identity proposal](https://en.bitcoin.it/wiki/Identity_protocol_v1) which suggests using the DHT for Identity objects.
+* Mike Hearn [proposed using DHT](https://en.bitcoin.it/wiki/Distributed_markets) for bond trading transactions as they need more information for which space does not exist in normal bitcoin transactions.
+* Bitcoin 0.9 included an [official way of adding pointers to the off-chain data](https://blog.bitcoinfoundation.org/core-development-update-5/) on the blockchain.
