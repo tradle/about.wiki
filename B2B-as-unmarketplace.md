@@ -8,10 +8,14 @@ Blockchain-based logical centralization provides high level of visibility yet is
 
 Data on the blockchain belong to their rightful owners. As their business grow participants can import all deal flow into their internal systems for accounting and analysis purposes. Sourcing of products, services and inventories becomes logically centralized, providing visibility, which facilitates permission-less commerce. New services start to freely grow, such inspections, arbitration, training, repairs, logistics, sales, marketing, and more. Transparency of transactions provide the deterrent to malfeasance and the assurance that all participants are on the same page. In such environment conflicts rarely occur. Un-marketplace can provide livelihood for people globally as it creates mechanisms for simple and safe commerce with low overhead.
 
-#Public and private chains
-In the article on [Enterprise](https://github.com/tradle/wiki/about/Enterprise) we argued for the use of private chains behind the firewalls. Once we understand the use cases of public and private chains, it becomes easier to see how they may work together, creating a new security-first homogeneous foundation for new applications. With a private chain you could better tie an internal business process with an external B2B and B2C workflow. Today companies like wallets, merchant processors and exchanges resort to off-chain centralized operations, while in fact they could be running them on private chains. This would make them a lot more resilient in the face of non-stop hacker attacks. 
+#Un-marketplace and the Enterprise
+The blockchain is a new data structure that offers significant benefits for the [IT infrastructure](https://github.com/tradle/wiki/about/Enterprise). When the blockchain is used both outside and inside the enterprise, it creates a new security-first homogeneous foundation for new applications. But the most exciting cases to us are those where a blockchain bridges the divide between the un-marketplace and the internal operations of the company, becoming a power for changing existing structure.
 
-In supply chains for example, a company could cryptographically tie on-public-chain orders with on-private-chain manufacturing, inner workflow, etc. and then back to on-public-chain invoice and payment. One niche example of this cryptographic tying of the off-chain processes to the on-chain is in old Timo's paper: http://arxiv.org/abs/1212.3257
+This is an emerging field, but here are some potential use cases:
+
+With a private chain you could better tie an internal business process with an external B2B and B2C workflow. Today companies like wallets, merchant processors and exchanges resort to off-chain centralized operations, while in fact they could be running them on private chains. This would make them a lot more resilient in the face of non-stop hacker attacks. 
+
+In a supply chain, a company could cryptographically tie on-public-chain orders with on-private-chain manufacturing, inner workflow, etc. and then back to on-public-chain invoice and payment. One niche example of this cryptographic tying of the off-chain processes to the on-chain is in old Timo's paper: http://arxiv.org/abs/1212.3257
 and a talk for it:
 https://www.youtube.com/watch?v=qwyALGlG33Q
 Jorge (core bitcoin dev and Blockstream co-founder) claims says it motivated their first small code release:
