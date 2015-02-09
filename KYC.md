@@ -21,7 +21,7 @@ The last 2 steps are variants of an attestation, containing:
 ##Compliance as shared data
 At this point the customer has the attestations for all provided documents and his company identity.
 
-Could the results of this mandatory process be useful to the customer? It appears, they may be even more useful than they are for the bank.
+Could the results of this mandatory process be useful to the customer? It appears, they may be even more useful than they are for the bank, performing the process.
 
 Suppose in the above scenario the startup decides to buy insurance coverage for their employees or may be apply for the loan with another bank or on a loan marketplace, like the Lending Club. Startup will need to fill out most of the same information again. Instead of doing it the traditional way, the startup will just need to give permission to access this information on the blockchain. As a side benefit this creates a permanent record of a permissions grant and will serve as a deterrent for the information leaks. This is sharp contrast with how we fill out numerous forms today and later do not have a trace of who we shared our sensitive information with.
 
