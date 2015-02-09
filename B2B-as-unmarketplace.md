@@ -13,14 +13,17 @@ The blockchain is a new data structure that offers significant benefits for the 
 
 This is an emerging field, but here are some potential use cases:
 
+### Workflow
 With a private chain you could better tie an internal business process with an external B2B and B2C workflow. Today companies like wallets, merchant processors and exchanges resort to off-chain centralized operations, while in fact they could be running them on private chains. This would make them a lot more resilient in the face of non-stop hacker attacks. 
 
+### Supply chain
 In a supply chain, a company could cryptographically tie on-public-chain orders with on-private-chain manufacturing, inner workflow, etc. and then back to on-public-chain invoice and payment. One niche example of this cryptographic tying of the off-chain processes to the on-chain is in old Timo's paper: http://arxiv.org/abs/1212.3257
 and a talk for it:
 https://www.youtube.com/watch?v=qwyALGlG33Q
 Jorge (core bitcoin dev and Blockstream co-founder) claims says it motivated their first small code release:
 https://github.com/Blockstream/contracthashtool
 
+##Identity
 Another example could be a balance of employee accountability with a public face/identity of the company. In many business applications transactions outside the company should only use company's [Identity](https://github.com/tradle/about/wiki/Identity), while the workflow inside the company should have an explicit trail of what employee made what decisions. Existing example is SSL certificates where employees of the company that did the verification of the business are not mentioned in a certificate. 
 
 ## Other work on decentralized markets
