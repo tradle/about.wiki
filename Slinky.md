@@ -27,7 +27,6 @@ Next time you're looking a piece of furniture on Ikea.com, you might be able to 
 - Other places to buy that piece of furniture
 - Environmental groups that protest the use of the material the furniture is made of
 - Books that teach this kind of architectural design
-- Porn films shot on that piece of furniture. Let's be realistic, linking's not for pussies. Or maybe it is...
 
 What else?
 
