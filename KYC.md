@@ -1,7 +1,7 @@
-Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the process that government requires of the financial institutions to verify the identity of their clients. The intent is to make it harder for the bad guys to use financial services.
+Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the regulation that requires financial institutions to verify the identity of their clients. The intent of this law is to make it harder for the bad guys to use financial services. Yet, if this process was cheaper, more iterative, and if the results could be shared by independent [un-market](https://github.com/tradle/about/wiki/B2B-as-unmarketplace) participants could use it to create a safer commerce environment. It could work in a way similar to mutual key signing in a [Web of Trust](https://github.com/tradle/about/wiki/Signing).
 
 ##Compliance, shared data
-Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering), [Dodd-Frank](http://en.wikipedia.org/wiki/Dodd%E2%80%93Frank_Wall_Street_Reform_and_Consumer_Protection_Act) and other regulations. For KYC the customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
+Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering). For KYC the customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
 
 Let's see how this might work. Suppose a startup is opening a bank account. A Bank is gathering the information and: 
 
@@ -20,7 +20,7 @@ The last 2 steps are variants of an attestation, containing:
 
 At this point the customer has the attestations for all provided documents and his company identity.
 
-Could the results of this mandatory process be useful to the customer? Turns out, may be even more useful than for the bank.
+Could the results of this mandatory process be useful to the customer? It appears, they may be even more useful than they are for the bank.
 
 Suppose in the above scenario a startup decides to buy insurance coverage for their employees. Company will need to fill out most of the same information again, this time for the **Insurance** company. Instead of doing it the traditional, the customer just need to give permission to access company's Identity and the bank's attestations to the Insurance company. The Insurance company gets all the needed information from the blockchain without putting their new customer through the usual ordeal.
 
