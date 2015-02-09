@@ -1,6 +1,6 @@
 Know Your Customer or [KYC](http://en.wikipedia.org/wiki/Know_your_customer) is the regulation that requires financial institutions to verify the identity of their clients. The intent of this law is to make it harder for the bad guys to use financial services. It is a huge burden for the financial institutions and an inconvenience for the customers. Yet, if this process was cheaper, more iterative, and if the results could be shared by independent [un-market](https://github.com/tradle/about/wiki/B2B-as-unmarketplace) participants could use it to create a safer commerce environment. It could work in a way similar to mutual key signing in a [Web of Trust](https://github.com/tradle/about/wiki/Signing).
 
-##Compliance as shared data
+##Gathering data
 Banks spend a lot of resources to comply with the KYC/AML (AML - Anti Money Laundering). For KYC the customer provides the data and bank collects and verifies them to be potentially shared with the regulators later. A shared database, such as the blockchain, seems like the best tool for the job.
 
 Let's see how this might work. Suppose a startup is opening a bank account. A Bank is gathering the information and: 
@@ -18,6 +18,7 @@ The last 2 steps are variants of an attestation, containing:
 *  LINK to the object, like Person, Document, etc.
 *  a digital signature
 
+##Compliance as shared data
 At this point the customer has the attestations for all provided documents and his company identity.
 
 Could the results of this mandatory process be useful to the customer? It appears, they may be even more useful than they are for the bank.
