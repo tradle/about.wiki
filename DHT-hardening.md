@@ -32,3 +32,7 @@ _Note that the verifier will need to step back several blocks to account for blo
 
 ##Incentives for DHT nodes 
 To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
+
+## Blockchain + DHT references
+https://en.bitcoin.it/wiki/Identity_protocol_v1
+https://en.bitcoin.it/wiki/Distributed_markets
