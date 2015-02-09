@@ -1,9 +1,11 @@
-Not many realize that the externalization of transactions is the biggest value of bitcoin. Bitcoin is a first public transaction log. Wouldn't it be cool if we could extend it to be the transaction database log? 
+Not many realize that the externalization of transactions is the biggest value of bitcoin. Bitcoin is a first public transaction log. Wouldn't it be cool if we could extend it to be the transaction database log? This is what we are doing here. 
 
-This is what we are doing here. Tradle's mission is to externalize world's transactions to the blockchain. Why? Because it will allow us to write millions of apps on top of the blockchain, apps that will replace match.com and saleforce.com, and apps that have not been possible before, like a safety net for Craigslist. 
+##Mission
+Tradle's mission is to externalize world's transactions to the blockchain. Why? Because it will allow us to write millions of apps on top of the blockchain, apps that will replace match.com and saleforce.com, and apps that have not been possible before, like a safety net for Craigslist. 
 
 This will help Internet grow into an open commercial network, perhaps it will be called the Tradenet. 
 
+## Approach
 We are building Tradle in the open. We are talking about it on Twitter @tradles and at many meetups. We will soon help organize hackathons around it.
 
 Tradle follows the microservices pattern, popularized by the Netflix: small focused components running as separate processes. Each can be easily rewritten in your favorite language and replaced, as long as it implements the same wire protocol (in fact java-based bitkeeper, will soon have an alternative based on bittorrent-dht on node.js)
