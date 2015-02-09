@@ -1,7 +1,7 @@
 ## Unrealized promise
 At the onset of B2B marketplaces, Gartner Group anticipated B2B commerce to grow to $7.3 trillion by 2004. Why it did not happen? To be precise, Ariba is selling $0.5B worth of B2B services yearly, but why is it not at least 100 times higher?
 
-The answer is quite simple. In most industries in which marketplaces succeeded, they brought both positive and very negative effects to the market. They decreased fragmentation, increased visibility, facilitated transaction completion. But they also created a new entity, a new player, a gorilla that dictates everyone their rules and often steels relationships with the end users. 
+The answer is quite simple. In most industries in which marketplaces succeeded, they brought both positive and very negative effects to the market. They decreased fragmentation, increased visibility, facilitated transaction completion. But they also created a new entity, a new player, a gorilla that dictates everyone their rules and often steals the relationships with the end users. 
  
 ##Un-marketplace
 Blockchain is removing this centralization threat and thus opens the possibility for B2B and B2C commerce to occur directly between market participants, while offering a lot higher variety for transaction completion schemes, like third-party vendor, equipment and product attestation, inspections, arbitration, escrow and more. Sourcing of product, services and inventories will be logically centralized on-chain while offers around them completely decentralized by various logistics and deal facilitating providers, also on-chain.
