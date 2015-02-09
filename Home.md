@@ -1,14 +1,14 @@
-Imagine
-=======
-Imagine a future where abundance, not scarcity is a norm. In this world we tradle the energy we pour into our work for coins that pay our living and whims.
+Imagine a future where abundance, not scarcity is a norm. In this world we tradle the energy we pour into our work for coins that pay our living and whims. 
 
-Who
-===
+Community
+=========
 Tradle is a community that shares a belief that freedom and commerce are necessary ingredients for happiness and that the blockchain gave us a way to trade fairly and directly reducing any forms of governance to a minimum. As Lawrence Lessig famously coined [Code is law](http://en.wikipedia.org/wiki/Lawrence_Lessig#.22Code_is_law.22), and the blockchain embodies this principle like no software before it.
 
-How
-===
-We want to build a decentralized commerce network, which we call Tradenet (hence our project name is a playful Tradle), and for that we need some basic building blocks. First step is to enable the blockchain to provide consensus for any database transactions. Centralized SaaS model of the Web apps, from Google Docs to Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But SaaS model is flawed as all the data are up for grabs by the bad hackers and the governments. Unfortunately as a society we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate total surveillance of all our communications. Aside from the loss of freedom, this government overreach [will cost cloud and SaaS providers $180B in the next five years, according to the Forrester Research](http://blogs.wsj.com/cio/2013/08/16/nsas-prism-could-cost-it-service-market-180-billion/).
+Vision
+======
+We want to build a decentralized commerce network, which we call Tradenet (hence our project name is a playful Tradle), and for that we need some basic building blocks. First step is to enable the blockchain to provide consensus for any database transactions. Currently dominant centralized SaaS model, ranging from Google Docs to Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But as we learned in the last couple years, the SaaS model is flawed as all the data are up for grabs by the bad hackers and the governments. Unfortunately as a society we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate total surveillance of all our communications. 
+
+Aside from the loss of freedom, this government overreach [will cost cloud and SaaS providers $180B in the next five years, according to the Forrester Research](http://blogs.wsj.com/cio/2013/08/16/nsas-prism-could-cost-it-service-market-180-billion/). The backlash in Europe and Asia against US software companies has begun and the blockchain is the only solution in sight to this problem.
 
 It is time to create an architecture that [does not lend itself to so much concentration of data in one set of hands](https://medium.com/backchannel/internet-under-fire-gets-new-manifests-207a922b459e). Our dream is for this architecture not only to restore our constitutional rights, but to allow individuals and small teams outperform large corporations. 
 
