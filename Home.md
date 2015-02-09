@@ -10,7 +10,7 @@ We want to build a decentralized commerce network, which we call Tradenet (hence
 
 Aside from the loss of freedom, this government overreach [will cost cloud and SaaS providers $180B in the next five years, according to the Forrester Research](http://blogs.wsj.com/cio/2013/08/16/nsas-prism-could-cost-it-service-market-180-billion/). The backlash in [Europe](http://www.theguardian.com/technology/2014/jul/06/google-amazon-europe-goes-to-war-power-digital-giants) and [Asia](http://thehackernews.com/2015/02/iphone-china-backdoor.html) against US software companies has begun and there is but one solution in sight to this problem.
 
-It is time to create an architecture that [does not lend itself to so much concentration of data in one set of hands](https://medium.com/backchannel/internet-under-fire-gets-new-manifests-207a922b459e). Our dream is for this architecture not only to restore our constitutional rights, but to allow individuals and small teams outperform large corporations. 
+It is time to create an architecture that [does not lend itself to so much concentration of data in one set of hands](https://medium.com/backchannel/internet-under-fire-gets-new-manifests-207a922b459e). Our dream is for this architecture not only to restore our constitutional rights, but to empower allow individuals and small teams to outperform large corporations. We believe that the emerging [un-marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace) will allow coordinating activities of many entities and properly reacting to market changes.
 
 Blockchain - new type of data structure
 ==========================================
