@@ -29,6 +29,7 @@
   * [Bitkeeper JS API](https://github.com/tradle/bitkeeper-client-js)
 * [Bitloader](https://github.com/tradle/about/wiki/Bitloader-intro)   
   * [Bitloader for NeDB](https://github.com/tradle/bitloader-nedb-js)
+  * [Bitloader for Web Database](https://github.com/tradle/bitloader)
 
 ###Front end
 * [Chain-DB Sync (chrome app)](https://github.com/tradle/chromeapp)
