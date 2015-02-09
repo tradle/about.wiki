@@ -10,6 +10,7 @@ We are building Tradle in the open. We are talking about it on Twitter @tradles 
 
 Tradle follows the microservices pattern, popularized by the Netflix: small focused components running as separate processes. Each can be easily rewritten in your favorite language and replaced, as long as it implements the same wire protocol (in fact java-based bitkeeper, will soon have an alternative based on bittorrent-dht on node.js)
 
+##Components
 Each component has its own repository: 
 
 1. http://github.com/urbien/bitjoe, see also [bitjoe wiki](https://github.com/urbien/tradle/wiki/Bitjoe)
