@@ -1,5 +1,5 @@
 ## Unrealized promise
-At the onset of B2B marketplaces, Gartner Group anticipated B2B commerce to grow to $7.3 trillion by 2004. Why it did not happen? To be precise, Ariba is selling $0.5B worth of B2B services yearly, but why is it not at least 100 times higher?
+At the onset of B2B marketplaces, Gartner Group anticipated B2B commerce to grow to $7.3 trillion by 2004. Why did it not happen? To be fair, Ariba is selling $0.5B worth of B2B services yearly, while Alibaba's take [is over $1B](https://www.internetretailer.com/2014/09/16/alibabas-revenue-wholesale-e-marketplaces-increases-235). But why is it not at least 100 times higher?
 
 The answer is quite simple. In most industries in which marketplaces succeeded, they brought both positive and very negative effects to the market. They decreased fragmentation, increased visibility, facilitated transaction completion. But they also created a new entity, a new player, a gorilla that dictates everyone their rules and often steals the relationships with the end users. 
  
