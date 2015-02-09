@@ -15,8 +15,9 @@ Each component has its own repository:
 
 1. http://github.com/tradle/bitjoe-js, see also [bitjoe wiki](https://github.com/tradle/about/wiki/Bitjoe-intro)
 1. http://github.com/tradle/bitkeeper-js, see also [bitkeeper wiki](https://github.com/tradle/about/wiki/Bitkeeper-intro)
-1. http://github.com/tradle/urbini, a mobile web framework that helps us create nice UI for our apps. We have worked on it for over a year and you are welcome to use it in your blockchain apps. You can see a working a demo of an IFFTT-style [inventory replenishing sample blockchain app](http://tradle.io/app/Restaurant), that uses Urbini. We [pre-recorded a video](https://www.youtube.com/watch?v=afSppZiCBAI) for this app to show you how it works.
 1. https://github.com/urbien/bitloader, see also [bitloader wiki](https://github.com/tradle/about/wiki/Bitloader-intro).
+1. http://github.com/tradle/urbini, a mobile web framework that helps us create nice UI for our apps and think very little of the blockchain, as it syncs with the blockchain automatically. You can see a working a demo of an IFFTT-style [inventory replenishing sample blockchain app](http://tradle.io/app/Restaurant), that uses Urbini. We [pre-recorded a video](https://www.youtube.com/watch?v=afSppZiCBAI) for this app to show you how it works.
+
 ## API
 bitjoe is the server that is supposed to be be run by every business (or by an average Joe entering the global commerce scene). It is a gateway to the extended blockchain network. It receives a transaction via a RESTful request, sends this transaction's hash to the bitcoin network and sends the transaction body to the bitkeeper network. In the future transactions will be packed into sidechain blocks and only the block hash will go to bitcoin blockchain. We often use the term chain to mean a bitcoin chain extended with this new ability to store any kind of transactions. This chain is a shared medium between businesses and people, and this sharing opens up opportunities for new unseen before apps.
 
