@@ -1,4 +1,4 @@
-###Inadequacy of Bookmarks
+###Limitations of links, inadequacy of bookmarks
 
 Today, for two pieces of content to point to each other on the Internet, the creators or custodians of that content have to update the content itself: add a link to it in another owned or managed piece of content. To mitigate the limitations of this situation, there is a ubiquity of bookmarking solutions. These underline the need for empowering content consumers to interlink content, but hardly satisfy it.
 
