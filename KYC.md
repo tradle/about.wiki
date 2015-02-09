@@ -24,7 +24,7 @@ Could the results of this mandatory process be useful to the customer? It appear
 
 Suppose in the above scenario the startup decides to buy insurance coverage for their employees or may be apply for the loan with another bank or on a loan marketplace, like the Lending Club. Startup will need to fill out most of the same information again. Instead of doing it the traditional way, the startup will just need to give permission to access this information on the blockchain. As a side benefit this creates a permanent record of a permissions grant and will serve as a deterrent for the information leaks. This is sharp contrast with how we fill out numerous forms today and later do not have a trace of who we shared our sensitive information with.
 
-Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. Attestations are indispensable in a [decentralized marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace).
+Attestations are [special links](https://github.com/tradle/about/wiki/Objects-on-chain#slinky) created by a person saying something about another person, company, or a document. [Signed statements like this](https://github.com/tradle/about/wiki/Signing) are indispensable in a [decentralized marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace).
 
 ##The how to  ![](http://tradle.io/howTo.png)
 
