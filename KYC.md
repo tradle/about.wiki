@@ -19,7 +19,7 @@ The last 2 steps are variants of an attestation, containing:
 *  a digital signature
 
 ##Compliance as shared data
-At this point the customer has the attestations for all provided documents and his company identity.
+At this point the startup has the attestations for all provided documents and the company identity.
 
 Could the results of this mandatory process be useful to the customer? It appears, they may be even more useful than they are for the bank, performing the process.
 
