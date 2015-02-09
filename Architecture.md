@@ -8,16 +8,15 @@ This will help Internet grow into an open commercial network, perhaps it will be
 ## Approach
 We are building Tradle in the open. We are talking about it on Twitter @tradles and at many meetups. We will soon help organize hackathons around it.
 
-Tradle follows the microservices pattern, popularized by the Netflix: small focused components running as separate processes. Each can be easily rewritten in your favorite language and replaced, as long as it implements the same wire protocol (in fact java-based bitkeeper, will soon have an alternative based on bittorrent-dht on node.js)
+Tradle follows the microservices pattern, popularized by the Netflix: small focused components running as separate services. Each can be easily rewritten in your favorite language and replaced, as long as it implements the same wire protocol. In fact we just rewrote [java-based bitjoe](https://github.com/tradle/bitjoe), [bitkeeper](https://github.com/tradle/bitkeeper), and [bitloader](https://github.com/tradle/bitloader) into [JS](https://github.com/tradle/bitjoe-js), to run [in node.js](https://github.com/tradle/craigslist-on-chain) and in [Chrome app with browserify](https://github.com/tradle/chromeapp).
 
 ##Components
 Each component has its own repository: 
 
-1. http://github.com/urbien/bitjoe, see also [bitjoe wiki](https://github.com/urbien/tradle/wiki/Bitjoe)
-2. http://github.com/urbien/bitkeeper, see also [bitkeeper wiki](https://github.com/urbien/tradle/wiki/Bitkeeper)
-3. http://github.com/urbien/urbini, a mobile web framework that helps us create nice UI for our apps. We have worked on it for over a year and you are welcome to use it in your blockchain apps. You can see a working a demo of an IFFTT-style [inventory replenishing sample blockchain app](http://tradle.io/app/Restaurant), that uses Urbini. We [pre-recorded a video](https://www.youtube.com/watch?v=afSppZiCBAI) for this app to show you how it works.
-4. https://github.com/urbien/bitloader, see also [bitloader wiki](https://github.com/urbien/tradle/wiki/Bitloader). This is a sample loader from a chain into an application-specific DB. This sample loads into a Web Database (which we developed in our prior startup). You can fork this variant of bitloader to load into your own DB, like MySQL, NoSQL, etc.
-
+1. http://github.com/tradle/bitjoe-js, see also [bitjoe wiki](https://github.com/tradle/about/wiki/Bitjoe-intro)
+1. http://github.com/tradle/bitkeeper-js, see also [bitkeeper wiki](https://github.com/tradle/about/wiki/Bitkeeper-intro)
+1. http://github.com/tradle/urbini, a mobile web framework that helps us create nice UI for our apps. We have worked on it for over a year and you are welcome to use it in your blockchain apps. You can see a working a demo of an IFFTT-style [inventory replenishing sample blockchain app](http://tradle.io/app/Restaurant), that uses Urbini. We [pre-recorded a video](https://www.youtube.com/watch?v=afSppZiCBAI) for this app to show you how it works.
+1. https://github.com/urbien/bitloader, see also [bitloader wiki](https://github.com/tradle/about/wiki/Bitloader-intro).
 ## API
 bitjoe is the server that is supposed to be be run by every business (or by an average Joe entering the global commerce scene). It is a gateway to the extended blockchain network. It receives a transaction via a RESTful request, sends this transaction's hash to the bitcoin network and sends the transaction body to the bitkeeper network. In the future transactions will be packed into sidechain blocks and only the block hash will go to bitcoin blockchain. We often use the term chain to mean a bitcoin chain extended with this new ability to store any kind of transactions. This chain is a shared medium between businesses and people, and this sharing opens up opportunities for new unseen before apps.
 
