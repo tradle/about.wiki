@@ -25,7 +25,7 @@ https://www.youtube.com/watch?v=qwyALGlG33Q
 Jorge (core bitcoin dev and Blockstream co-founder) claims says it motivated their first small code release:
 https://github.com/Blockstream/contracthashtool
 
-##Identity
+##Employee vs Company Identity
 Another example could be a balance of employee accountability with a public face/identity of the company. In many business applications transactions outside the company should only use company's [Identity](https://github.com/tradle/about/wiki/Identity), while the workflow inside the company should have an explicit trail of what employee made what decisions. Existing example is SSL certificates where employees of the company that did the verification of the business are not mentioned in a certificate. 
 
 ## Other work on decentralized markets
