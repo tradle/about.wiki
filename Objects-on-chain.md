@@ -1,7 +1,7 @@
 Blockchain is like bare metal, it is efficient, cold and monotonous. Let's enliven it with evolving objects. 
 
 ##Versions
-Blockchain is immutable, so for the objects to evolve they need versions. New objects point to a prior version of themselves, which points to the version before that, recursively all the way to the object's genesis object. We use the object's hash for such pointers.
+Blockchain is immutable, so for the objects to evolve they need versions. New objects point to a prior version of themselves, which points to the version before that, recursively all the way to the first version of this object. The blockchain uses hashes for such pointers. So do we, i.e. a pointer to a previous version of the object is a hash of that object.
 
 ##Types
 Objects are differentiated by their types. Types are special kinds of objects that let us understand what objects mean. Types allow objects to have many attributes/properties, and for us to understand the meaning of these attributes, e.g. name, location, creator, price, etc.
