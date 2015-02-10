@@ -22,9 +22,9 @@ Objects are fat and do not fit on chain, thus the chain itself only keeps secure
 Objects change state and this change needs to be governed. We have scripts that govern this change. Some scripts are executed on-chain by miners and others off-chain by the client nodes. The reasoning for this divide is privacy. If the transaction is encrypted, the script (often called contract) must be executed off-chain. Running scripts off-chain [challenges the notion of consensus](https://github.com/tradle/about/wiki#transaction-validation-off-chain). 
 
 ##Chains
-Blockchain is using simple methods to make its data structures much harder to hack into, and Tradle will follow the suit. 
+The blockchain uses a couple of simple methods to make its data structures immutable. We follow the suit.
 
-In the blockchain blocks are referencing a hash of a previous block, and bitcoin transactions are referencing a hash of a previous transaction (when connecting its inputs to outputs of a previous transaction). In the same way, in our design the versions of objects are chains. 
+In the blockchain a block header contains a hash of a previous block. Similarly transactions are chained. In Tradle the versions of objects form chains.
 
 Another chain pattern used in blockchains is [merkle trees](http://en.wikipedia.org/wiki/Merkle_tree). Bitcoin uses it to represent in one hash a list of all the transactions contained in a block. Anyone can hash all the transactions in a block into a merkle tree root hash to verify that block was not tempered with. But merkle tree is even cooler than the simple hash of hashes, as it allows to construct very small and a very efficient to verify proof that a hash belongs to a certain branch in a merkle tree. This makes merkle trees very popular. For example, there is a design cooking now that will create a [merkle tree of all unspent bitcoins](https://github.com/bitcoin/bitcoin/pull/3977), which will allow to scale blockchain nodes storage 100 times. Merkle trees are also proposed in [SIN Identity design](https://en.bitcoin.it/wiki/Identity_protocol_v1).
 
