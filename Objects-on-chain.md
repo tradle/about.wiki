@@ -19,7 +19,7 @@ A [slinky](https://github.com/tradle/about/wiki/Slinky) is a special kind of a l
 Objects are fat and do not fit on chain, thus the chain itself only keeps secure references to object bodies, which are kept in a [scalable trust-reduced immutable storage](https://github.com/tradle/about/wiki/DHT-hardening). 
 
 ##Scripts
-Objects change state and this change needs to be governed. We have scripts that govern this change. Some scripts are executed on-chain by miners and others off-chain by the client nodes. The reasoning for this divide is privacy. If the transaction is encrypted, the script (often called contract) must be executed off-chain. Running scripts off-chain [challenges the notion of consensus](https://github.com/tradle/about/wiki#transaction-validation-off-chain). 
+Objects change state and this change needs to be governed. We have scripts that govern this change. Some scripts are executed on-chain by miners and others off-chain by the client nodes. The reasoning for this divide is the privacy. If the transaction is encrypted, the script (often called contract) must be executed off-chain. Running scripts off-chain [challenges the notion of consensus](https://github.com/tradle/about/wiki#transaction-validation-off-chain). 
 
 ##Chains
 The blockchain uses a couple of simple methods to make its data structures immutable. We follow the suit.
