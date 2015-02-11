@@ -17,7 +17,7 @@ One of the problems with managing large clusters of machines is reaching consens
 In addition, token-based economic incentives can help optimize VM orchestration. 
 
 ##Explosion in a number of VMs
-Today bitcoin and Ethereum contracts are executed on-chain (by miner nodes), but it looks like it will be even more common to execute contracts off-chain. This is due to privacy, anonymity, computational complexity, storage needs and other factors. Note the trend in this direction - Counterparty [cloning](https://www.cryptocoinsnews.com/counterparty-recreates-ethereum-bitcoin/) the [Ethereum EVM](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial), and Eris's [Decerver VM](http://decerver.io)(Eris is executing the code on the user's machine and thus they had run it a sandboxing VM. Code is in written in Ate, which is based on JavaScript).
+Today bitcoin and Ethereum contracts are executed on-chain (by miner nodes), but it looks like it will be even more common to execute contracts off-chain. This is due to privacy, anonymity, computational complexity, storage needs and other factors. Note the trend in this direction - Counterparty [cloning](https://www.cryptocoinsnews.com/counterparty-recreates-ethereum-bitcoin/) the [Ethereum EVM](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial), and Eris's [Decerver VM](http://decerver.io) (Eris is executing the code on the user's machine and thus they had to run it in a sandboxing VM. Code is in written in Ate, which is based on JavaScript).
 
 It appears that the number of VMs will grow as the number of nodes connecting to the blockchain increases, i.e. each app will run a VM.
 
