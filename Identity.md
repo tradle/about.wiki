@@ -21,12 +21,16 @@ Thanks to Mark and Ellen @ Tradle, Joe Lubin, Rick Dudley, Christian Lundkvist, 
 ## Identity Attributes
 Apps might like to associate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
 
-## Connecting on-chain identity to real world
+## Connecting on-chain identity to real and online worlds
+### connect to social network identity
 You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile. Our improvement compared to onename is:
 - create a text [like onename.io does it](https://twitter.com/mvayngrib/status/525392603634606080), but also sign it with a private key of an on-chain identity
 - post a status update with this text and a signature on your social account
 - this proves that you control both the on-chain identity and a specified social identity.
 
+### Attestations
+Some links to verifications can be made automatically, while others are statements made by other people and organizations. Those are statements conforming that they have verified specific aspects of your identity, like a driver license or a birth certificate (which are also stored on chain). This can be done without revealing the document itself. If you trust the person or the organization making a statement, or if you trust several such organizations making similar statements, then you can trust the Identity.
+ 
 ## My verified identities - my whitelist
 Once I have verified someone's identity, based on their links to social accounts, or by calling people or meeting them in person, you save that decision by signing their Identity object. The cool part is that if you publish this on-chain, a collective wisdom emerges, that is you can check who else verified this identity. Apparently Keybase is doing that already, they [call it tracking](https://keybase.io/docs/tracking).
 
