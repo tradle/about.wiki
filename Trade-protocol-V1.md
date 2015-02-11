@@ -17,7 +17,8 @@ Identity is a special type of object. It's main purpose is to publish a public k
   enc_key: my_publickey2
   btc_adr: my_bitcoin_address
   _signature: S                
-  /* S = signature of this object (not including _signature field), with the private key corresponding to my_publickey1 */
+  /* S = signature of this object (not including _signature field), 
+     with the private key corresponding to my_publickey1 */
 }
 ```
 
