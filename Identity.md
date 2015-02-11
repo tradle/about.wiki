@@ -22,7 +22,7 @@ Thanks to Mark and Ellen @ Tradle, Joe Lubin, Rick Dudley, Christian Lundkvist, 
 Apps might like to associate an alias and perhaps even a real name with the identity. Some applications might like to associate social network profiles, domain ownership (like is done in Google Analytics), and perhaps a driver license (like in Airbnb). We need a storage for these attributes and a way to associate them with the pub key of this identity. As in our design identity is just a regular object, the above needs are easily met with adding more properties to the identity object.
 
 ## Connecting on-chain identity to real and online worlds
-### connect to social network identity
+### Linking to twitter handle, etc.
 You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile. Our improvement compared to onename is:
 - create a text [like onename.io does it](https://twitter.com/mvayngrib/status/525392603634606080), but also sign it with a private key of an on-chain identity
 - post a status update with this text and a signature on your social account
