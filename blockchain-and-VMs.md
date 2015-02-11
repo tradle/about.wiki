@@ -1,7 +1,7 @@
 The blockchain is changing the software stack. How will it effect Virtual Machine and Container vendors and the virtualization in general?
 
 ##Contributions
-Thanks for the review and the ideas go to Rick Dudley, Simon de la Rouviere, Sam Cassatt
+Big thanks for the review and the ideas to Rick Dudley, Simon de la Rouviere, Sam Cassatt, Joe Lubin.
 
 ##Blockchain in the Enterprise
 Blockchain is a new data structure designed to work in the wild, constantly under attack. It resilience, immutability, key-less security and other unique attributes offer a radical upgrade for IT infrastructure of any Enterprise, including VM vendors. I wrote separate posts on this subject, see [Enterprise](https://github.com/tradle/about/wiki/Enterprise) and [Identity](https://github.com/tradle/about/wiki/Identity). 
