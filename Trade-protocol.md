@@ -2,11 +2,12 @@ This protocol defines how objects are put on the blockchain and into the DHT.
 
 ## Versions
 Each objects points to a previous object version and a transaction that created previous version. Object also points to a block with the blockchain transaction that created this object.
-    ```json{
+```json
+{
      _prev: hash
      _prev_tx: tx_hash
      _block: block_height
-    }
+}
 ```
 ## Encryption
 ## Light client
