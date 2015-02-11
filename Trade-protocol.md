@@ -1,6 +1,6 @@
 This protocol defines how objects are put on the blockchain and into the DHT. 
 
-## On blockchain transaction
+## Putting object on chain
 OP_RETURN containing a literal Tradle followed by a hash of the object in the DHT
 ```
 Tradle hash
