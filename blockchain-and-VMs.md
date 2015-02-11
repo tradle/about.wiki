@@ -34,8 +34,8 @@ Scalability of executing the same contract/script on every blockchain node, as i
 The blockchain is a new IT building block, blockchain affects existing market for VMs and is creating a new VM market with potential growth to billions of units.
 
 ## Resources
+- [etcd in CoreOS uses the Raft consensus protocol for container orchestration](https://raftconsensus.github.io/) - Raft is not Byzantine consensus and will not work in the presence of bad actors.
 - [MirageOS](http://openmirage.org/) - unikernels provide extreme level of performance.
 - [Squeak](http://en.wikipedia.org/wiki/Squeak)
-- [etcd in CoreOS uses the Raft consensus protocol](https://raftconsensus.github.io/) - Raft is not Byzantine consensus and will not work in the presence of bad actors.
 - paxos, riak and cassandra achieve eventual consensus, may offer ideas
 - [Google Spanner](http://en.wikipedia.org/wiki/Spanner_%28database%29) achieves consensus with the help of atomic clocks and GPS
