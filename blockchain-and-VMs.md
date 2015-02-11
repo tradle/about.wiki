@@ -35,6 +35,7 @@ The blockchain is a new IT building block, blockchain affects existing market fo
 
 ## Resources
 - [etcd in CoreOS uses the Raft consensus protocol for container orchestration](https://raftconsensus.github.io/) - Raft is not Byzantine consensus and will not work in the presence of bad actors.
+- [GaloisInc/HaLVM](https://github.com/GaloisInc/HaLVM) The Haskell Lightweight Virtual Machine (HaLVM): GHC running on Xen
 - [MirageOS](http://openmirage.org/) - unikernels provide extreme level of performance.
 - [Squeak](http://en.wikipedia.org/wiki/Squeak)
 - paxos, riak and cassandra achieve eventual consensus, may offer ideas
