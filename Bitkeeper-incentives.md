@@ -34,6 +34,6 @@ The client issues a PUT request to N keepers, closest to a new file. Each new no
 - [Filecoin](http://filecoin.io) is designed for large files, creates its own blockchain and is using both proof of work and a clever proof of retrievability, recording both gets and puts on a chain.
 - [Maidsafe review and an alternative incentives scheme](http://bytemaster.bitshares.org/article/2015/02/01/Thoughts-on-MaidSafe-and-an-Alternative-Approach/).
 - [Permacoin](https://www.cs.umd.edu/~elaine/docs/permacoin.pdf) is designed for large archives and is a blockchain that aims to replace bitcoin's proof of work with proof of retrievability. Not really aligned with our goals but still an important source of ideas, like the outsourceability.
-- [file storage with Byzantine consensus](http://cs.brown.edu/courses/cs296-2/papers/sundr.pdf) - can someone help review ideas in this article?
+- [Byzantine storage](http://cs.brown.edu/courses/cs296-2/papers/sundr.pdf) - can someone help review ideas in this article?
 
 The hash distance lottery algo does not need its own blockchain. It uses bitcoin blockchain to pay keepers. So it does not need a sidechain either. It does not waste energy on creating PoW and does not need the complexity of breaking files into pieces and reassembling them, as files are really small, like order, invoice, etc. and not a media file.
