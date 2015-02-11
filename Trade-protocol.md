@@ -1,7 +1,7 @@
 This protocol defines how objects are put on the blockchain and into the DHT. 
 
 ## On blockchain transaction
-OP_RETURN containing
+OP_RETURN containing a literal Tradle followed by a hash of the object in the DHT
 ```
 Tradle hash
 ```
@@ -9,6 +9,20 @@ or
 ```
 Tradle encrypted_hash 
 ```
+## Identity
+Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you. Identity:
+```
+{
+  sig_key: my_publickey1
+  enc_key: my_publickey2
+  btc_adr: my_bitcoin_address
+  _signature: S                /* signature of the owner of this Identity */
+}
+```
+
+## Recognizing object sent to you
+Your node needs a mechanism to understand which transactions are sent to you and from you to others.
+Lookup is done by the recipient's bitcoin address.
 ## Versions
 Each objects points to a previous object version and a transaction that created previous version. Object also points to a block with the blockchain transaction that created this object.
 ```json
