@@ -32,7 +32,7 @@ You might want to connect your blockchain identity to the identity in some socia
 Some links to verifications can be made automatically, while others are statements made by other people and organizations. Those are statements conforming that they have verified specific aspects of your identity, like a driver license or a birth certificate (which are also stored on chain). This can be done without revealing the document itself. If you trust the person or the organization making a statement, or if you trust several such organizations making similar statements, then you can trust the Identity.
  
 ## My verified identities - my whitelist
-Once I have verified someone's identity, based on their links to social accounts, or by calling people or meeting them in person, you save that decision by signing their Identity object. The cool part is that if you publish this on-chain, a collective wisdom emerges, that is you can check who else verified this identity. Apparently Keybase is doing that already, they [call it tracking](https://keybase.io/docs/tracking).
+Once you have verified someone's identity, based on their links to social accounts, or by calling people or meeting them in person, you save that decision by signing their Identity object. The cool part is that if you publish this on-chain, a collective wisdom emerges, that is you can check who else verified this identity. Apparently Keybase is doing that already, they [call it tracking](https://keybase.io/docs/tracking).
 
 ## Identity links, e.g. transactions, reviews
 Continuity of identity (stable identity) allows orders, invoices, reviews and any other transactions created by the apps refer to the identity, much like links on the web.
