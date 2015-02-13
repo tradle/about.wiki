@@ -14,7 +14,7 @@ Tradle tx_type encrypted_hash
 Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bitjoe-js/blob/master/lib/transactionData.js)
 
 ## Object
-
+```
 /** 
  *  TBTC = bitcoin testnet (3)
  *  All properties starting with "_" are object metadata. See [metadata](...)
@@ -22,7 +22,6 @@ Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bi
 **/
 {
   "_type": "tradle.food.Jellybean:original_hash:current_hash",
-  "_blockHeight": 323018,
   "_network": "TBTC",
 }
 ```
@@ -50,12 +49,12 @@ Identity is a special type of object. It's main purpose is to publish a public k
 Your node needs a mechanism to understand which transactions are sent to you and from you to others.
 Lookup is done by the recipient's bitcoin address.
 ## Versions
-Each objects points to a previous object version and a transaction that created previous version. Object also points to a block with the blockchain transaction that created this object.
+Each object points to a previous object version and a transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it.
 ```json
 {
-  _prev: hash
-  _prev_tx: tx_hash
-  _block: block_height
+  "_prev": "hash"
+  "_prev_tx": "tx_hash"
+  "_block_height": "block_height"
 }
 ```
 ## Encryption
