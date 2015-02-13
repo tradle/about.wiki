@@ -22,7 +22,7 @@ Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bi
 **/
 {
   "_type": "tradle.food.Jellybean:original_hash:current_hash",
-  "_network": "TBTC",
+  "_network": "TBTC"
 }
 ```
 
@@ -54,7 +54,7 @@ Each object points to a previous object version and a transaction that created p
 {
   "_prev": "hash"
   "_prev_tx": "tx_hash"
-  "_block_height": "block_height"
+  "_height": 323018
 }
 ```
 ## Encryption
