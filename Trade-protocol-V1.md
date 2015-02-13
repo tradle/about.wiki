@@ -14,13 +14,22 @@ Tradle encrypted_hash
 ## Identity
 Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you. Identity:
 ```
+/** 
+ *  TBTC = bitcoin testnet (3)
+ *  All properties starting with "_" are object metadata, _sig isn't part of signature calculation
+ *  Prior to signing, stringified JSON must have properties in alphabetical order (json-stable-stringify)
+ *
+**/
 {
-  sig_key: my_publickey1
-  enc_key: my_publickey2
-  btc_adr: my_bitcoin_address
-  _signature: S                
-  /* S = signature of this object (not including _signature field), 
-     with the private key corresponding to my_publickey1 */
+  "_sig": "...signature of this object (minus _sig) with verify.privateKey...",
+  "_type": "tradle.base.Identity",
+  "_type_version": "...hash of tradle.base.Identity model object...",
+  "_blockHeight": 323018,
+  "_network": "TBTC",
+  "name": "Jo Jo",
+  "tbtc_address": "",
+  "encrypt": "024289801366bcee6172b771cf5a7f13aaecd237a0b9a1ff9d769cabc2e6b70a34",
+  "verify": "0291a8e280faa818fd61d9661f4c4ad47cc6d868c9679c378ce8439fe8042b2169"
 }
 ```
 
