@@ -39,7 +39,7 @@ Every [Object](https://github.com/tradle/about/wiki/Objects-on-chain) has these 
 **/
 {
   "_t": "tradle.food.Jellybean:original_hash:current_hash",
-  "_n": "TBTC" 
+  "_n": "TBTC",
   "_v": "0.5"
 }
 ```
@@ -86,14 +86,18 @@ Identity is a special type of object. It's main purpose is to create a [continui
  * Name is optional, and can be real person's name, an alias, company name, etc. 
  * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
  * address is a bitcoin address, ethereum address, i.e. an address on a network specified above.
+ *
+ * _m is a merkle root of all objects created by this Identity (see below)
 **/
 {
   "_s": "...signature of this object ...",
+  "_m": "merkle root",
   "_t": "tradle.base.Identity:original_hash:current_hash",
   "name": "Jo Jo",
   "address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
   "encrypt": "024289801366bcee6172b771cf5a7f13aaecd237a0b9a1ff9d769cabc2e6b70a34",
   "verify": "0291a8e280faa818fd61d9661f4c4ad47cc6d868c9679c378ce8439fe8042b2169"
+
 }
 ```
 
