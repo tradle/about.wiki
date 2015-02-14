@@ -1,8 +1,9 @@
 WARNING: this document is not complete yet
 
-This protocol defines how objects are put on the blockchain and into the DHT. 
+This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
 
-## Putting object on chain
+## Putting object on bitcoin chain
+Bitcoin blockchain provides [limited metadata space in OP_RETURN](https://blog.bitcoinfoundation.org/core-development-update-5/).
 An OP_RETURN is used to put the word "Tradle" followed by a hash of the object in the DHT
 ```
 Tradle semantic_version tx_type hash
