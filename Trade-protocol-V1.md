@@ -15,14 +15,15 @@ Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bi
 
 ## Object
 ```
+Every Object has these properties:
 /** 
- *  TBTC = bitcoin testnet (3)
  *  All properties starting with "_" are object metadata. See [metadata](...)
  *  Stringified JSON must have properties in alphabetical order (json-stable-stringify)
+ *  TBTC = bitcoin testnet (3)
 **/
 {
   "_type": "tradle.food.Jellybean:original_hash:current_hash",
-  "_network": "TBTC"
+  "_network": "TBTC" 
 }
 ```
 
