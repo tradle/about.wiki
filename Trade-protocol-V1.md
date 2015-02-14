@@ -14,14 +14,18 @@ Tradle semantic_version tx_type encrypted_hash
 ```
 Where [semantic_version](http://semver.org/) is 3 bytes: major version, minor version, patch number
 Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bitjoe-js/blob/master/lib/transactionData.js)
+
 _Note that there is no space between tokens above, it is used here only for clarity_
 
 ## Object
 Every [Object](https://github.com/tradle/about/wiki/Objects-on-chain) has these properties:
 ```
+
 /** 
  *  All properties starting with "_" are object metadata. See [metadata](...)
  *  Stringified JSON must have properties in alphabetical order (json-stable-stringify)
+ *  _t is a type 
+ *  _n specifies a blockchain network on which this object originated.
  *  TBTC = bitcoin testnet (3)
  *  BTC  = bitcoin
  *  ETH  = Ethereum
@@ -29,19 +33,24 @@ Every [Object](https://github.com/tradle/about/wiki/Objects-on-chain) has these 
  *  FTM  = Factom
  *  TFTM = Factom testnet
  *  We will need to define a registry of blockchains later.
+ *  _v is a [semantic_version](http://semver.org/) of the protocol used to create this object.
 **/
 {
-  "_type": "tradle.food.Jellybean:original_hash:current_hash",
-  "_network": "TBTC" 
+  "_t": "tradle.food.Jellybean:original_hash:current_hash",
+  "_n": "TBTC" 
+  "_v": "0.5"
 }
 ```
+
 ## Versions
-Each object points to a previous object version and the blockchain transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it. It would be cool to point to the tx itself, but this would create a circular dependency in calculating a tx hash.
+Each object points to a previous object version (_p) and the blockchain transaction that created previous version (_p_tx). Each object also specifies the latest observed block height (_h), to aid in finding the tx that created it. 
+
+_Note that it would be cool to point to the tx itself, but this would create a circular dependency in calculating a tx hash_.
 ```json
 {
-  "_prev": "hash"
-  "_prev_tx": "tx_hash"
-  "_height": 323018
+  "_p": "hash"
+  "_p_tx": "tx_hash"
+  "_h": 323018
 }
 ```
 
@@ -49,18 +58,25 @@ Each object points to a previous object version and the blockchain transaction t
 Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs. Continuity is achieved by signing objects with Identity's "verify" private key. Prior to the first Identity object, the [Identity model](tradle.base.Identity) needs to be put on chain.
 ```
 /** 
- * Identity objects include the general object metadata, like _network, _height, etc. (not repeated here for succinctness)
  * Identity is used to sign and encrypt objects.
+ * Identity objects include all the general object metadata, like network, height, etc. 
+ * (not repeated in the example below for succinctness)
+ * 
  * The "verify" public key is used to verify objects signed by this identity's "verify" private key.
- * Sender uses the "encrypt" public key to encrypt objects, so that the owner of this identity could decrypt them.
- * _Sig is generated from a hash of the Identity object (minus _sig property itself) and a "verify" private key. 
+ * 
+ * Sender uses the "encrypt" public key to encrypt objects, 
+ * so that the owner of this identity could decrypt them.
+ *
+ * Signature (_s) is generated from the hash of the Identity object 
+ * (with _s property removed) and a "verify" private key. 
+ *
  * Name is optional, and can be real person's name, an alias, company name, etc. 
  * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
  * address is a bitcoin address, ethereum address, i.e. an address on a network specified above.
 **/
 {
-  "_sig": "...signature of this object ...",
-  "_type": "tradle.base.Identity:original_hash:current_hash",
+  "_s": "...signature of this object ...",
+  "_t": "tradle.base.Identity:original_hash:current_hash",
   "name": "Jo Jo",
   "address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
   "encrypt": "024289801366bcee6172b771cf5a7f13aaecd237a0b9a1ff9d769cabc2e6b70a34",
