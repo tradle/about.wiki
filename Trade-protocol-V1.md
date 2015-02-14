@@ -16,7 +16,7 @@ Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bi
 _Note that there is no space between tokens above, it is used here only for clarity_
 
 ## Object
-Every Object has these properties:
+Every [Object](https://github.com/tradle/about/wiki/Objects-on-chain) has these properties:
 ```
 /** 
  *  All properties starting with "_" are object metadata. See [metadata](...)
@@ -45,19 +45,20 @@ Each object points to a previous object version and the blockchain transaction t
 ```
 
 ## Identity
-Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you.
+Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs.
 ```
 /** 
- * Identity objects include the metadata described above (not repeated here for succinctness)
+ * Identity objects include the general object metadata, like _network, _height, etc. (not repeated here for succinctness)
  * Identity is used to sign and encrypt objects.
- * The "verify" key can be used to verify objects signed by this identity.
- * Sender uses the "encrypt" key so that the owner of this identity could decrypt them.
+ * The "verify" public key is used to verify objects signed by this identity's "verify" private key.
+ * Sender uses the "encrypt" public key to encrypt objects, so that the owner of this identity could decrypt them.
+ * _Sig is generated from a hash of the Identity object (minus _sig property itself) and a "verify" private key. 
  * Name is optional, and can be real person's name, an alias, company name, etc. 
  * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
- * address is a bitcoin address, ethereum address, i.e. an address on a blockchain specified above.
+ * address is a bitcoin address, ethereum address, i.e. an address on a network specified above.
 **/
 {
-  "_sig": "...signature of this object (minus _sig) with verify.privateKey...",
+  "_sig": "...signature of this object ...",
   "_type": "tradle.base.Identity:original_hash:current_hash",
   "name": "Jo Jo",
   "address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
