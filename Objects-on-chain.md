@@ -1,4 +1,4 @@
-Blockchain is like bare metal, it is efficient, cold and monotonous. Let's enliven it with evolving objects. This is an introduction, for formal definitions see the [protocol](https://github.com/tradle/about/wiki/Trade-protocol-V1).
+Blockchain is like bare metal, it is efficient, cold and monotonous. Let's enliven it with evolving objects. This is an introduction, for formal definitions see the [protocol](https://github.com/tradle/about/wiki/Trade-protocol).
 
 ##Versions
 Blockchain is immutable, so for the objects to evolve they need versions. New objects point to a prior version of themselves, which points to the version before that, recursively all the way to the first version of this object. The blockchain uses hashes for such pointers. So do we, i.e. a pointer to a previous version of the object is a hash of that object.
