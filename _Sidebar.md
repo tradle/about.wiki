@@ -8,7 +8,7 @@
   * [Identity](https://github.com/tradle/about/wiki/Identity)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
   * [KYC/AML compliance](https://github.com/tradle/about/wiki/KYC)
-  * [Tradle protocol](https://github.com/tradle/about/wiki/Trade-protocol-V1)
+  * [Tradle protocol](https://github.com/tradle/about/wiki/Trade-protocol)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
