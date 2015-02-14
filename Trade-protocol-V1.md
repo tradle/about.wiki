@@ -12,6 +12,7 @@ or
 Tradle tx_type encrypted_hash 
 ```
 Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bitjoe-js/blob/master/lib/transactionData.js)
+_Note that there is no space between tokens above, it is used here only for clarity_
 
 ## Object
 Every Object has these properties:
