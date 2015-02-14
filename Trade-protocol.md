@@ -132,15 +132,23 @@ Receiver constructs the shared key according to the right side of the equation.
 1. Put above hash on chain.
 
 ## Light client
+Warning - this section is incomplete.
+
+On Ethereum, all clear text objects can be validated. Thus the Object contract contains the last correct version of the object. This allows to construct a light client for clear text objects, such as Identities.
+_Note: The concern is that to retrieve that version, we need to execute the transaction._
 
 ## Object Validation rules
 Warning - this section is incomplete.
 
 1. Objects size is limited to 7k. 
+Warning - this section is incomplete.
+
 Rationale: Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
 
 1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem...
 
 ## Media files
+Warning - this section is incomplete.
+
 Media files like images, video, PDFs, etc. can be put in the DHT but they must be associated with some object. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
 This is not implemented yet as we need to design the validation rules to prevent spam and the incentives model.
