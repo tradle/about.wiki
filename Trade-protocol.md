@@ -1,3 +1,5 @@
+This spec is still incomplete.
+
 This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
 
 This is a version 0.5.
@@ -53,6 +55,17 @@ _Note that it would be cool to point to the tx itself, but this would create a c
   "_h": "323018"
 }
 ```
+## Validation of clear text objects
+Validation of objects and Identities on bitcoin chain is done by the bitjoe plugin. This means invalid objects can be put on chain. Each client node performs the validation and throws away bad objects. 
+
+_Later we could post a proof on chain of the origins of the bad objects, creating an audit trail for bad actors._
+
+On Ethereum the validation is done by the Identity contract.
+
+1. check that the _p hash points to the last version of the object.
+1. check that the _p_tx points to the tx that has an OP_RETURN which has a hash of the last version of the object.
+1. Scan the chain for 10 blocks starting with _h  block height for the tx which has an OP_RETURN with the hash of this object.
+1. check that the object is signed by the owner of this object. If Object is the Identity signature must match the "verify" key on that object.
 
 ## Identity
 Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs. Continuity is achieved by signing objects with Identity's "verify" private key. Prior to the first Identity object, the [Identity model](tradle.base.Identity) needs to be put on chain.
@@ -121,8 +134,11 @@ Receiver constructs the shared key according to the right side of the equation.
 ## Light client
 
 ## DHT Validation rules
-1. Objects size is limited to 7k. Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
-1. DHT can 
+1. Objects size is limited to 7k. 
+
+Rationale: Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
+
+1. Ideally DHT would validate every put request. Encrypted objects present a problem...
 
 ## Media files
 Media files like images, video, PDFs, etc. can be put in the DHT but they must be associated with some object. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
