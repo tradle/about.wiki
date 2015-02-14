@@ -98,8 +98,11 @@ Objects can be encrypted for privacy. In this case the hash of the object that i
    sender's private key + receiver's public key = receiver's private key + sender's public key
 ```
 Receiver constructs the shared key according to the right side of the equation.   
+
 1. Generate AES 256 bit key. 
+
 1. Encrypt a signed object with the AES key.
+
 1. Create a permissions object and sign it. 
 ```json
 {
@@ -108,9 +111,12 @@ Receiver constructs the shared key according to the right side of the equation.
 }
 ```   
 1. Encrypt Permission Object with a shared key.
+
 1. Put Object and a Permission Object into the DHT.
+
 1. Encrypt Permission Object hash with shared key.
-1. Put it on chain.
+
+1. Put above hash on chain.
 
 ## Light client
 
