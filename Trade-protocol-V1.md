@@ -28,13 +28,13 @@ Every Object has these properties:
 ```
 
 ## Identity
-Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you. Identity:
+Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you.
 ```
 /** 
  * Identity objects include the metadata described above (not repeated here for succinctness)
  * Identity is used to sign and encrypt objects.
  * The "verify" key can be used to verify objects signed by this identity.
- * The "encrypt" key can be used to encrypt objects such that only the owner of this identity can decrypt them.
+ * Sender uses the "encrypt" key so that the owner of this identity could decrypt them.
 **/
 {
   "_sig": "...signature of this object (minus _sig) with verify.privateKey...",
