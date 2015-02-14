@@ -5,12 +5,13 @@ This protocol defines how objects are put on the blockchain and into the DHT.
 ## Putting object on chain
 An OP_RETURN is used to put the word "Tradle" followed by a hash of the object in the DHT
 ```
-Tradle tx_type hash
+Tradle semantic_version tx_type hash
 ```
 or
 ```
-Tradle tx_type encrypted_hash 
+Tradle semantic_version tx_type encrypted_hash 
 ```
+Where [semantic_version](http://semver.org/) is 3 bytes: major version, minor version, patch number
 Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bitjoe-js/blob/master/lib/transactionData.js)
 _Note that there is no space between tokens above, it is used here only for clarity_
 
@@ -21,6 +22,12 @@ Every Object has these properties:
  *  All properties starting with "_" are object metadata. See [metadata](...)
  *  Stringified JSON must have properties in alphabetical order (json-stable-stringify)
  *  TBTC = bitcoin testnet (3)
+ *  BTC  = bitcoin
+ *  ETH  = Ethereum
+ *  TETH = Ethereum testnet
+ *  FTM  = Factom
+ *  TFTM = Factom testnet
+ *  We will need to define a registry of blockchains later.
 **/
 {
   "_type": "tradle.food.Jellybean:original_hash:current_hash",
@@ -28,7 +35,7 @@ Every Object has these properties:
 }
 ```
 ## Versions
-Each object points to a previous object version and a transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it.
+Each object points to a previous object version and the blockchain transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it. It would be cool to point to the tx itself, but this would create a circular dependency in calculating a tx hash.
 ```json
 {
   "_prev": "hash"
@@ -36,6 +43,7 @@ Each object points to a previous object version and a transaction that created p
   "_height": 323018
 }
 ```
+
 ## Identity
 Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you.
 ```
@@ -44,12 +52,15 @@ Identity is a special type of object. It's main purpose is to publish a public k
  * Identity is used to sign and encrypt objects.
  * The "verify" key can be used to verify objects signed by this identity.
  * Sender uses the "encrypt" key so that the owner of this identity could decrypt them.
+ * Name is optional, and can be real person's name, an alias, company name, etc. 
+ * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
+ * address is a bitcoin address, ethereum address, i.e. an address on a blockchain specified above.
 **/
 {
   "_sig": "...signature of this object (minus _sig) with verify.privateKey...",
   "_type": "tradle.base.Identity:original_hash:current_hash",
   "name": "Jo Jo",
-  "tbtc_address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
+  "address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
   "encrypt": "024289801366bcee6172b771cf5a7f13aaecd237a0b9a1ff9d769cabc2e6b70a34",
   "verify": "0291a8e280faa818fd61d9661f4c4ad47cc6d868c9679c378ce8439fe8042b2169"
 }
@@ -57,7 +68,7 @@ Identity is a special type of object. It's main purpose is to publish a public k
 
 ## Recognizing object sent to you
 Your node needs a mechanism to understand which transactions are sent to you and from you to others.
-Lookup is done by the recipient's bitcoin address.
+Lookup is done by the recipient's blockchain address.
 ## Encryption
 ## Light client
 ## DHT Validation rules
