@@ -2,7 +2,7 @@ WARNING: this document is not complete yet
 
 This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
 
-## Putting object on bitcoin chain
+## Putting object on bitcoin
 Bitcoin blockchain provides [limited metadata space in OP_RETURN](https://blog.bitcoinfoundation.org/core-development-update-5/).
 An OP_RETURN is used to put the word "Tradle" followed by a hash of the object in the DHT
 ```
@@ -46,7 +46,7 @@ Each object points to a previous object version and the blockchain transaction t
 ```
 
 ## Identity
-Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs.
+Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs. Continuity is achieved by signing objects with Identity's "verify" private key. Prior to the first Identity object, the [Identity model](tradle.base.Identity) needs to be put on chain.
 ```
 /** 
  * Identity objects include the general object metadata, like _network, _height, etc. (not repeated here for succinctness)
