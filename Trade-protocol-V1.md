@@ -48,9 +48,9 @@ Each object points to a previous object version (_p) and the blockchain transact
 _Note that it would be cool to point to the tx itself, but this would create a circular dependency in calculating a tx hash_.
 ```json
 {
-  "_p": "hash"
-  "_p_tx": "tx_hash"
-  "_h": 323018
+  "_p": "hash",
+  "_p_tx": "tx_hash",
+  "_h": "323018"
 }
 ```
 
