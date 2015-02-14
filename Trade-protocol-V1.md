@@ -14,8 +14,8 @@ Tradle tx_type encrypted_hash
 Where tx_type is defined in [TransactionData.types](https://github.com/tradle/bitjoe-js/blob/master/lib/transactionData.js)
 
 ## Object
-```
 Every Object has these properties:
+```
 /** 
  *  All properties starting with "_" are object metadata. See [metadata](...)
  *  Stringified JSON must have properties in alphabetical order (json-stable-stringify)
