@@ -1,5 +1,3 @@
-WARNING: this document is not complete yet
-
 This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
 
 ## Putting object on bitcoin
@@ -87,8 +85,33 @@ Identity is a special type of object. It's main purpose is to create a [continui
 ## Recognizing object sent to you
 Your node needs a mechanism to understand which transactions are sent to you and from you to others.
 Lookup is done by the recipient's blockchain address.
+
+WARNING: this section is not complete yet
+
 ## Encryption
+Objects can be encrypted for privacy. In this case the hash of the object that is put on chain is encrypted too.
+
+1. Create a shared key from senders private key and receiver's public key using EC math. 
+```
+   sender's private key + receiver's public key = receiver's private key + sender's public key
+```
+Receiver constructs the shared key according to the right side of the equation.   
+1. Generate AES 256 bit key. 
+1. Encrypt a signed object with the AES key.
+1. Create a permissions object and sign it. 
+```json
+{
+   "key": "aes key",
+   "hash": "object's hash"
+}
+```   
+1. Encrypt Permission Object with a shared key.
+1. Put Object and a Permission Object into the DHT.
+1. Encrypt Permission Object hash with shared key.
+1. Put it on chain.
+
 ## Light client
+
 ## DHT Validation rules
 1. Objects size is limited to 7k. Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
 1. DHT can 
