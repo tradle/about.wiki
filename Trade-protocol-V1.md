@@ -26,7 +26,15 @@ Every Object has these properties:
   "_network": "TBTC" 
 }
 ```
-
+## Versions
+Each object points to a previous object version and a transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it.
+```json
+{
+  "_prev": "hash"
+  "_prev_tx": "tx_hash"
+  "_height": 323018
+}
+```
 ## Identity
 Identity is a special type of object. It's main purpose is to publish a public key which senders will use to encrypt objects before sending them to you. It also publishes a public key by which others can verify objects modified by you.
 ```
@@ -49,15 +57,6 @@ Identity is a special type of object. It's main purpose is to publish a public k
 ## Recognizing object sent to you
 Your node needs a mechanism to understand which transactions are sent to you and from you to others.
 Lookup is done by the recipient's bitcoin address.
-## Versions
-Each object points to a previous object version and a transaction that created previous version. Each object also specifies the latest observed block height, to aid in finding the tx that created it.
-```json
-{
-  "_prev": "hash"
-  "_prev_tx": "tx_hash"
-  "_height": 323018
-}
-```
 ## Encryption
 ## Light client
 ## DHT Validation rules
