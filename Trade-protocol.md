@@ -91,7 +91,7 @@ Lookup is done by the recipient's blockchain address.
 WARNING: this section is not complete yet
 
 ## Encryption
-Objects can be encrypted for privacy. In this case the hash of the object that is put on chain is encrypted too.
+Objects can be encrypted for privacy. In this case the hash of the object that is put on chain is encrypted too. We also create intermediate Permission Objects that allows to distribute access rights to the same encrypted object to multiple parties.
 
 1. Create a shared key from senders private key and receiver's public key using EC math. 
 ```
