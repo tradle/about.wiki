@@ -1,4 +1,5 @@
 This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
+
 This is a version 0.5.
 
 ## Putting object on bitcoin
