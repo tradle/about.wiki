@@ -133,12 +133,13 @@ Receiver constructs the shared key according to the right side of the equation.
 
 ## Light client
 
-## DHT Validation rules
-1. Objects size is limited to 7k. 
+## Object Validation rules
+Warning - this section is incomplete.
 
+1. Objects size is limited to 7k. 
 Rationale: Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
 
-1. Ideally DHT would validate every put request. Encrypted objects present a problem...
+1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem...
 
 ## Media files
 Media files like images, video, PDFs, etc. can be put in the DHT but they must be associated with some object. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
