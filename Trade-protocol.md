@@ -65,7 +65,7 @@ On Ethereum the validation is done by the Identity contract.
 1. check that the _p hash points to the last version of the object.
 1. check that the _p_tx points to the tx that has an OP_RETURN which has a hash of the last version of the object.
 1. Scan the chain for 10 blocks starting with _h  block height for the tx which has an OP_RETURN with the hash of this object.
-1. check that the object is signed by the owner of this object. If Object is the Identity signature must match the "verify" key on that object.
+1. check that the object is signed by the owner of this object. If object is Identity and it is the first version of this object, the signature must match the "verify" key on that object. Every subsequent version of Identity object must match the "verify" key of the previous version of this Identity object.
 
 ## Identity
 Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs. Continuity is achieved by signing objects with Identity's "verify" private key. Prior to the first Identity object, the [Identity model](tradle.base.Identity) needs to be put on chain.
