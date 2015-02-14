@@ -36,11 +36,13 @@ Every [Object](https://github.com/tradle/about/wiki/Objects-on-chain) has these 
  *  TFTM = Factom testnet
  *  We will need to define a registry of blockchains later.
  *  _v is a [semantic_version](http://semver.org/) of the protocol used to create this object.
+ *  _m is a merkle root of all objects created by this Identity, if not anonymous (described later).
 **/
 {
   "_t": "tradle.food.Jellybean:original_hash:current_hash",
   "_n": "TBTC",
-  "_v": "0.5"
+  "_v": "0.5",
+  "_m": "merkle root"
 }
 ```
 
@@ -87,11 +89,9 @@ Identity is a special type of object. It's main purpose is to create a [continui
  * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
  * address is a bitcoin address, ethereum address, i.e. an address on a network specified above.
  *
- * _m is a merkle root of all objects created by this Identity (see below)
 **/
 {
   "_s": "...signature of this object ...",
-  "_m": "merkle root",
   "_t": "tradle.base.Identity:original_hash:current_hash",
   "name": "Jo Jo",
   "address": "mvKXWXidparr7DQdnX4EkEAy5wN5aH1f9L",
