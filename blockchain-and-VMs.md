@@ -23,6 +23,7 @@ It appears that the number of VMs will grow as the number of nodes connecting to
 
 ##Deterministic execution of contracts
 Bitcoin and Ethereum contracts/scripts must be executed deterministically to achieve consensus. Ethereum EVM and [ZeroVM](http://www.zerovm.org/) are designed for [deterministic execution](https://forum.ethereum.org/discussion/1203/why-not-use-a-general-purpose-vm). 
+Founders of Blockstream Adam Back and Gregory Maxwell talk about using a VM for [deterministic execution of sidechain consensus rules](https://www.youtube.com/watch?v=jE_elgnIw3M#t=1855). 
 
 ##Resource metering
 Cost of executing contracts/scripts by the blockchain nodes must be metered with high granularity and scripts exceeding resource reservation must be terminated. Ethereum EVM achieves both goals, other VMs seem to be behind. This feature also protects the host from malicious contracts/scripts. VMs and containers, like Docker need to acquire precise resource measurements and sandboxing to support cooperative distributed networks monetized via new token/coin based micropayment schemes.
