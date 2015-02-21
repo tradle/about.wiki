@@ -30,7 +30,10 @@ Private chains could also serve as extremely secure backup storage, as backups a
 Private chains can be used as an identity and rights management service, instead of LDAP, Active Directory and similar products. Its secure structure is especially important in this use case. It can also replace key and certificate management servers. This will make credentials and clearances allocation history highly auditable. Note our ongoing work on [Identity on chain](https://github.com/tradle/about/wiki/Identity).
 
 ### Message queues
-Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire.
+Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire. 
+
+## Job Scheduler
+Every complex application finds itself with a need for a job scheduler. Jobs are used to delay the execution of some functions to keep user response time low. Jobs are used to smooth over the peaks of processing load by sequencing the execution and tune it to the number of processors at hand. They are used for a guaranteed execution of some functions. Jobs are used to reduce database contention, by shortening the transactions and delaying non-critical part of the processing to the later time. And lastly they are used for periodic tasks and to track the results of these tasks. The blockchain can create an irrevocable record of scheduled maintenance tasks, which can be an important security measure. 
 
 ### Enterprise Service Bus
 Private chains can also be used where an Enterprise Service Bus (ESB) product would be used today. ESB incorporates the features required to implement a service-oriented architecture (SOA). ESB is used as a mechanism that manages access to applications and services (especially legacy versions) to present a single, simple, and consistent interface to all systems.
