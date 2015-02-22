@@ -6,6 +6,7 @@
   * [VMs & containers](https://github.com/tradle/about/wiki/blockchain-and-VMs)
 * [Objects](https://github.com/tradle/about/wiki/Objects-on-chain)
   * [Identity](https://github.com/tradle/about/wiki/Identity)
+    * [Identity](https://github.com/tradle/about/wiki/Identity-on-Ethereum)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
   * [KYC/AML compliance](https://github.com/tradle/about/wiki/KYC)
   * [Tradle protocol](https://github.com/tradle/about/wiki/Trade-protocol)
