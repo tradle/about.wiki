@@ -5,3 +5,7 @@
 [JP Morgan hacked, 76M residential and 7M small business accounts data stolen](http://dealbook.nytimes.com/2014/10/31/discovery-of-jpmorgan-cyberattack-aided-by-company-that-runs-race-website-for-bank/?_r=3)
 
 [Sony got hacked, 40GB of sensitive data stolen](http://www.wired.com/2014/12/sony-hack-what-we-know/)
+
+[Top 10 bank card breaches](http://www.wired.com/2014/12/top-ten-card-breaches/)
+
+[SSL security is quickly becoming a sham](http://arstechnica.com/security/2015/01/gogo-issues-fake-https-certificate-to-users-visiting-youtube/)
