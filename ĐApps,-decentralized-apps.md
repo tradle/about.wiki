@@ -34,6 +34,20 @@ What challenges does the blockchain present?
 ===================================
 Well, it rips the database from out of the app's belly, and puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions (re-org). So challenges for syncing with the blockchain are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued ...
 
+Security of keeping data on chain
+=================================
+While the blockchain creates first ever logically-centralized organizationally-decentralized database for sharing data, it presents a significant challenge of keeping data seemingly in the open. We will use strong encryption techniques to address this problem. Here are the common concerns about public storage:
+
+- Q. Storing data in the open allows anyone access to encrypted data, so anyone can attempt to decrypt, while only a number of agencies are capable of intercepting encrypted VPN and SSL traffic.
+
+- A. It is a valid concern. There is at least one factor that offset this concern though. Traffic over SSL/VPN is point to point, thus leaking the identity of both the sender and the recipient. Storage does not leak the identity of the recipient and can be enhanced to hide the identity of the sender (Ethereum Whisper has this design goal). Without knowing the identities, a large number of files in storage makes it impossible to decide what to decrypt and thus makes it much stronger than the SSL/VPN encryption. One can argue that the agencies that are able to intercept at will are with high probability the same agencies that have any chance of decrypting data in storage. SSL/VPN have a a large number of vulnerabilities that have been successfully exploited already. We plan to build on a decentralized architecture without trusted third parties, using open source community verified code to avoid problems with SSL/VPN.
+
+- Q. In 10 years data stored even with the strongest encryption available today will be easy to decrypt. 
+
+- A. We will have to increase the encryption strength periodically, much like the difficulty is increasing in bitcoin's blockchain, so that what may be cracked in 10 years will be a small subset of the data. Consider that this concern is true for all the traffic that is captured by the agencies today. Consider also that the alternative of [keeping data with the trusted third party is quickly evaporating](https://github.com/tradle/about/wiki/Breaches-of-centralized-stores). 
+So either way you need some mechanism other than SSL. Consider that currently people don’t send things encrypted (EDI is mostly unencrypted). Sending data directly requires both parties to solve the storage problem, and many turn to the cloud, which is the place where all the hacking efforts can be concentrated.
+
+
 Research topics
 ===============
 Blockchains validate transactions by executing scripts those transactions carry or scripts uploaded upfront (i.e. Ethereum). Invalid transactions do not get into the chain. Unfortunately if transaction needs to be private and the data on it is encrypted, the script can not be written to validate it and transaction will be recorded in the block, while validation will have to be done on the edge of the network. This creates a possibility of a network split (fork). It also makes creating SPV clients almost impossible, and thus one needs to run and maintain a full node for clients offload their validation to. This makes server-less apps impossible. If we could create a generic method of confirming validation of transactions, this problem might be solved. That means if I sent you an order and you accepted it, after running validation on it, you could theoretically create the next transaction to 'mark' the validation of a prior transaction.
