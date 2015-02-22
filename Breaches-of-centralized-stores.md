@@ -8,4 +8,4 @@
 
 [Top 10 bank card breaches](http://www.wired.com/2014/12/top-ten-card-breaches/)
 
-[SSL security is quickly becoming a sham](http://arstechnica.com/security/2015/01/gogo-issues-fake-https-certificate-to-users-visiting-youtube/)
+[SSL security is quickly becoming a sham](http://arstechnica.com/security/2015/01/gogo-issues-fake-https-certificate-to-users-visiting-youtube/). Number of SSL breaches [keeps growing](http://arstechnica.com/security/2015/02/ssl-busting-code-that-threatened-lenovo-users-found-in-a-dozen-more-apps/). 
