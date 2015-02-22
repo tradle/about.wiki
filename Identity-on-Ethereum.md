@@ -10,6 +10,7 @@
 # 4. Identity attributes - public attribuets you might see on a social profile.
 #    - Each identity has a key->value store of arbitrary size
 # 5. Bond - preventing identity spam
+# 6. Validate transactions sent to other contracts against an identity in this one
 
 # NON-GOALS
 #
