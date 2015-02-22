@@ -5,7 +5,6 @@
 1. Contract is code that can also store key-value pairs. This makes it very simple to manage identities.
 
 ##GOALS
-#
 1. Support multiple identities per party.
   - Achieved by having separate Ethereum accounts (addresses)
 1. The ability to change keys, while preserving the identity
@@ -22,6 +21,8 @@
 
 ## NON-GOALS
 1. Unique names/aliases
+
+## Ethereum Contract (sketch)
 
 ```python
 data idents[][] # identity registry, key->value store per identity
