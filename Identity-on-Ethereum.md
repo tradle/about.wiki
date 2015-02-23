@@ -20,7 +20,7 @@
 1. Bonding - preventing identity spam
 
 ## NON-GOALS
-1. Unique names/aliases
+1. Unique names/aliases. We do not want to create another name squatting place.
 
 ## Account migration
 Identity on Ethereum will be owned by an account. Migrating Identity to another set of keys means changing the account which owns this Identity. There are 4 cases when you need to migrate to another account. In all cases a simple custodianship procedure will work. The procedure described below is based on a similar idea of a multi-sig transaction in bitcoin: if 2 out 3 custodian accounts confirmed the migration from A to B (by sending a transaction setting new owner to B), it is done. If only one did it, Identity is in a temporary lock mode. Lock means this Identity can not issue transactions to any contracts which support this algorithm. 
