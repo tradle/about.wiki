@@ -22,6 +22,19 @@
 ## NON-GOALS
 1. Unique names/aliases
 
+## Account migration
+Identity on Ethereum will be owned by an account. Migrating Identity to another set of keys means changing the account which owns this Identity. There are 4 cases when you need to migrate to another account. In all cases a simple custodianship procedure will work. The procedure described below is based on a similar idea of a multi-sig transaction in bitcoin: if 2 out 3 custodian accounts confirmed the migration from A to B (by sending a transaction setting new owner to B), it is done. If only one did it, Identity is in a temporary lock mode. Lock means this Identity can not issue transactions to any contracts which support this algorithm. 
+
+This scheme can be easily modified to support complex factors like custodian's level of importance, time of day, quantity of transactions, amount of money, etc. 
+
+1. Key expiration. It is a good security policy to change your keys on a regular basis, and as account is tied to the keys in Ethereum, to change the keys - you need to migrate your Identity to another account.
+1. Key loss. When you lose the keys to your account, you need an Identity recovery mechanism.
+1. Key theft. When someone stole your account private keys, they should not be able to easily usurp your Identity.
+1. Key revocation. In an organizational setting, a person can resign or get fired, so the boss needs a way to lock the Identity.
+
+## Validating your transactions 
+Suppose you send an order to a merchant, and you specify your Identity. Ethereum contract A can pass a sender to contract I to check that this sender owns the Identity, and the Identity is not locked.
+
 ## Ethereum Contract (sketch)
 ```python
 data idents[][] # identity registry, key->value store per identity
