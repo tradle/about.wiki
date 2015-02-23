@@ -1,8 +1,8 @@
 ## Ethereum concepts
 1. Ethereum has a notion of an account, unlike the bitcoin. Account has the associated private/public keys.
 1. Ethereum  has a notion of a contract, which is a code executed by Ethereum nodes.
-1. Unlike a bitcoin transaction that goes from many inputs to many outputs, Ethereum tx goes from one account to another, or from one account to a contract. 
-1. Contract is code that can also store key-value pairs. This makes it very simple to manage identities.
+1. Unlike a bitcoin transaction that goes from many inputs to many outputs, Ethereum transaction goes from one account to another, or from one account to a contract. 
+1. Contract is code that can also store key-value pairs. This makes it possible to manage identities. This contract store is expensive, and with high probability we will move the part that do not require strong consensus, to the separate store (DHT).
 
 ##GOALS
 1. Support multiple identities per party.
