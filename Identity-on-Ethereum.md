@@ -18,6 +18,7 @@
 
 ## Extra goals - needs more thought
 1. Bonding - preventing identity spam
+1. Merkle tree of all changes (used by [SIN](https://en.bitcoin.it/wiki/Identity_protocol_v1))
 
 ## NON-GOALS
 1. Unique names/aliases. We do not want to create another name squatting place.
