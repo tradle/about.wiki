@@ -39,37 +39,71 @@ Suppose you send an order to a merchant, and you specify your Identity. Ethereum
 
 ## Ethereum Contract (sketch)
 ```python
-data idents[][] # identity registry, key->value store per identity
+STABLE_ID_IDX = 0
+ACCOUNT_IDX = 1
+LAST_RESERVED_IDX = 1      # last reserved index in every identity's key->value store
+JOHNNY_DRAMA = 0
+data accountToIdent[][]    # identity registry keyed on account (key->value store per identity)
+data idToIdent[][]         # identity registry keyed on stable id
 
 def init():
-  # nothing special about the first dude
+  # nothing special about the first dude, except them being awesome
 
-def create_id():
+def create_id(custodian1, custodian2):
   # creates an identity for the sender, if it doesn't exist already
   # TODO: charge extra for creation (GOALS#Bond)
-  if not self.idents[msg.sender]:
+  if not self.accountToIdent[msg.sender]:
     # attribute store for this identity
+    stableId = sha256(msg.sender)
+
+    # for fun
+    if not JOHNNY_DRAMA:
+      JOHNNY_DRAMA = stableId
+    # no more fun, promise
+
     data atts[]
-    self.idents[msg.sender] = atts
+    atts[STABLE_ID_IDX] = stableId
+    atts[ACCOUNT_IDX] = msg.sender
+    self.accountToIdent[msg.sender] = atts
+    self.idToIdent[stableId] = atts
+
+def get_current_owner(stableId): # returns the current owner of stableId
+  atts = self.idToIdent[stableId]
+  if atts:
+    return(atts[ACCOUNT_IDX])
+
+def get_stable_id(account):
+  # returns the stable id of account, useful for validation of messages by other contracts
+  atts = self.accountToIdent[account]
+  if atts:
+    return(atts[STABLE_ID_IDX])
 
 def delete_id():
   # delete the identity of the sender, if it exists
-  if self.idents[msg.sender]:
-    self.idents[msg.sender] = 0 # not sure how to delete entry
+  # maybe just: self.update_id(0)
+  atts = self.accountToIdent[msg.sender]
+  if atts:
+    self.idToIdent[atts[STABLE_ID_IDX]] = 0
+    self.accountToIdent[msg.sender] = 0 # not sure how to delete entry
 
 def update_id(new_ident):
   # transfer ownership of the sender's identity to the specified address [new_ident]
-  if self.idents[msg.sender]:
-    self.idents[new_ident] = self.idents[msg.sender]
-    self.idents[msg.sender] = 0 # can you just call delete_id() here or self.delete_id()?
+  atts = self.accountToIdent[msg.sender]
+  if atts:
+    self.idToIdent[atts[STABLE_ID_IDX]] = atts
+    self.accountToIdent[msg.sender] = 0 # not sure how to delete entry
+    self.accountToIdent[new_ident] = atts
 
 def set_attr(key, value):
   # update an attribute in the sender's store
-  if self.idents[msg.sender]:
-    self.idents[msg.sender][key] = value
+  if key > LAST_RESERVED_IDX:
+    atts = self.accountToIdent[msg.sender]
+    if atts:
+      atts[key] = value
 
 def get_attr(key):
   # check an attribute's value in the sender's store
-  if self.idents[msg.sender]:
-    return(self.idents[msg.sender][key])
+  atts = self.accountToIdent[msg.sender]
+  if atts:
+    return(atts[key])
 ```
