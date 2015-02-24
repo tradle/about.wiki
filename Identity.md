@@ -100,3 +100,4 @@ Other work on identity
 1. [ID3 and Open Mustard Seed](https://www.cryptocoinsnews.com/top-bitcoin-companies-propose-windhover-principles-new-digital-framework-digital-identity-trust-open-data/)
 1. https://keybase.io
 1. https://onename.io
+1. [Identity per Web Payments group](https://web-payments.org/specs/source/identity-credentials/)
