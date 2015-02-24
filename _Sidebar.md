@@ -9,7 +9,7 @@
     * [Identity on Ethereum](https://github.com/tradle/about/wiki/Identity-on-Ethereum)
   * [Signing](https://github.com/tradle/about/wiki/Signing)
   * [KYC/AML compliance](https://github.com/tradle/about/wiki/KYC)
-  * [Tradle protocol](https://github.com/tradle/about/wiki/Trade-protocol)
+  * [Tradle protocol](https://github.com/tradle/about/wiki/Tradle-protocol)
 * [Architecture](https://github.com/tradle/about/wiki/Architecture)
   * [Software stack](https://github.com/tradle/about/wiki/Software-stack)
   * [DHT hardening](https://github.com/tradle/about/wiki/DHT-hardening)
