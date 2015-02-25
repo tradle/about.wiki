@@ -102,3 +102,4 @@ Other work on identity
 1. https://onename.io
 1. [Identity per Web Payments group](https://web-payments.org/specs/source/identity-credentials/)
 1. [Ethereum Identity exploration](https://forum.ethereum.org/discussion/1820/identity-and-common-identity-interfaces)
+1. [OASIS's XDI aims for a distributed social web](http://en.wikipedia.org/wiki/XDI)
