@@ -13,9 +13,9 @@ We can now attempt to create the Identity implementation on Ethereum. We are gra
 1. Support multiple identities per party.
   - Achieved by having separate Ethereum accounts (addresses)
 1. The ability to change keys, while preserving the identity
-  - Achieved by changing Ethereum accounts and transfering ownership to the new account
+  - Achieved by changing Ethereum accounts and transferring ownership to the new account
 1. Identity theft/loss mitigation
-  - Multiple custodianship of identity can be easily added (e.g. with incremental multisig)
+  - Multiple custodianship of identity can be easily added (e.g. with incremental multi-sig)
 1. Identity attributes - public attributes you might see on a social profile.
   - Each identity has a key->value store of arbitrary size
 1. Validate transactions sent to other contracts with the identity contract. 
