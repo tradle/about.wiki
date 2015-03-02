@@ -1,11 +1,11 @@
 Introduction
 ============
-Blockchain is a new data structure that Enterprise will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
+Blockchain is a new data structure that Enterprises will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
 
-I recently [gave a talk](https://twitter.com/cryptoecon/status/560623353157804034) on how blockchain can disrupt Enterprise IT at [Cryptoeconomicon](Cryptoeconomicon.com) in Mountain View. See [the presenation slides](https://docs.google.com/a/tradle.io/presentation/d/13yjCBsrBIwkRHiPCVbAzrpMkRbtxYJkrvJUImHFmRd0).
+I recently [gave a talk](https://twitter.com/cryptoecon/status/560623353157804034) on how blockchain can disrupt Enterprise IT at [Cryptoeconomicon](Cryptoeconomicon.com) in Mountain View. See [the presentation slides](https://docs.google.com/a/tradle.io/presentation/d/13yjCBsrBIwkRHiPCVbAzrpMkRbtxYJkrvJUImHFmRd0).
 
 ## Public and Private blockchains 
-Enterprises will not be comfortable with putting all data on a public chain. And frankly, today it will not scale. Aside from scalability, it became clear in our current pilots that a hybrid model makes most sense: internal workflow goes to a private chain and is interlinked cryptographically with an external workflow on a public chain. A demo is upcoming that will demonstrate this concept.
+Enterprises will not be comfortable with putting all data on a public chain. And frankly, today it will not scale. Aside from scalability, it became clear in our current customer engagement that a hybrid model makes most sense: internal workflow goes to a private chain and is interlinked cryptographically with an external workflow on a public chain. A demo is upcoming that will demonstrate this concept.
 
 ### Scalability 
 Private chains can take that load and can be connected to the main chain, achieving a form of public/private network divide that routers created for us in the early stages of the Internet. Private blockchains can be tuned to be less PoW intensive and to cut blocks faster. Besides, variations of PoS or a hybrid PoW + PoS scheme are emerging which could use the fact that inside the Enterprise all network nodes can have identities, unlike on the anonymous nodes on the bitcoin blockchain.
