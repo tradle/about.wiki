@@ -86,8 +86,8 @@ New organizational structures will emerge that will make inside/outside divide m
 ### Applications
 Finally, blockchain can be used not only for IT infrastructure, but to build apps. It lends itself really well into commerce apps providing secure, reliable workflow channel and rule-based settlement. Chain can also be used as a sharing medium for communications, knowledge exchange, process coordination, etc.
 
-### In vogue
-I would not be surprised if herd mentality ends up being the main unspoken motivation to get rolling with a chain-based project, after all we are all excited about bitcoin and sometimes irrationally so. We had previously massive deployments of products based on this argument. Note our XML past, our Application Servers past, etc.
+### Hype
+As with the Web in 1995 and a cloud later on, the boards will start asking a question - what is our blockchain strategy? It is very likely that the unspoken motivation to get rolling with a chain-based project will be its hype, after all we are all excited about bitcoin and sometimes irrationally so, not having the facts on our hands but expecting great things to come. And they will.
 
 ## Tying public and private chains
 See a new and evolving thought piece on the [use of chains in B2B](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
