@@ -17,7 +17,7 @@
 * [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 
 ###Software components
-* [Setup(]https://github.com/tradle/bootstrap-example/blob/master/README.md)
+* [Setup](https://github.com/tradle/bootstrap-example/blob/master/README.md)
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
   * [Bitjoe HTTP front end](https://github.com/tradle/bitjoe-server-js)
   * [Bitjoe in Java](https://github.com/tradle/bitjoe)
