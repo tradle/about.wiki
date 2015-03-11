@@ -1,4 +1,4 @@
-### Design, thought pieces
+### Design
 * [Introduction](https://github.com/tradle/about/wiki/Home)
 * [Decentralized Apps](https://github.com/tradle/about/wiki/%C4%90Apps,-decentralized-apps)
   * [B2B as un-marketplace](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
@@ -17,6 +17,7 @@
 * [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 
 ###Software components
+* [Setup(]https://github.com/tradle/bootstrap-example/blob/master/README.md)
 * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
   * [Bitjoe HTTP front end](https://github.com/tradle/bitjoe-server-js)
   * [Bitjoe in Java](https://github.com/tradle/bitjoe)
