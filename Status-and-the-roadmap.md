@@ -1,10 +1,9 @@
 ##Status
 Below are the tasks that need to be completed for the version 1.0
 1. setup the bitkeeper on tradle.io
-  1. save everything to S3 (AWS account will be managed by Tradle).
-1. run blockchain+tradle explorer on tradle.io
+    1. save everything to S3 (AWS account will be managed by Tradle).
 1. demo app dev tools (modeling, ui generation)
-  - we will not release these tools to developers in 1.0, but will in 1.1
+    1. we will not release these tools to developers in 1.0, but will in 1.1
 1. make current apps recorded on video, available for testing, with instructions on how to install Chrome apps: 
     - KYC
     - inventory replenishment 
@@ -22,3 +21,4 @@ Below are the tasks that need to be completed for the version 1.0
     1. modeling as java classes
     1. modeling as javascript classes
     1. UI for model creation
+1. create blockchain+tradle explorer on tradle.io
