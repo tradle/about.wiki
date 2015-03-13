@@ -17,6 +17,7 @@
 * [Future, business on-chain](https://github.com/tradle/about/wiki/Future,-operating-business-on-chain)
 
 ###Software
+* [Status and the roadmap](https://github.com/tradle/about/wiki/Status-and-the-roadmap)
 * [Setup](https://github.com/tradle/bootstrap-example/blob/master/README.md)
 * Components
   * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
