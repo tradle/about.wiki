@@ -4,7 +4,7 @@ Below are the tasks that need to be completed for the version 1.0
 1. setup the bitkeeper on tradle.io
     1. save everything to S3 (AWS account will be managed by Tradle). Next version will allow setting up your own AWS S3 account, and later versions will support more clouds.
 1. demo app dev tools (modeling, ui generation)
-    1. we will not release these tools to developers in version 1.0, only the demos. But will release them in 1.1
+    1. we will not release these tools to developers in version 1.0, only the demos. But will release them in the next version.
 1. make current apps recorded on video, available for testing, with instructions on how to install Chrome apps: 
     - KYC
     - inventory replenishment 
