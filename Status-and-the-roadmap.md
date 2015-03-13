@@ -5,7 +5,7 @@ Below are the tasks that need to be completed for the version 1.0
 1. run blockchain+tradle explorer on tradle.io
 1. demo app dev tools (modeling, ui generation)
   - we will not release these tools to developers in 1.0, but will in 1.1
-1. make current apps recorded on video, available for testing: 
+1. make current apps recorded on video, available for testing, with instructions on how to install Chrome apps: 
     - KYC
     - inventory replenishment 
     - service management
@@ -16,6 +16,9 @@ Below are the tasks that need to be completed for the version 1.0
   1. handle blockchain reorg. Transactions on blockchain are sometimes rolled back. 
 1. architecture: create a wallet with user-account management. Today we are using Tradle server for account management, which requires login/registration. This will require to harmonize the wallets we already have. We have two wallets now - for creating blockchain transactions, which does not have a UI, and a UI for sandboxing keys used in user initiated attestations
 1. files/attachments on chain. headers with mime types and lengths for sections of object
-1. productize Chrome app.
 1. provide a native app, based on React Native. 
 1. Allow bitkeeper to save everything to S3 (AWS account will be managed by the user).
+1. provide app dev tools:
+    1. modeling as java classes
+    1. modeling as javascript classes
+    1. UI for model creation
