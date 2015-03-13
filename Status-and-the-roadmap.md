@@ -16,7 +16,7 @@ Below are the tasks that need to be completed for the version 1.0
   1. handle blockchain reorg. Transactions on blockchain are sometimes rolled back. 
 1. architecture: create a wallet with user-account management. Today we are using Tradle server for account management, which requires login/registration. This will require to harmonize the wallets we already have. We have two wallets now - for creating blockchain transactions, which does not have a UI, and a UI for sandboxing keys used in user initiated attestations
 1. files/attachments on chain. headers with mime types and lengths for sections of object
-1. provide a native app, based on React Native. 
+1. provide a native mobile app framework, likely will be based on [React Native](https://code.facebook.com/videos/786462671439502/react-js-conf-2015-keynote-introducing-react-native-/).
 1. Allow bitkeeper to save everything to S3 (AWS account will be managed by the user).
 1. provide app dev tools:
     1. modeling as java classes
