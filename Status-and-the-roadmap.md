@@ -6,9 +6,9 @@ Below are the tasks that need to be completed for the version 1.0
 1. demo app dev tools (modeling, ui generation)
   - we will not release these tools to developers in 1.0, but will in 1.1
 1. make current apps recorded on video, available for testing: 
-  - KYC
-  - inventory replenishment 
-  - service management
+    - KYC
+    - inventory replenishment 
+    - service management
 
 ##Roadmap
 1. developer convenience: put all resources in an app on chain - currently it's only classes that implement OnChain interface
