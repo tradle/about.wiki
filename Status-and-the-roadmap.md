@@ -1,5 +1,6 @@
 ##Status
 Below are the tasks that need to be completed for the version 1.0
+
 1. setup the bitkeeper on tradle.io
     1. save everything to S3 (AWS account will be managed by Tradle).
 1. demo app dev tools (modeling, ui generation)
