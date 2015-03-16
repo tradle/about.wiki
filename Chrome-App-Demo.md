@@ -1,10 +1,10 @@
-download Tradle's signing app (Signy)[https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx]
+download Tradle's signing app [Signy](https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx)
 
 download two Tradle on-chain app builds with auto-logged in users:
-  (Tradle Jane - representative of * Bank)[https://raw.githubusercontent.com/tradle/chromeapp/master/build/jane.crx]
-  (Tradle Kate)[https://raw.githubusercontent.com/tradle/chromeapp/master/build/kate.crx]
+  [Tradle Jane - representative of * Bank](https://raw.githubusercontent.com/tradle/chromeapp/master/build/jane.crx)
+  [Tradle Kate](https://raw.githubusercontent.com/tradle/chromeapp/master/build/kate.crx)
 
-open URL (chrome://extensions)[chrome://extensions] in Google Chrome
+open URL [chrome://extensions](chrome://extensions) in Google Chrome
 
 drag & drop the 3 downloaded apps one by one onto the page to install
 
