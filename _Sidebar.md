@@ -19,6 +19,7 @@
 ###Software
 * [Status and the roadmap](https://github.com/tradle/about/wiki/Status-and-the-roadmap)
 * [Setup](https://github.com/tradle/bootstrap-example/blob/master/README.md)
+* [Demo app instructions](Chrome-App-Demo.md)
 * Components
   * [Bitjoe](https://github.com/tradle/about/wiki/Bitjoe-intro)
     * [Bitjoe HTTP front end](https://github.com/tradle/bitjoe-server-js)
