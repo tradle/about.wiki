@@ -1,4 +1,5 @@
-download Tradle's signing app [Signy](https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx)
+download Tradle's signing app  
+[Signy](https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx)
 
 download two Tradle on-chain app builds with auto-logged in users:
 
