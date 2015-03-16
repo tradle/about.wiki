@@ -11,24 +11,23 @@ drag & drop the 3 downloaded apps one by one onto the page to install
 
 Setup Signy:
 
-    1. Launch Signy
-    1. Click **Accounts**
-    1. Type "Jane" in the text field, click **+** to add an account with alias "Jane"
-    1. Click **Generate new mnemonic**
-    1. Store the generated mnemonic in a safe place
-    1. Click **Save**
-    1. Close Signy
+1. Launch Signy
+1. Click **Accounts**
+1. Type "Jane" in the text field, click **+** to add an account with alias "Jane"
+1. Click **Generate new mnemonic**
+1. Store the generated mnemonic in a safe place
+1. Click **Save**
+1. Close Signy
 
 Perform an attestation on chain
 
-    1. Launch Tradle Jane and Tradle Kate
-    1. ...create a document as kate
-    1. In Tradle Jane:
-        1. Open the menu and click Profile
-        1. Click Received ...
-        1. Choose a document to verify
-        1. Click **Verify**. At this point, Signy should open and ask you to sign the document as Jane
-        1. Paste or type in Jane's mnemonic and click **Sign**
-        1. Click **Send**
-        1. Tradle Jane should see a dialog congratulating her on a successful signing
-        
+1. Launch Tradle Jane and Tradle Kate
+1. ...create a document as kate
+1. In Tradle Jane:
+  1. Open the menu and click Profile
+  1. Click Received ...
+  1. Choose a document to verify
+  1. Click **Verify**. At this point, Signy should open and ask you to sign the document as Jane
+  1. Paste or type in Jane's mnemonic and click **Sign**
+  1. Click **Send**
+  1. Tradle Jane should see a dialog congratulating her on a successful signing
