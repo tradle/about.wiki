@@ -24,7 +24,10 @@ Setup Signy:
 Perform an attestation on chain
 
 1. Launch Tradle Jane and Tradle Kate
-1. ...create a document as kate
+1. Create a document as Kate
+  1. Click on Profile in menu
+  1. Click on My Documents
+  1. Choose file 
 1. In Tradle Jane:
   1. Open the menu and click Profile
   1. Click Received ...
