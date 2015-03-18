@@ -5,3 +5,7 @@ We will use the hash of the object as its identifier. One problem though, as the
 ## Links
 
 Objects live on-chain and thus an Object Identifier must contain the chain, like bitcoin: or ethereum: and the ID of the Object on this chain. Should Object ID be specific to a chain, or should it be portable across the chains? It would be a great if it was. For example, we could then save the same object on several chains for safety. The full id of the object will look like this: bitcoin:hash0:hash25. A hash of its version 0, and a hash of the current version. A permanent, immutable id and a changing id.
+
+## Slinky
+We are considering to define a special type of link: slinky. A [slinky](Slinky) is a special kind of a link that is an observation made on some objects. These links can take a form of a review, an attestation of a validity of someone's Identity, an attestation of vendor's products or the machinery capable of making these products. Slinkies can also connect two objects, like a product and an accessory. Why is this needed? In centralized market an owner of that market, like Amazon, provides such services, in a decentralized market, or an [un-market](B2B-as-unmarketplace), it is up to its users to become service providers. This is just an idea, please let us know if you like it by posting a comment on this issue.
+
