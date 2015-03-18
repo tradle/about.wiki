@@ -13,6 +13,8 @@ drag & drop the 3 downloaded apps one by one onto the page to install
 
 Setup Signy:
 
+![Setup Signy](https://raw.githubusercontent.com/wiki/tradle/about/Signy.gif)
+
 1. Launch Signy
 1. Click **Accounts**
 1. Type "Jane" in the text field, click **+** to add an account with alias "Jane"
