@@ -6,6 +6,7 @@
   * [VMs & containers](blockchain-and-VMs)
   * [KYC/AML compliance](KYC)
 * [Objects](Objects-on-chain)
+  * [URL - Object ID](Object-Identifier)
   * [Identity](Identity)
     * [Identity on Ethereum](Identity-on-Ethereum)
   * [Signing](Signing)
