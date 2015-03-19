@@ -30,7 +30,7 @@ Perform an attestation on chain
   1. To add documents 
      1. Click on Profile in menu
      1. Click on My Documents on profile page
-     1. Choose file
+     1. Click on choose file (above the submit button)
   2. To send a verification request
      1. Click on Profile in menu
      1. Click on My Documents on profile page
