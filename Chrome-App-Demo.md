@@ -36,7 +36,8 @@ Perform an attestation on chain
      1. Click on My Documents on profile page
      1. Click on radio button 
      1. Click Submit button
-     1. Choose as a verifying organization with the icon like ![image with the bank in magenta circle](http://tradle.io/wf/dev/kyc/FinancialOrganization/538DD850505610CCD5C939E66FF694A8/thumbnail/safeBank1.jpg_80-80_thumbnail.jpg)
+     1. Choose as a verifying organization with the icon like 
+![image with the bank in magenta circle](http://tradle.io/wf/dev/kyc/FinancialOrganization/538DD850505610CCD5C939E66FF694A8/thumbnail/safeBank1.jpg_80-80_thumbnail.jpg)
      1. And Submit in the popup to complete the action.
 1. In Tradle Jane:
   1. Open the menu and click Profile
