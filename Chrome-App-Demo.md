@@ -36,8 +36,8 @@ Perform an attestation on chain
      1. Click on My Documents on profile page
      1. Click on radio button 
      1. Click Submit button
-     1. Choose as a verifying organization with the magenta circle in the icon
-     1. And Submit in the popup to complete the action.
+     1. Choose 'Safe money' as a verifying organization 
+     1. And Submit in the popup to complete the action
 1. In Tradle Jane:
   1. Open the menu and click Profile
   1. Click Received ...
