@@ -2,7 +2,7 @@ Trusted computing means that we can obtain a proof that hackers did not compromi
 
 But implications of trusted computing are much bigger, extending to fair governance (public and corporate), countering massive surveillance, censorship by rogue regimes, etc. The application we are exploring here is the Tradenet - a commercial environment that allows any person or a group to engage in a safe and self-regulated commerce globally without unnecessarily trusting third parties, such as marketplaces. We often call this environment an un-market, or decentralized marketplace.
 
-## A breakthrough
+## The breakthrough
 Zero Knowledge Succinct Non-interactive ARgument of Knowledge (zk-SNARK) is considered the biggest breakthrough in crypto today, as it provides a software solution to trusted computing, or computational integrity. Prior hardware based solutions, like secure elements, trusted zones, etc. were limited and expensive. SNARKs goes further as it provides the proof that certain program was faithfully executed, even on an untrusted computer. This means the proof can be generated in the cloud or on a blockchain and verified on personal computers and even on low powered mobiles.
 
 Although SNARKs are not yet fast enough for generic programs, they are becoming practical for small, manually optimized programs.
@@ -16,9 +16,16 @@ Zerocash is the most mature practical implementation of zk-SNARKS today. It prov
 - it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
 
 # Transactional stats, oversight, compliance
-public oversight proof of transfer to non profit, solvency proof, 10k proofs, 
-   acess  to functions but not the data - i have 30x income to pay for appartment rent
-irs on  a blochain
+The most exciting aspects of SNARKS is its ability to provide yes/no answers to questions without revealing the underlying sensitive data. 
+
+- securities compliance, e.g. typical public company reporting, like SEC 10K forms providing investors with summaries of company's sales and operations. 
+- AML compliance, e.g. there were no transactions over $10K during any 10 day period
+- FATCA compliance, e.g. there was a maximum of $20K in funds in US person's foreign account
+- IRS compliance, like a proof of tax-deductible transfer to a non-profit, without revealing the non-profit
+- public oversight, e.g. bank or exchange solvency proof
+- creditability, e.g. I can pay this apartment's rent as it is less than 30th of my income. Similar with loan applications.
+
+Eventually, when SNARKS matures though the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
 
 ## Resources
 
