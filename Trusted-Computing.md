@@ -9,11 +9,18 @@ Although SNARKs are not yet fast enough for generic programs, they are becoming 
 
 Zerocash is the most mature practical implementation of zk-SNARKS today. It provides a public ledger with the same guarantees as bitcoin without revealing transaction's sender, receiver and the amount of funds. 
 
-- It seems to be possible to extend Zerochash to any transactions, like orders, invoices, shipments, verifications. 
-- Zerocash approach can also be used for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new entry has a corresponding one and only one transaction on the blockchain without revealing which one.
-- it may be possible to implement Zerocash on bitcoin blockchain + DHT.
+## Further research 
+
+- extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
+- use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one.
+- it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
 
 # Transactional stats, oversight, compliance
 public oversight proof of transfer to non profit, solvency proof, 10k proofs, 
    acess  to functions but not the data - i have 30x income to pay for appartment rent
 irs on  a blochain
+
+## Resources
+
+- MIT Bitcoin Expo [talk by SNARKS developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s)
+- [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/)
