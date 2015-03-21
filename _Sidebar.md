@@ -2,6 +2,7 @@
 * [Introduction](Home)
 * [Decentralized Apps](%C4%90Apps,-decentralized-apps)
   * [B2B as un-marketplace](B2B-as-unmarketplace)
+  * [Trusted Computing](Trusted-Computing)
 * [Enterprise](Enterprise)
   * [VMs & containers](blockchain-and-VMs)
   * [KYC/AML compliance](KYC)
