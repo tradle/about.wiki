@@ -21,11 +21,11 @@ Zerocash is the most mature practical implementation of zk-SNARKS today. It prov
 # Transactional stats, oversight, compliance
 The most exciting aspects of SNARKS is its ability to provide yes/no answers to questions without revealing the underlying sensitive data. 
 
-- securities compliance, e.g. typical public company reporting, like SEC 10K forms providing investors with summaries of company's sales and operations. 
-- AML compliance, e.g. there were no transactions over $10K during any 10 day period
-- FATCA compliance, e.g. there was a maximum of $20K in funds in US person's foreign account
-- IRS compliance, like a proof of tax-deductible transfer to a non-profit, without revealing the non-profit
-- public oversight, e.g. bank or exchange solvency proof
+- securities compliance, e.g. typical public company reporting, like SEC 10K forms providing investors with summaries of company's sales and operations. This voluntary reporting will be especially important for the new assets issued on the blockchain.
+- AML compliance, e.g. there were no transactions over $10K during any 10 day period.
+- FATCA compliance, e.g. there was a maximum of $20K in funds in US person's foreign account.
+- IRS compliance, like a proof of tax-deductible transfer to a non-profit, without revealing the exact non-profit.
+- public oversight, e.g. bank or exchange solvency proof.
 - creditability, e.g. I can pay this apartment's rent as it is less than 30th of my income. Similar with loan applications.
 
 Eventually, when SNARKS matures though the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
