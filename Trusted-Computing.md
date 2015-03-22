@@ -20,7 +20,7 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 - FATCA compliance, e.g. there was a maximum of $20K in funds in US person's foreign account.
 - IRS compliance, like a proof of tax-deductible transfer to a non-profit, without revealing the exact non-profit.
 - public oversight, e.g. bank or exchange solvency proof.
-- creditability, e.g. I can pay this apartment's rent as it is less than 3th of my income. Similar with loan applications.
+- creditability, e.g. I can pay this apartment's rent as it is less than 3rd of my income. Similar with loan applications.
 
 Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
 
