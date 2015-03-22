@@ -40,8 +40,9 @@ We need a verification market where independent actors, individuals and companie
 - extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
 - use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one. The privacy here is important to protect not only encrypted data but also the location of the data. If attacker knew the blockchain transaction, he would be able to target specific data for brute force decryption. In this scenario attacker does not know who the data belongs to and this makes such an attack computationally impossible.
 - it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
+
 ## Resources
 
-- [Scipr](http://www.scipr-lab.org/) - international Lab that develops SNARKS and its applications, like [Zerocash](http://zerocash-project.org/).
-- MIT Bitcoin Expo [talk by Zerocash and current libsnarks developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s)
-- [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/)
+- [Scipr](http://www.scipr-lab.org/) - international lab behind SNARKS and its applications, like [Zerocash](http://zerocash-project.org/).
+- MIT Bitcoin Expo [talk by Zerocash and current libsnarks developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s).
+- [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/).
