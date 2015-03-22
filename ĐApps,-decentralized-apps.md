@@ -32,7 +32,7 @@ _Answers assume a blockchain extended by Tradle_
 
 What challenges does the blockchain present?
 ===================================
-Well, it rips the database from out of the app's belly, and puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions (re-org). So challenges for syncing with the blockchain are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued ...
+Well, it rips the database from out of the app's belly, and using the principles of [trusted computing](Trusted-Computing), puts it into the open. This database is very slow (7 TPS) and sometimes reverses the last several blocks to a different sequence of transactions (re-org). So challenges for syncing with the blockchain are numerous. I am working on this chapter to identify them and offer the solutions we have developed and others we are working on. To Be Continued ...
 
 Security of keeping data on chain
 =================================
