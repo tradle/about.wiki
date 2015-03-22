@@ -33,7 +33,7 @@ Eventually, when SNARKs mature the proofs can get more sophisticated and we will
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
 
-We need a verification market where independent actors, individuals and companies can express endorsements and [attestations](KYC). We need this market to be open yet private, and we need all the data to be under the control of its sovereigns. The blockchain, a shared transaction layer, with irrefutable history and universal access is what we are creating this verification market on.
+We need a verification market where independent actors, individuals and companies can express endorsements and [attestations](KYC). We need this market to be open yet privacy conscious, and we need all the data to be under the control of its sovereigns. The blockchain, a shared transaction layer, with irrefutable history and universal access is what we are creating this verification market on.
 
 ## Further research 
 
