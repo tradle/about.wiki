@@ -1,4 +1,4 @@
-Trusted computing is not a new idea but it now a hot topic because of Bitcoin. We now know that we can trust bitcoin's blockchain more than we can trust banks and governments. We trust bitcoin's machines to do money storage, transfer and verification procedures because there are thousands of those machines and they all do exactly the same verifications and then vote out the rogue players. But this is not the only possible model of trusted computations and other models, like SNARKs are emerging. 
+Trusted computing is not a new idea but it is now a hot topic because of Bitcoin. We now know that we can trust bitcoin's blockchain more than we can trust banks and governments. We trust bitcoin's machines to do money storage, transfer and verification procedures because there are thousands of those machines and they all do exactly the same verifications and then vote out the rogue players. But this is not the only possible model of trusted computations and other models, like SNARKs are emerging. A combination of the blockchain, SNARKs and the verification market will change how we trade and govern.
 
 #Un-market or a Tradenet
 Trusted computing means that we can obtain a proof that hackers did not compromise computations and did not change the data, an increasingly important problem in the age [when $1B bank heist across 20 countries and a hundred banks](http://www.npr.org/2015/02/16/386758813/hackers-pull-off-massive-cyber-bank-heist-stealing-as-much-as-1b) is a reality and a dozen other breaches with hundreds of million of medical and financial records stolen.
@@ -12,12 +12,6 @@ Although SNARKs are not yet fast enough for generic programs, they are becoming 
 
 Zerocash is the most mature practical implementation of zk-SNARKS today. It provides a public ledger with the same guarantees as bitcoin without revealing transaction's sender, receiver and the amount of funds. 
 
-## Further research 
-
-- extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
-- use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one. The privacy here is important to protect not only encrypted data but also the location of the data. If attacker knew the blockchain transaction, he would be able to target specific data for brute force decryption. In this scenario attacker does not know who the data belongs to and this makes such an attack computationally impossible.
-- it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
-
 # Transactional stats, oversight, compliance
 The most exciting aspects of SNARKS is its ability to provide yes/no answers to questions without revealing the underlying sensitive data. 
 
@@ -30,6 +24,16 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 
 Eventually, when SNARKS matures though the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
 
+## Verification
+Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions that we can not trust the individuals, companies and governments to perform because they have been corrupted over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
+
+We need a verification market where independent actors, individuals and companies can express endorsements and attestations. We need this market to be open yet private, and we need all the data to be under the control of its sovereigns. The blockchain, a shared transaction layer, with irrefutable history and universal access is what we are creating this verification market on.
+
+## Further research 
+
+- extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
+- use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one. The privacy here is important to protect not only encrypted data but also the location of the data. If attacker knew the blockchain transaction, he would be able to target specific data for brute force decryption. In this scenario attacker does not know who the data belongs to and this makes such an attack computationally impossible.
+- it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
 ## Resources
 
 - MIT Bitcoin Expo [talk by SNARKS developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s)
