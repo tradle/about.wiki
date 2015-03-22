@@ -9,7 +9,7 @@ The application we are exploring here is the Tradenet - a commercial open enviro
 
 Another application of trusted computing is person's sovereignty over their life choices and their data, a goal pursued by our dear friends and partners at [Meeco](https://meeco.me). Instead of giving out our data, like we do today with Social networks, Search engines, email, etc., we could allow a fine grained access to questions about our data, like geo-boundaries "are you in the vicinity of ...?", like finance-boundaries - "can you afford a monthly payment of $...", etc.
 
-But implications of trusted computing are much bigger, extending to fair governance (public and corporate), countering massive surveillance, censorship by rogue regimes, etc. - our society is about to be transformed.
+But implications of trusted computing are much bigger, extending to fair governance (public and corporate), countering massive surveillance in developed world and the censorship by nation states - our society is about to be transformed.
 
 ## The breakthrough
 Zero Knowledge Succinct Non-interactive ARgument of Knowledge (zk-SNARK) is considered the biggest breakthrough in crypto today, as it provides a software solution to trusted computing, or computational integrity. Prior hardware based solutions, like secure elements, trusted zones, etc. were limited and expensive. SNARKs goes further as it provides the proof that certain program was faithfully executed, even on an untrusted computer. This means the proof can be generated in the cloud or on a blockchain and verified on personal computers and even on low powered mobiles.
