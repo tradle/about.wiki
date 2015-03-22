@@ -22,7 +22,7 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 - public oversight, e.g. bank or exchange solvency proof.
 - creditability, e.g. I can pay this apartment's rent as it is less than 30th of my income. Similar with loan applications.
 
-Eventually, when SNARKS matures though the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
+Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
 
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
