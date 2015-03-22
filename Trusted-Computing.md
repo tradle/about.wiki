@@ -42,5 +42,6 @@ We need a verification market where independent actors, individuals and companie
 - it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
 ## Resources
 
-- MIT Bitcoin Expo [talk by SNARKS developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s)
+- International Lab that develops SNARKS and its applications, like [Zerocash](http://www.scipr-lab.org/).
+- MIT Bitcoin Expo [talk by Zerocash and current libsnarks developer Madars](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s)
 - [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/)
