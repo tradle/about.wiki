@@ -7,6 +7,8 @@ But it goes further than protecting our machines behind the firewalls. Trusted c
 
 The application we are exploring here is the Tradenet - a commercial open environment that allows any person or a group to engage in a safe and self-regulated commerce globally without unnecessarily trusting third parties, such as marketplaces. We often call this environment an [un-market](B2B-as-unmarketplace), a decentralized marketplace, a [Tradenet](Future,-operating-business-on-chain). 
 
+Another application of trusted computing is person's sovereignty over their life choices and their data. Instead of giving out our data, like we do today with Social networks, Search engines, email, etc., we could allow a fine grained access to questions about our data, like geo-boundaries "are you in the vicinity of ...?", like finance-boundaries - "can you afford a monthly payment of $...", etc.
+
 But implications of trusted computing are much bigger, extending to fair governance (public and corporate), countering massive surveillance, censorship by rogue regimes, etc. - our society is about to be transformed.
 
 ## The breakthrough
