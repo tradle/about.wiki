@@ -28,7 +28,7 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 - public oversight, e.g. bank or exchange solvency proof.
 - creditability, e.g. I can pay this apartment's rent as it is less than 3rd of my income. Similar with loan applications.
 
-Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement an IRS on a blockchain :-), the idea of [Shaul Kfir](https://twitter.com/shaulkfir), who is the the original developer of [libsnarks](https://github.com/scipr-lab/libsnark). Probably not in the US first, rather in the new free trade zones, that good people at [Startup Cities](http://www.startupcities.org/) are working on.
+Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement an IRS on a blockchain :-), the idea of [Shaul Kfir](https://twitter.com/shaulkfir), who is the the original developer of [libsnarks](https://github.com/scipr-lab/libsnark). This unlikely to happen soon in the US, but quite likely in the new free trade zones, that good people at [Startup Cities](http://www.startupcities.org/) are working on. Startup Cities are putting the whole society's fabric on the blockchain, a dream shared by the [Bitnation](http://www.bitnation.co/).
 
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
