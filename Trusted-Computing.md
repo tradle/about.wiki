@@ -7,7 +7,7 @@ But it goes further than protecting our machines behind corporate firewalls and 
 
 The application we are exploring here is the Tradenet - a commercial open environment that allows any person or a group to engage in a safe and self-regulated commerce globally without unnecessarily trusting third parties, such as marketplaces. We often call this environment an [un-market](B2B-as-unmarketplace), a decentralized marketplace, a [Tradenet](Future,-operating-business-on-chain). 
 
-Another application of trusted computing is person's sovereignty over their life choices and their data. Instead of giving out our data, like we do today with Social networks, Search engines, email, etc., we could allow a fine grained access to questions about our data, like geo-boundaries "are you in the vicinity of ...?", like finance-boundaries - "can you afford a monthly payment of $...", etc.
+Another application of trusted computing is person's sovereignty over their life choices and their data, a goal pursued by our dear friends and partners at [Meeco](https://meeco.me). Instead of giving out our data, like we do today with Social networks, Search engines, email, etc., we could allow a fine grained access to questions about our data, like geo-boundaries "are you in the vicinity of ...?", like finance-boundaries - "can you afford a monthly payment of $...", etc.
 
 But implications of trusted computing are much bigger, extending to fair governance (public and corporate), countering massive surveillance, censorship by rogue regimes, etc. - our society is about to be transformed.
 
@@ -28,7 +28,7 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 - public oversight, e.g. bank or exchange solvency proof.
 - creditability, e.g. I can pay this apartment's rent as it is less than 3rd of my income. Similar with loan applications.
 
-Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement IRS on a blockchain :-)
+Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement an IRS on a blockchain (Shaul Kfir's idea :-) May be not in US first, but definitely in the new free trade zones, that our friends at [Startup Cities](http://www.startupcities.org/) are working on.
 
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
