@@ -33,7 +33,7 @@ Eventually, when SNARKs mature the proofs can get more sophisticated and we will
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
 
-The blockchain, serving as a shared data layer, allows us to create a decentralized verification market where independent actors, individuals and companies can express endorsements and attestations. E.g. one for, of attestation is [KYC](KYC). Blockchain allows to make this market privacy conscious, so that all the data are under the control of its sovereigns. The blockchain, as a shared transaction layer, provides the irrefutable history and universal access to transaction.
+The blockchain, serving as a shared data layer, allows us to create a decentralized verification market where independent actors, individuals and companies can express endorsements and attestations. E.g. one for, of attestation is [KYC](KYC). The blockchain, as a shared transaction layer, provides the irrefutable history and universal access to transaction. Tradle extends the blockchain to make this market privacy conscious, so that all the transactional data are under the control of their sovereigns. 
 
 ## Further development 
 
