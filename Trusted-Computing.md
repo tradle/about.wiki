@@ -33,9 +33,9 @@ Eventually, when SNARKs mature the proofs can get more sophisticated and we will
 ## Verification
 Eliminating the human factor in policy enforcement, business rules, money dispersement, and other critical functions which we can not entrust to the individuals, companies and governments because it led to corruption over and over throughout the history of mankind, is just one side of the coin. The other side of this coin is its opposite, the trust. We need a way to express, accumulate and reward trust.
 
-We need a verification market where independent actors, individuals and companies can express endorsements and [attestations](KYC). We need this market to be open yet privacy conscious, and we need all the data to be under the control of its sovereigns. The blockchain, a shared transaction layer, with irrefutable history and universal access is what we are creating this verification market on.
+The blockchain, serving as a shared data layer, allows us to create a decentralized verification market where independent actors, individuals and companies can express endorsements and attestations. E.g. one for, of attestation is [KYC](KYC). Blockchain allows to make this market privacy conscious, so that all the data are under the control of its sovereigns. The blockchain, as a shared transaction layer, provides the irrefutable history and universal access to transaction.
 
-## Further research 
+## Further development 
 
 - extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
 - use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one. The privacy here is important to protect not only encrypted data but also the location of the data. If attacker knew the blockchain transaction, he would be able to target specific data for brute force decryption. In this scenario attacker does not know who the data belongs to and this makes such an attack computationally impossible.
