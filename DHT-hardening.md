@@ -37,7 +37,7 @@ We use two pointers, a pointer to current tx and a previous tx:
 _Note that the verifier will need to step back several blocks to account for blockchain reorgs._
 
 ##Incentives for DHT nodes 
-To provide [long term data storage](https://github.com/tradle/about/wiki/Bitkeeper-incentives) nodes need incentives. 
+To provide long term data storage nodes need incentives. Please review the algorithm we came up with to [get node operators some dough](https://github.com/tradle/about/wiki/Bitkeeper-incentives).
 
 ## Blockchain + DHT references
 * Bitcoin wiki has [Identity proposal](https://en.bitcoin.it/wiki/Identity_protocol_v1) which suggests using the DHT for Identity objects.
