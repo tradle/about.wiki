@@ -46,3 +46,4 @@ The other side of this coin is its opposite, we now have the ability to express,
 - [Scipr](http://www.scipr-lab.org/) - international lab behind SNARKS and its applications, like [Zerocash](http://zerocash-project.org/).
 - MIT Bitcoin Expo [talk by Madars, Zerocash developer](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s) and current [libsnarks maintainer](https://github.com/scipr-lab/libsnark).
 - [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/).
+- Geppetto team claims their [recent advances](https://eprint.iacr.org/2014/976) are 5 orders of magnitude faster than SNARKs, plus they are using LLVM, which will let a program in any language compile into verifiable programs. No open source code yet, unlike the libsnarks.
