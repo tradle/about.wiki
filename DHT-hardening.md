@@ -44,4 +44,4 @@ To provide long term data storage nodes need incentives. Please review the algor
 * [Hardening DHT by Astonex](https://github.com/Astonex/ProjectTox-Core/wiki/DHT-hardening).
 * Bitcoin wiki has [Identity proposal](https://en.bitcoin.it/wiki/Identity_protocol_v1) which suggests using the DHT for Identity objects.
 * Mike Hearn [proposed using DHT](https://en.bitcoin.it/wiki/Distributed_markets) for bond trading transactions as they need more information for which space does not exist in normal bitcoin transactions.
-* Bitcoin 0.9 included an [official way of adding pointers to the off-chain data].(https://blog.bitcoinfoundation.org/core-development-update-5/) on the blockchain.
+* Bitcoin 0.9 included an official way of adding pointers to the off-chain data.(https://blog.bitcoinfoundation.org/core-development-update-5/) on the blockchain.
