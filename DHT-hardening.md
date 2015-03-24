@@ -5,7 +5,7 @@ Mark @ Tradle has come up with most of the algorithms here. Bryan Vu constantly 
 
 Bitpay's work on Foxtrot framed our thinking of nodes identified with pub keys and authenticating and encrypting traffic with those pub/priv key pairs. Ethereum's DHT work on Whisper and Swarm inspired us as we knew others thought DHT could be made more secure. Specifically a discussion with Gavin Wood and Alex Leverington was helpful in confirming the path taken by Foxtrot team. Bittorrent.com's Bleep and [Bittorrent Sync](http://www.getsync.com/) products influenced our attitude towards DHT as a generic and scalable messaging and storage medium. And above all we are grateful to [Petar Maymounkov](http://en.wikipedia.org/wiki/Kademlia) for inventing Kademlia.
 
-## Controlling nodeid allocation for DHT nodes
+## Nodeid validation
 According to S/Kademlia paper, a whole set of attacks is eliminated if there is a central server that controls nodeid creation. Instead we are using the blockchain to derive the nodeid in a way that the node creator can not control: 
 
 ### nodeid acquisition
@@ -15,7 +15,7 @@ The node creator creates a blockchain tx announcing the intention to create a DH
 
 - Question: Should we require a payment or a sacrifice in a transaction that creates a node. If yes, how much?
 
-### verification by peers
+### verification by peer nodes
 Every message by this node must include a signature, signed with the same private key as the first input of the tx that announced this node's creation on a blockchain. This requires every DHT node to be at least an SPV client.
 
 - Question: Should DHT node also be a full blockchain node? Full node is desirable anyway to be able to send and confirm blockchain transactions. This will also benefit the blockchain network and provide a better security for the above DHT verification. Full node will also allow us to add new types of DHT entry verifications in the future (possibly via UTXO commitments and/or mechanisms introduces by [Zerocash](zerocash-project.org)). 
@@ -26,7 +26,7 @@ All traffic is encrypted with the help of a shared secret. Shared secret is deri
 ## Node reputation
 Each node is evaluating other nodes and may report bad actors to the blockchain. This needs to be done in a way that will not allow smearing the reputation.
 
-##Validation
+## New DHT Entry Validation
 To prevent attacks that put fake objects into the DHT we can add a reference to the associated blockchain transaction. This pointer is inside an encrypted object, so privacy/anonymity is preserved. Verifier of the object can check that the tx exists and thus this DHT object is not fake.
 
 We use two pointers, a pointer to current tx and a previous tx:
