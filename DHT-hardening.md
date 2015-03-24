@@ -18,14 +18,11 @@ Every message by this node must include a signature, signed with the same privat
 
 - Question: Should DHT node also be a full blockchain node? Full node is desirable anyway to be able to send and confirm blockchain transactions. This will also benefit the blockchain network and provide a better security for the above DHT verification. Full node will also allow us to add new types of DHT entry verifications in the future (possibly via UTXO commitments and/or mechanisms introduces by [Zerocash](zerocash-project.org)). 
 
+##Encrypting all traffic
+All traffic is encrypted with the help of a shared secret. Shared secret is derived by using ECC math, combining the public key of the recipient node and the private key of the sender node. Public key of the recipient is part of the signature on the transaction that announced the node on the blockchain).
+
 ## Node reputation
 Each node is evaluating other nodes and may report bad actors to the blockchain. This needs to be done in a way that will not allow smearing the reputation.
-
-##Authenticating nodes
-Each node is identified with a public key and is signing each message with its private key.
-
-##Encrypting all traffic
-All traffic is encrypted with the help of shared secret.
 
 ##Validation
 To prevent attacks that put fake objects into the DHT we can add a reference to the associated blockchain transaction. This pointer is inside an encrypted object, so privacy/anonymity is preserved. Verifier of the object can check that the tx exists and thus this DHT object is not fake.
