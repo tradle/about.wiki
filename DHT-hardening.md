@@ -39,7 +39,8 @@ _Note that the verifier will need to step back several blocks to account for blo
 ##Incentives for DHT nodes 
 To provide long term data storage nodes need incentives. Please review the algorithm we came up with to [get node operators some dough](https://github.com/tradle/about/wiki/Bitkeeper-incentives).
 
-## Blockchain + DHT references
+## Resources
+* [Intro to trusted computing](https://github.com/tradle/about/wiki/Trusted-Computing), with a Zerochash reference]
 * [DHT attacks described in S/Kademlia paper](http://www.tm.uka.de/doc/SKademlia_2007.pdf).
 * [Hardening DHT by Astonex](https://github.com/Astonex/ProjectTox-Core/wiki/DHT-hardening).
 * Bitcoin wiki has [Identity proposal](https://en.bitcoin.it/wiki/Identity_protocol_v1) which suggests using the DHT for Identity objects.
