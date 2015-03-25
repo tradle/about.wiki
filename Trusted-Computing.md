@@ -38,8 +38,9 @@ Eventually, when SNARKs mature the proofs can get more sophisticated and we will
 - you are not bound to one trusted party, like in a SaaS app. Here you have a choice which endorsements to trust.
 - service provisioning and endorsements are unbundled, so there is less conflict of interest
 
-## Further development 
+This is similar to PGP's web of trust, with many improvements, such as public key management on-chain, identity management on-chain, elliptic crypto, etc. PGP was groundbreaking, [we need to learn from it and move on](http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html)
 
+## Further development 
 - extend Zerochash concepts to any transactions, like orders, invoices, shipments, verifications, extending the same privacy guarantees to non-monetary transactions.
 - use Zerocash approach for [DHT hardening](DHT-hardening), allowing DHT nodes to protect themselves against sybil attacks, by verifying that the new DHT entry has a corresponding one and only one transaction on the blockchain without revealing which one. The privacy here is important to protect not only encrypted data but also the location of the data. If attacker knew the blockchain transaction, he would be able to target specific data for brute force decryption. In this scenario attacker does not know who the data belongs to and this makes such an attack computationally impossible.
 - it may be possible to implement Zerocash on bitcoin, using blockchain + DHT.
