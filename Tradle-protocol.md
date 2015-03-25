@@ -156,3 +156,8 @@ Warning - this section is incomplete.
 
 Media files like images, video, PDFs, etc. can be put in the DHT but they must be associated with some object. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
 This is not implemented yet as we need to design the validation rules to prevent spam and the incentives model.
+
+## Future work on Privacy
+- forward secrecy by using new keys for every data item
+- erasure coding to make passive eavesdropping harder 
+- regular re-encryption to avoid keeping the files with old encryption scheme around for 5-10 years when it may not be strong enough anymore
