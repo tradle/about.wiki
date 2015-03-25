@@ -46,3 +46,6 @@ Apparently, Keybase has a notion of [tracking](https://keybase.io/docs/tracking)
 > Public key crypto for everyone, publicly auditable proofs of identity.
 
 This is like Web 2.0 of signing as many people contribute to trust.
+
+## References
+[PGP is old, learn from it and move on](http://blog.cryptographyengineering.com/2014/08/whats-matter-with-pgp.html)
