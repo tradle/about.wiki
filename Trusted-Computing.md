@@ -50,4 +50,4 @@ Eventually, when SNARKs mature the proofs can get more sophisticated and we will
 - MIT Bitcoin Expo [talk by Madars, Zerocash developer](https://www.youtube.com/watch?v=96ULlHhia_Q&feature=youtu.be&t=4h15m6s) and current [libsnarks maintainer](https://github.com/scipr-lab/libsnark).
 - [The transcript of the above talk](http://diyhpl.us/wiki/transcripts/mit-bitcoin-expo-2015/zerocash-and-zero-knowledge-succint-arguments-of-knowledge-libsnark/).
 - Geppetto team claims their [recent advances](https://eprint.iacr.org/2014/976) are 5 orders of magnitude faster than SNARKs, plus they are using LLVM, which will let a program in any language compile into verifiable programs. No open source code yet, unlike the libsnarks.
-- ADSNARK team [claims 20x speedup over Geppetto's predecessor](http://gec.di.uminho.pt/MInf/cpd/PalestrasPI/ADSNARK.pdf)
+- ADSNARK team [claims 20x speedup over Pinoccio, the Geppetto's predecessor](http://gec.di.uminho.pt/MInf/cpd/PalestrasPI/ADSNARK.pdf) and shows examples of health trackers, smart metering, financial audits, where service provider can trust computations performed on the data by the user.
