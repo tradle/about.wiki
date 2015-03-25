@@ -2,8 +2,8 @@ Introduction
 ==================
 Decentralized apps need a way for Identities to affirm their actions. Digital signatures are used to state the agreement with the content, witnessing the action, verification of correctness, etc. Technically signature is produced from an on-chain object and the Identity's signing key. Signature becomes another property of that object. Note that the Identity is usually a person, but could also be a device or a program.
 
-Attestation
-===========
+Attestations/Endorsements
+=========================
 When we are signing something we are making a statement. Statements are context-specific. For now, let's enumerate some of the scenarios. Later on we will split them between the needs of the application, the laws of the land, objective and subjective statements, etc.
 
 1. Verification of identity ([web of trust](http://en.wikipedia.org/wiki/Web_of_trust))
