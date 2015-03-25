@@ -31,9 +31,12 @@ The most exciting aspects of SNARKS is its ability to provide yes/no answers to 
 Eventually, when SNARKs mature the proofs can get more sophisticated and we will even be able to implement an IRS on a blockchain :-). This unlikely to happen soon in the US, but quite likely in the new free trade zones, that good people at [Startup Cities](http://www.startupcities.org/) are working on. Startup Cities are putting the whole society's fabric on the blockchain, a dream shared by the [Bitnation](http://www.bitnation.co/).
 
 ## Verification
-Trust allows people to connect and participate in commerce and social activities. First time in history we can create a trusted market without a human intermediary. We can now enforce policy, business rules and money dispersement with the help of trusted computing, removing the need to trust individuals, companies and governments. But the ability to remove the trust in humans is just one side of the coin. 
+**Trusting code**. Trust allows people to connect and participate in commerce and social activities. First time in history we can create a trusted market without a human intermediary. We can now enforce policy, business rules and money dispersement with the help of trusted computing, removing the need to trust individuals, companies and governments. But the ability to remove the trust in humans is just one side of the coin. 
 
-The other side of this coin is its opposite, we now have the ability to express, accumulate and reward trust and keep an irrefutable history of these statements with universal access to the records. The blockchain, serving as a shared data layer, allows us to create a decentralized verification market where independent actors, individuals and companies can express endorsements and attestations. E.g. one form of attestation is the [KYC](KYC) process. Tradle extends the blockchain to make this market privacy conscious, so that all the transactional data are under the control of their sovereigns. 
+**Trusting multiple endorsements**. The other side of this coin is its opposite, we now have the ability to express, accumulate and reward trust and keep an irrefutable history of these statements with universal access to the records. The blockchain, serving as a shared data layer, allows us to create a decentralized verification market where independent actors, individuals and companies can express endorsements and attestations. E.g. one form of attestation is the [KYC](KYC) process. Tradle extends the blockchain to make this market privacy conscious, so that all the transactional data are under the control of their sovereigns. One might say this is no different from trusting a cloud and a SaaS provider. The difference is:
+
+- you are not bound to one trusted party, like in a SaaS app. Here you have a choice which endorsements to trust.
+- service provisioning and endorsements are unbundled, so there is less conflict of interest
 
 ## Further development 
 
