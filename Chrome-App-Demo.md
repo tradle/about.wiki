@@ -2,7 +2,7 @@ download Tradle's signing app
 
 [Signy](https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx)
 
-download two Tradle on-chain app builds with auto-logged in users:
+download two variants of the same Tradle app, one variant with Jane user baked into it, another with Kate.
 
   [Tradle Jane - representative of * Bank](https://raw.githubusercontent.com/tradle/chromeapp/master/build/jane.crx)  
   [Tradle Kate](https://raw.githubusercontent.com/tradle/chromeapp/master/build/kate.crx)
