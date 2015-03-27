@@ -71,7 +71,7 @@ Bitcoin was not designed to carry other transactions but moving one type of valu
 - Another method, P2SH with 1 of N multisig is considered even less resource intensive for the bitcoin blockchain as P2SH outputs are not included in the UTXO. This method requires a redeeming script to be stored off-chain, possibly in the DHT. This method is new and requires more research.
 
 ## Future
-- Bitcoin is evolving, if slowly. Next release 0.10 will have [headers-first node bootstrapping](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/) which speeds up starting a new full node. We should see more improvements like [block pruning soon](https://blog.bitcoinfoundation.org/a-scalability-roadmap/). 
+- Bitcoin is evolving, if slowly. Next release 0.10 will have [headers-first node bootstrapping](https://www.cryptocoinsnews.com/headers-first-synchronization-coming-soon-bitcoin-core/) which greatly speeds up starting a new full node. We should see more improvements like [block pruning soon](https://blog.bitcoinfoundation.org/a-scalability-roadmap/) and there is a proposal to [drastically increase the block propagation time](https://www.cryptocoinsnews.com/bitcoin-in-bloom-how-iblts-allow-bitcoin-scale/).
 
 - Blockstream raised $21M for sidechains and other projects that offer much faster bitcoin evolution.
 
