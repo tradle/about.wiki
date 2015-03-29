@@ -50,6 +50,15 @@ Below we suggest a set of principles on which to build Tradenet. Some may seem c
 
 5 laws of Tradenet
 ==================
+The securities regulations in US have just changed in favor of appcoins and business on chain.
+
+SEC just allowed crowdfunding to non-accredited investors. Great [analysis of Reg A+ Tier II is on seedinvest](http://www.seedinvest.com/blog/regulation-a-equity-crowdfunding-rules/). 
+
+The biggest obstacle is that a startup needs to submit a lot of paperwork, including audited financial statements to SEC and wait for a permission to crowdfund. So, unlikely that the startups without any income will qualify. Companies must submit quarterly and yearly reports to SEC, like public companies do.
+
+This regulation is a major step forward, but it is not for Ethereum-like crowdfunding, and is more for companies that achieved traction already. So for initial community creation [assembly.com's](http://assembly.com) model (securities buyers must be participants) is more applicable. It can convert to Reg A+ Tier II later, when traction is achieved. 
+
+Doing your business on-chain will automate all SEC compliance. Tradle is planning to develop this auto-compliance product.
 
 1. **On-chain operations**. A chain can be viewed as an externally accessible [DB transaction log](http://blog.notdot.net/2009/12/Damn-Cool-Algorithms-Log-structured-storage) with crypt-controlled shared access and custom logic, i.e contracts. Decentralized operations, based on a blockchain (or rather [sidechains and treechains](https://twitter.com/tradles/status/497081249505484801)), will allow businesses to provide third-parties with limited access to their transactions, both internal, like hiring and inventory, and external, like shipments, orders and supplies. It will allow lenders to assess credit scores, investors to do valuations of securities, partners to "operate on the same page." It will afford low-cost compliance, and help brands establish [a new rapport with their customers](https://www.youtube.com/watch?v=gC4j-V585Ug&list=UUgo7FCCPuylVk4luP3JAgVw#t=500). 
 At this point you may be thinking "no business will do that!", just like many thought "no one would share that!" before Facebook. Relax, we are not talking about opening everything. We're talking about a system with crypto-based privacy controls and anonymity. Think it's a pipe dream? Check out this dreamer doing [just that in the medical records space](http://www.coindesk.com/israels-dna-bits-moves-beyond-currency-with-genes-blockchain/). You can also check out [IBM's IoT on chain project called Adept] (https://gigaom.com/2014/09/09/check-out-ibms-proposal-for-an-internet-of-things-architecture-using-bitcoins-block-chain-tech/) that aims to manage devices' relationships via a blockchain rather than a cloud.
