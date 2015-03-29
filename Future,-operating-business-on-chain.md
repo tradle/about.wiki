@@ -46,7 +46,7 @@ At the same time, the results were inspiring. Whenever we managed to acquire the
 
 Wave after wave, technology shifts come and shake the foundation of our existing systems. The companies that venture to do a complete redesign of systems and business models for a new environment take the lead. This is how it was with the shift from the centralized mainframe computing to PCs, and then back to the centralized Web systems, how it was with SaaS, Mobile, etc. etc. We believe with the blockchain we will witness a rewrite of most of the existing business software, software that will not just use the chain to move money, but will intrinsically operate on-chain.
 
-Below we suggest a set of principles on which to build Tradenet. Some may seem controvertial to you, please reach out to object, so that we can hash them out together.
+Below we suggest a set of principles on which to build Tradenet. Some may seem controversial to you, please reach out to object, so that we can hash them out together.
 
 5 laws of Tradenet
 ==================
