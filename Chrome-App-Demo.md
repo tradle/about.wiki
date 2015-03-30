@@ -1,8 +1,9 @@
-download Tradle's signing app  
+Apps below are Chrome Apps so you need to open this document in Chrome.
+Download Tradle's signing app by clicking the link below (make sure you are running Chrome browser).
 
 [Signy](https://chrome.google.com/webstore/detail/signy/oeeccobiadbijgkfchdaidacmpkonhmh)
 
-download two variants of the same Tradle app, one variant with Jane user baked into it, another with Kate.
+Download two variants of the same Tradle app, one variant with Jane user baked into it, another with Kate.
 
   [Tradle Jane - representative of * Bank](https://chrome.google.com/webstore/detail/tradle-jane/mdemnfamnpjacheflfpbeoegofpkbmjo)  
   [Tradle Kate](https://chrome.google.com/webstore/detail/tradle-kate/mcbgabjhbndmpnbcjkdclmejbapadaim)
