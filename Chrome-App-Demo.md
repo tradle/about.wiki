@@ -1,11 +1,11 @@
 download Tradle's signing app  
 
-[Signy](https://raw.githubusercontent.com/tradle/chromanoid/master/build/signy.crx)
+[Signy](https://chrome.google.com/webstore/detail/signy/oeeccobiadbijgkfchdaidacmpkonhmh)
 
 download two variants of the same Tradle app, one variant with Jane user baked into it, another with Kate.
 
-  [Tradle Jane - representative of * Bank](https://raw.githubusercontent.com/tradle/chromeapp/master/build/jane.crx)  
-  [Tradle Kate](https://raw.githubusercontent.com/tradle/chromeapp/master/build/kate.crx)
+  [Tradle Jane - representative of * Bank](https://chrome.google.com/webstore/detail/tradle-jane/mdemnfamnpjacheflfpbeoegofpkbmjo)  
+  [Tradle Kate](https://chrome.google.com/webstore/detail/tradle-kate/mcbgabjhbndmpnbcjkdclmejbapadaim)
 
 open URL [chrome://extensions](chrome://extensions) in Google Chrome
 
