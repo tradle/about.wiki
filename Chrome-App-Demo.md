@@ -7,9 +7,10 @@ download two variants of the same Tradle app, one variant with Jane user baked i
   [Tradle Jane - representative of * Bank](https://chrome.google.com/webstore/detail/tradle-jane/mdemnfamnpjacheflfpbeoegofpkbmjo)  
   [Tradle Kate](https://chrome.google.com/webstore/detail/tradle-kate/mcbgabjhbndmpnbcjkdclmejbapadaim)
 
-Go to Apps in Chrome
+Go to [Apps](chrome://apps/) in Chrome
 
-Setup Signy:
+## Setup Signy:
+Signy is a separate app that keeps signing keys compartmentalized from the rest of the applications. 
 
 ![Setup Signy](https://raw.githubusercontent.com/wiki/tradle/about/Signy.gif)
 
@@ -21,7 +22,7 @@ Setup Signy:
 1. Click **Save**
 1. Close Signy
 
-Perform an attestation on chain
+##Perform an attestation on chain
 
 1. Launch Tradle Jane and Tradle Kate
 1. In Tradle Kate
