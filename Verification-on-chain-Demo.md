@@ -3,7 +3,8 @@ Apps below are Chrome Apps so you need to open this document in Chrome. The reas
 
 Alternatively, we are working on a different deployment scenario, which requires a trust in a cloud service, that interfaces with the P2P networks, but the keys are still generated and kept on the client machine. This trust model is less secure, but more convenient.
 
-Download Tradle's signing app by clicking the link below (make sure you are running Chrome browser).
+## Demo Apps
+The demo is split into 3 apps. Kate App represents a customer, Jane App represents an agent at a company. And Signy app is a keys holder app. Download Tradle's signing app by clicking the link below (make sure you are running Chrome browser).
 
 [Signy](https://chrome.google.com/webstore/detail/signy/oeeccobiadbijgkfchdaidacmpkonhmh)
 
