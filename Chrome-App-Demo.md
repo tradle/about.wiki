@@ -37,7 +37,7 @@ Perform an attestation on chain
      1. Choose 'Safe money' as a verifying organization 
      1. And Submit in the popup to complete the action
 1. In Tradle Jane:
-  1. Click 'Requests to sign'
+  1. Click 'Requests to sign' (if there are no documents listed, open 'Tradle Kate' app and create verification requests according to the instructions above)
   1. Choose first document in a list to verify
   1. Click **Verify**. At this point, Signy should open and ask you to sign the document as Jane
   1. Paste or type in Jane's mnemonic and click **Sign**
