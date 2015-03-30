@@ -8,7 +8,8 @@ Download two variants of the same Tradle app, one variant with Jane user baked i
   [Tradle Jane - representative of * Bank](https://chrome.google.com/webstore/detail/tradle-jane/mdemnfamnpjacheflfpbeoegofpkbmjo)  
   [Tradle Kate](https://chrome.google.com/webstore/detail/tradle-kate/mcbgabjhbndmpnbcjkdclmejbapadaim)
 
-Go to [Apps](chrome://apps/) in Chrome
+Go to Apps in Chrome. Top left corner bookmarks bar has 'Apps' link, or just use this url: chrome://apps/
+On that page click on Signy.
 
 ## Setup Signy:
 Signy is a separate app that keeps signing keys compartmentalized from the rest of the applications. 
