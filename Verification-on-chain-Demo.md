@@ -1,5 +1,7 @@
 ## Why Chrome App?
-Apps below are Chrome Apps so you need to open this document in Chrome. The reason we use Chrome App and not just the plain browser app, which would be simpler, is because we need to talk directly to the P2P networks, like bitcoin, ethereum and the DHT network. This type of setup is most secure as the keys never leave the machine and there is no intermediary in the connectivity to the P2P networks. We are working on a different deployment scenario, which requires a trust in a cloud service, which interfaces with the P2P networks, but keys are still generated and kept on the client machine. This trust model is less secure but more convenient.
+Apps below are Chrome Apps so you need to open this document in Chrome. The reason we use Chrome App and not just the plain browser app, which would be simpler, is because we need to talk directly to the P2P networks, like bitcoin, ethereum and the DHT network. This type of setup is the most secure as the keys never leave the machine and there is no intermediary in the connectivity to the P2P networks. 
+
+Alternatively, we are working on a different deployment scenario, which requires a trust in a cloud service, that interfaces with the P2P networks, but the keys are still generated and kept on the client machine. This trust model is less secure, but more convenient.
 
 Download Tradle's signing app by clicking the link below (make sure you are running Chrome browser).
 
