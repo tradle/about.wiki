@@ -7,9 +7,7 @@ download two variants of the same Tradle app, one variant with Jane user baked i
   [Tradle Jane - representative of * Bank](https://chrome.google.com/webstore/detail/tradle-jane/mdemnfamnpjacheflfpbeoegofpkbmjo)  
   [Tradle Kate](https://chrome.google.com/webstore/detail/tradle-kate/mcbgabjhbndmpnbcjkdclmejbapadaim)
 
-open URL [chrome://extensions](chrome://extensions) in Google Chrome
-
-drag & drop the 3 downloaded apps one by one onto the page to install
+Go to Apps in Chrome
 
 Setup Signy:
 
