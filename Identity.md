@@ -30,7 +30,7 @@ Our improvement to onename follows the keybase approach:
 - post a status update with this text (which includes a signature) on your social account
 - this creates proves that you control both the on-chain identity and a specified social identity.
 
-To accomplish the same proof for an email address you would need a URL to an email message (like the Twitter URL above). But mail servers do not have a way to make an email message accessible with a public URL. So email address verification can not provide a third party audit, only an endorsement, like onename does it.
+To accomplish the same proof for an email address you would need a URL to an email message (like the Twitter URL above). But mail servers do not have a way to make an email message accessible with a public URL. So email address verification can not provide a third party audit, like with keybase.io, only an endorsement, like with the onename.io.
 
 ### Attestations
 Some links to verifications can be made automatically, while others are statements made by other people and organizations. Those are statements conforming that they have verified specific aspects of your identity, like a driver license or a birth certificate (which are also stored on chain). This can be done without revealing the document itself. If you trust the person or the organization making a statement, or if you trust several such organizations making similar statements, then you can trust the Identity.
