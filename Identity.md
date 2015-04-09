@@ -23,10 +23,14 @@ Apps might like to associate an alias and perhaps even a real name with the iden
 
 ## Connecting on-chain identity to real and online worlds
 ### Linking to twitter handle, etc.
-You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile. Our improvement compared to onename is:
-- create a text [like onename.io does it](https://twitter.com/mvayngrib/status/525392603634606080), but also sign it with a private key of an on-chain identity
-- post a status update with this text and a signature on your social account
-- this proves that you control both the on-chain identity and a specified social identity.
+You might want to connect your blockchain identity to the identity in some social network, email or a phone number. Any connection from the on-chain identity to another identity needs verification. It can be done the way onename.io is doing it, by posting your onename on your social profile or the way keybase.io is doing it. Onename proves that they verified it. It works like an endorsement - onename is saying: _trust me I verified it_. Keybase does one better, it allows third-party to verify this for themselves, by adding your signature to your status update.
+
+Our improvement to onename follows the keybase approach:
+- create a text [like onename.io does it](https://twitter.com/mvayngrib/status/525392603634606080), but also sign it with a private key of an on-chain identity. The result is [like this](https://twitter.com/mvayngrib/status/583681720555307008).
+- post a status update with this text (which includes a signature) on your social account
+- this creates proves that you control both the on-chain identity and a specified social identity.
+
+To accomplish the same proof for an email address you would need a URL to an email message (like the Twitter URL above). But mail servers do not have a way to make an email message accessible with a public URL. So email address verification can not provide a third party audit, only an endorsement.
 
 ### Attestations
 Some links to verifications can be made automatically, while others are statements made by other people and organizations. Those are statements conforming that they have verified specific aspects of your identity, like a driver license or a birth certificate (which are also stored on chain). This can be done without revealing the document itself. If you trust the person or the organization making a statement, or if you trust several such organizations making similar statements, then you can trust the Identity.
