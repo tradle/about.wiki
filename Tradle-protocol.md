@@ -145,17 +145,12 @@ _Note: The concern is that to retrieve that version, we need to execute the tran
 Warning - this section is incomplete.
 
 1. Objects size is limited to 7k. 
-Warning - this section is incomplete.
 
-Rationale: Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. In the future we plan support for files as object attachments.
-
-1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem...
+1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem for validation...
 
 ## Media files
-Warning - this section is incomplete.
-
-Media files like images, video, PDFs, etc. can be put in the DHT but they must be associated with some object. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
-This is not implemented yet as we need to design the validation rules to prevent spam and the incentives model.
+Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. That said objects often contain some media file, like a profile image, a thumbnail, etc. So we added support for limited size files as object attachments. Media files like images, short videos, PDFs, etc. are packaged together with the object using a [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2). The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
+Validation rules to prevent spam need to be developed. Also, the incentives model need to reflect such larger files. 
 
 ## Future work on Privacy
 - forward secrecy by using new keys for every data item
