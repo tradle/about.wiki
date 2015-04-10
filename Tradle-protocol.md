@@ -67,7 +67,7 @@ On Ethereum the validation is done by the Identity contract.
 1. check that the _p hash points to the last version of the object.
 1. check that the _p_tx points to the tx that has an OP_RETURN which has a hash of the last version of the object.
 1. Scan the chain for 10 blocks starting with _h  block height for the tx which has an OP_RETURN with the hash of this object.
-1. check that the object is signed by the owner of this object. If object is Identity and it is the first version of this object, the signature must match the "verify" key on that object. Every subsequent version of Identity object must match the "verify" key of the previous version of this Identity object.
+1. check that the object is signed by the owner of this object. If the object is Identity and it is the first version of this object, the signature must match the "verify" key on that object. Every subsequent version of Identity object must match the "verify" key of the previous version of this Identity object.
 
 ## Identity
 Identity is a special type of object. It's main purpose is to create a [continuity of actions](https://github.com/tradle/about/wiki/Identity) for people, organizations, devices, programs. Continuity is achieved by signing objects with Identity's "verify" private key. Prior to the first Identity object, the [Identity model](tradle.base.Identity) needs to be put on chain.
@@ -87,7 +87,7 @@ Identity is a special type of object. It's main purpose is to create a [continui
  *
  * Name is optional, and can be real person's name, an alias, company name, etc. 
  * Uniqueness of the name is not enforced, make sure to verify the Identity object before using it.
- * address is a bitcoin address, ethereum address, i.e. an address on a network specified above.
+ * address is a bitcoin address, Ethereum address, i.e. an address on a network specified above.
  *
 **/
 {
@@ -149,10 +149,24 @@ Warning - this section is incomplete.
 1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem for validation...
 
 ## Media files
-Our primary goal is to create a global transaction log, not a file storage. For a distributed file storage look at maidsafe, storj, IPFS and other projects. That said objects often contain some media file, like a profile image, a thumbnail, etc. So we added support for limited size files as object attachments. Media files like images, short videos, PDFs, etc. are packaged together with the object using a [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2). The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
-Validation rules to prevent spam need to be developed. Also, the incentives model need to reflect such larger files. 
+Our goal is to create a global transaction log, not a file storage. For a distributed file storage look at Maidsafe, Storj, IPFS and other projects. That said objects very often need some media file, like a profile image or a short video, a product image, a photo of the house, PDFs of the contract agreement, etc. So we added support for object attachments.
+
+If object does not have attachments, it is just a JSON file, otherwise it is [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2) file, with the first part being the JSON file. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
+
+Each attachment has a name unique for this  A property in JSON object can then have a value pointing to a specific attachment, like this:
+```
+asset://<filename>
+```
+
+
+Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
+
+**Note**. Multipart spec requires a string to be used as a boundary between parts. This string must never occur inside the files. We calculate the boundary as a hash of combined attachments. Then we check if that hash occurs inside any of the attachments, we hash the hash itself and repeat the test.
+
+**Todo**: the incentives model need to reflect such larger objects. 
 
 ## Future work on Privacy
 - forward secrecy by using new keys for every data item
 - erasure coding to make passive eavesdropping harder 
 - regular re-encryption to avoid keeping the files with old encryption scheme around for 5-10 years when it may not be strong enough anymore
+- rescinding/revoking the right to access the object. Revocation transaction must be published on-chain and the DHT will need to check if the key was revoked.
