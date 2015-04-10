@@ -153,11 +153,16 @@ Our goal is to create a global transaction log, not a file storage. For a distri
 
 If object does not have attachments, it is just a JSON file, otherwise it is [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2) file, with the first part being the JSON file. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
 
-Each attachment has a name unique for this  A property in JSON object can then have a value pointing to a specific attachment, like this:
+Each attachment must have a unique name. A property in JSON object can then point to a specific attachment, like this:
 ```
-asset://<filename>
+    myProfilePhoto: "asset://<filename>"
 ```
 
+We plan to support lists as well:
+A property can point to a list of attachments. It must specify the first filename in a list and a number of elements in the list. If the count is missing, the list will contain all remaining attachments.
+```
+    myHouseImageGallery: "asset://frontLawn[5]"
+```
 
 Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
 
