@@ -155,14 +155,14 @@ If object does not have attachments, it is just a JSON file, otherwise it is [mu
 
 Each attachment must have a unique name. A property in JSON object can then point to a specific attachment, like this:
 ```
-    myProfilePhoto: "asset://<filename>"
+    myProfilePhoto: "file://<filename>"
 ```
 
 We plan to support lists as well:
 
 A property can point to a list of attachments. It must specify the first filename in a list and a number of elements in the list. If the count is missing, the list will contain all remaining attachments.
 ```
-    myHouseImageGallery: "asset://frontLawn[5]"
+    myHouseImageGallery: "file://frontLawn.jpg[5]"
 ```
 
 Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
