@@ -1,10 +1,8 @@
-This spec is still incomplete.
-
-This protocol defines how objects are put on the blockchain and into the extra storage, e.g. DHT + bittorrent. The protocol is blockchain agnostic. That said, we provide specific bindings to every blockchain.
+This protocol defines how objects are put on-chain. By on-chain we do not mean we put the whole object on the blockchain as it is very expensive. We put a pointer in the blockchain transaction and the rest of the data into additional storage, e.g. DHT + bittorrent. To make the protocol blockchain agnostic we will need special binding to Bitcoin, Ethereum, and other blockchains. See below a binding to Bitcoin.
 
 This is a version 0.5.
 
-## Putting object on bitcoin
+## Binding to Bitcoin 
 Bitcoin blockchain provides [limited metadata space in OP_RETURN](https://blog.bitcoinfoundation.org/core-development-update-5/).
 An OP_RETURN is used to put the word "Tradle" followed by a hash of the object in the DHT
 ```
@@ -149,7 +147,7 @@ Warning - this section is incomplete.
 1. Ideally invalid objects should not be stored in DHT as DHT nodes would validate every put request. Encrypted objects present a problem for validation...
 
 ## Attachments
-Our goal is to create a global transaction log, not a file storage. For a distributed file storage look at Maidsafe, Storj, IPFS and other projects. That said objects very often need some media file, like a profile image or a short video, a product image, a photo of the house, PDFs of the contract agreement, etc. So we added support for object attachments.
+Our goal is to create a global transaction log, not a file storage. For your distributed file storage needs look at Maidsafe, Storj, IPFS and other projects. That said objects very often need some media file, like a profile image or a short video, a product image, a photo of the house, PDFs of the contract agreement, etc. So we provide support for object attachments.
 
 If object does not have attachments, it is just a JSON file, otherwise it is [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2) file, with the first part being the JSON file. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
 
@@ -167,9 +165,18 @@ A property can point to a list of attachments. It must specify the first filenam
 
 Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
 
-**Note**. Multipart spec requires a string to be used as a boundary between parts. This string must never occur inside the files. We calculate the boundary as a hash of combined attachments. Then we check if that hash occurs inside any of the attachments, we hash the hash itself and repeat the test.
+###Deterministic packaging of attachments
+It is important to understand that unlike with the HTTP multipart protocol, we must provide the deterministic algorithm for packaging of attachments so that the final hash of the object is calculated the same way across many implementations of this spec. 
+1. hash each attachment
+1. sort attachments lexicographically by their respective hash
+1. provide a unique boundary between attachments. Multipart spec requires a string to be used as a boundary between parts. We calculate the boundary as a hash of concatenated hashes of all attachments. 
+One complication though: the boundary string must ne unique, it can not occur anywhere inside the attachments. So we check if it does (very unlikely to happen), then we hash the hash itself and repeat the test.
 
-**Todo**: the incentives model need to reflect such larger objects. 
+### Signature of the object with attachments
+Signature of the object is calculated from a string that contains the JSON object (sans the _s property) concatenated with the hashes of the attachments sorted in the same order they are packaged in the final file.
+
+### The incentives model for larger objects
+Objects with attachments are substantially larger, so the incentives need to reflect the size.
 
 ## Future work on Privacy
 - forward secrecy by using new keys for every data item
