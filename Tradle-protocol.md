@@ -151,19 +151,22 @@ Our goal is to create a global transaction log, not a file storage. For your dis
 
 If object does not have attachments, it is just a JSON file, otherwise it is [multipart/form-data spec](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2) file, with the first part being the JSON file. The model for the object must have a property with the type as one of the known [mime types](http://www.iana.org/assignments/media-types/media-types.xhtml).
 
-Each attachment must have a unique name. A property in JSON object can then point to a specific attachment, like this:
+Object's property points to a specific attachment, like this:
 ```
-    myProfilePhoto: "file://<filename>"
-```
-
-We plan to support lists as well:
-
-A property can point to a list of attachments. It must specify the first filename in a list and a number of elements in the list. If the count is missing, the list will contain all remaining attachments.
-```
-    myHouseImageGallery: "file://frontLawn.jpg[5]"
+    myProfilePhoto: "{type: file; hash:<hash of the file>}"
 ```
 
-Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
+Property can point to a list of attachments:
+
+```
+    myHouseImageGallery: "[{type: file; hash:<hash of the 1st file>},
+                           {type: file; hash:<hash of the 2nd file>}]"
+```
+
+Attachment filenames are not included. Including the same attachments more than once is not allowed. i.e. attachemnt hashes must be unique. Multipart boundary contains Object property as name and hash as a filename.
+```
+    <boundary>name:myProfilePhoto filename: <hash of this file>
+```
 
 ###Deterministic packaging of attachments
 It is important to understand that unlike with the HTTP multipart protocol, we must provide the deterministic algorithm for packaging of attachments so that the final hash of the object is calculated the same way across many implementations of this spec. 
@@ -177,6 +180,7 @@ Signature of the object is calculated from a string that contains the JSON objec
 
 ### The incentives model for larger objects
 Objects with attachments are substantially larger, so the incentives need to reflect the size.
+Validation rules to prevent spam and attacks need to be developed. At this point, we just limit each file to 5MB and a number of attachments to 10. 
 
 ## Future work on Privacy
 - forward secrecy by using new keys for every data item
