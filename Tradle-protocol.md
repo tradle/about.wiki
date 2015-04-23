@@ -1,4 +1,4 @@
-This protocol defines how objects are put on-chain. By on-chain we do not mean we put the whole object on the blockchain as it is very expensive. We put a pointer in the blockchain transaction and the rest of the data into additional storage, e.g. DHT + bittorrent. To make the protocol blockchain agnostic we will need special binding to Bitcoin, Ethereum, and other blockchains. See below a binding to Bitcoin.
+This protocol defines how objects are put on-chain. By on-chain we do not mean we put the whole object on the blockchain as it is very expensive. We put a pointer in the blockchain transaction and the rest of the data into additional storage, e.g. DHT + bittorrent. To make the protocol blockchain agnostic we will need special binding to Bitcoin, Ethereum, and other blockchains. Below is the binding to Bitcoin.
 
 This is a version 0.5.
 
