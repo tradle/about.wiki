@@ -1,4 +1,6 @@
-Imagine a future where abundance, not scarcity is a norm. In this world we tradle the energy we pour into our work for coins that pay our living and whims. 
+Imagine a future where abundance, not scarcity is a norm. In this world, we trade the energy we pour into our work for coins that pay our living and whims. 
+
+_Please note a right sidebar with other articles_.
 
 Our site: [tradle.io](http://tradle.io)
 
@@ -8,7 +10,7 @@ Tradle is a community that shares a belief that freedom and commerce are necessa
 
 Vision
 ======
-We want to build a decentralized commerce network, which we call Tradenet (hence a playful name Tradle), and for that we need some basic building blocks. First step is to enable the blockchain to provide consensus for any database transactions. Currently dominant centralized SaaS model, ranging from Google Docs to Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But as we learned in the last couple years, the SaaS model is flawed as all the data are up for grabs by the bad hackers and the governments. Unfortunately as a society we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate total surveillance of all our communications. 
+We are building a decentralized commerce network, which we call Tradenet (hence a playful name Tradle), and for that we need some basic building blocks. First step is to enable the blockchain to provide consensus for any database transactions. A dominant centralized SaaS model, e.g Google Docs, Salesforce, provides a lot of benefits for collaboration by sharing data and business processes. But as we learned in the last couple years, the SaaS model is flawed as all the data are up for grabs by evil hackers and the governments. Unfortunately as a society we spend years discussing and legislating 'do not track' cookies policies by companies, but tolerate total surveillance of all our communications. 
 
 Aside from the loss of freedom, this government overreach [will cost cloud and SaaS providers $180B in the next five years, according to the Forrester Research](http://blogs.wsj.com/cio/2013/08/16/nsas-prism-could-cost-it-service-market-180-billion/). The backlash in [Europe](http://www.theguardian.com/technology/2014/jul/06/google-amazon-europe-goes-to-war-power-digital-giants) and [Asia](http://thehackernews.com/2015/02/iphone-china-backdoor.html) against US software companies has begun and there is but one solution in sight to this problem.
 
