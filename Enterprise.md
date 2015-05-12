@@ -1,8 +1,10 @@
 Introduction
 ============
-Blockchain is a new data structure that Enterprises will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
+Blockchain is a new data structure and compute model that Enterprises will inevitably adopt as it offers unique security properties not found today in other persistent data structures like Databases, File Systems, Message Queues, Big Data, Cloud storage, etc.
 
 I recently [gave a talk](https://twitter.com/cryptoecon/status/560623353157804034) on how blockchain can disrupt Enterprise IT at [Cryptoeconomicon](Cryptoeconomicon.com) in Mountain View. See [the presentation slides](https://docs.google.com/a/tradle.io/presentation/d/13yjCBsrBIwkRHiPCVbAzrpMkRbtxYJkrvJUImHFmRd0).
+
+Tradle recognizes the strengths and the limitations of the blockchain and is creating a roadmap for Software Defined Trust, that includes trusted storage, trusted compute, trusted networking, trusted user interfaces, trusted software delivery.
 
 ### Public and Private blockchains 
 Enterprises will not be comfortable with putting all data on a public chain. And frankly, today it will not scale. Aside from scalability, it became clear in our current customer engagement that a hybrid model makes most sense: internal workflow goes to a private chain and is interlinked cryptographically with an external workflow on a public chain. A demo is upcoming that will demonstrate this concept.
