@@ -4,7 +4,7 @@ Blockchain is a new data structure that Enterprises will inevitably adopt as it 
 
 I recently [gave a talk](https://twitter.com/cryptoecon/status/560623353157804034) on how blockchain can disrupt Enterprise IT at [Cryptoeconomicon](Cryptoeconomicon.com) in Mountain View. See [the presentation slides](https://docs.google.com/a/tradle.io/presentation/d/13yjCBsrBIwkRHiPCVbAzrpMkRbtxYJkrvJUImHFmRd0).
 
-## Public and Private blockchains 
+### Public and Private blockchains 
 Enterprises will not be comfortable with putting all data on a public chain. And frankly, today it will not scale. Aside from scalability, it became clear in our current customer engagement that a hybrid model makes most sense: internal workflow goes to a private chain and is interlinked cryptographically with an external workflow on a public chain. A demo is upcoming that will demonstrate this concept.
 
 ### Scalability 
@@ -18,7 +18,7 @@ Blockchain is designed to operate in the open, not hiding behind the firewall li
 
 But how will private chains be secured in the absence of the massive and decentralized Proof Of Work used by the public chain? For example, the CEO may decide to adjust history and there is not much stopping him, as he controls all the mining. Note that this is not a question we normally ask today when discussing existing IT systems. But as always with blockchain tech, we are raising the bar by starting all designs with the security questions.
 
-One known technique is to send periodic hash checkpoints to the public blockchain, thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods will undoubtedly arise.
+One known technique is to send periodic hash checkpoints to the public blockchain, thus creating the impossibility of reverting the records before the checkpoint without going out of sync with the public chain. But other methods like [pay-to-contract](http://arxiv.org/abs/1212.3257) show how to cryptographically commit a workflow to an on-chain address. In our case the workflow is on the private chain and a cryptographic commit is on the public chain.
 
 ### Log or a Database?
 The blockchain is a new secure data structure, somewhere between a log and a database. It is a lot more than a log, as it uses a sophisticated data structure with Dynamic Membership Multiparty Signature (DMMS), Merkle trees, transaction chains, signatures, hashing, etc. It is less than a DB as it does not provide good searching and filtering, and does not allow all CRUD operations (allows create, read but not update, delete). But it can already be used as a master copy of all data and have databases replicate from it. In this design the blockchain is a master and the database is a slave. This design pattern can extend well to Web and mobile apps, which could use local databases synced with the chain.
