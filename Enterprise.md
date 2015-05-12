@@ -33,9 +33,9 @@ Private chains can be used as an identity and rights management service, instead
 Like Message Queues the chain provides persistence (durability) of messages, guaranteed delivery, has asynchronous nature and can provide an event mechanism. So a private chain could serve like IBM's MQ Series, a reliable wire. 
 
 ### Supply chains and vendor management
-One of the biggest threats for the Enterprises comes from their partner networks, this is how [Target was penetrated](http://www.cio.com/article/2857673/security0/5-information-security-trends-that-will-dominate-2015.html?page=3)
+One of the biggest threats for the Enterprises comes from their partner networks, this is how [Target was penetrated](http://www.cio.com/article/2857673/security0/5-information-security-trends-that-will-dominate-2015.html?page=3).
 
-Instead of giving partners a pass to virtual premises (with a web login), you can now allow them to send a package, by putting it on-chain. With on-chain Identity management this path becomes possible and highly defendable.
+Instead of giving partners a pass to virtual premises (with a web login), you can now allow them to send a package by putting it on-chain, using the chain as a message queue. With on-chain Identity management this path becomes possible and highly defendable.
 
 ### Job Scheduler
 Every complex application finds itself with a need for a job scheduler. Jobs are used to delay the execution of some functions to keep user response time low. Jobs are used to smooth over the peaks of processing load by sequencing the execution and tune it to the number of processors at hand. They are used for a guaranteed execution of some functions. Jobs are used to reduce database contention, by shortening the transactions and delaying non-critical part of the processing to the later time. And lastly they are used for periodic tasks and to track the results of these tasks. The blockchain can create an irrevocable record of scheduled maintenance tasks, which can be an important security measure. 
