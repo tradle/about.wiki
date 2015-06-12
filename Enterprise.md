@@ -98,3 +98,7 @@ As with the Web in 1995 and a cloud later on, the boards will start asking a que
 
 ## Tying public and private chains
 See a new and evolving thought piece on the [use of chains in B2B](https://github.com/tradle/about/wiki/B2B-as-unmarketplace)
+
+## Prior work
+[LinkedIn engineeer on logs as a central data persistent structure](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
+[Logs as a key to distributed data, intro to Apache Kafka](http://blog.confluent.io/2015/05/27/using-logs-to-build-a-solid-data-infrastructure-or-why-dual-writes-are-a-bad-idea/)
