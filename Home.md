@@ -1,8 +1,9 @@
 Imagine a future where abundance, not scarcity is a norm. In this world, we trade the energy we pour into our work for coins that pay our living and whims. 
 
-_Please note a right sidebar with other articles_.
+_Please note the sidebar with other articles_.
 
 Site: [tradle.io](http://tradle.io)
+
 Devs: [Trust in Motion (TiM)](https://github.com/tradle/tim)
 
 Community
