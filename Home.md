@@ -1,7 +1,7 @@
 Tradle is a blockchain startup dedicated to creating a trust layer for the Internet. 
 
 Site: [tradle.io](http://tradle.io)  
-App: [Trust in Motion (TiM), the preview](https://www.youtube.com/watch?v=S66T0dPNn5I) and the [screenshots](https://docs.google.com/document/d/1vPR4tt8S-hZAG17Z_PbKwh_Pe4mvzhAzGBZiVpfbwqs/edit)  
+App: Trust in Motion (TiM), the [preview](https://www.youtube.com/watch?v=S66T0dPNn5I) and the [screenshots](https://docs.google.com/document/d/1vPR4tt8S-hZAG17Z_PbKwh_Pe4mvzhAzGBZiVpfbwqs/edit)  
 Devs: [TiM source](https://github.com/tradle/tim)
 
 Motivation
